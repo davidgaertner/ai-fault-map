@@ -2,7 +2,7 @@
   'use strict';
   var DAY = 86400000;
   var VIEWS = {
-    CA:  [[41.5,-141],[70,-52]],
+    CA:  [[42,-128],[58,-55]],
     US:  [[24.5,-125],[49.5,-66.5]],
     ALL: [[24.5,-141],[70,-52]]
   };
@@ -28,9 +28,9 @@
   }
 
   var map = L.map('map',{zoomControl:true,minZoom:2,worldCopyJump:true});
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{
-    subdomains:'abcd',maxZoom:18,
-    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+    maxZoom:18,
+    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
   }).addTo(map);
   map.fitBounds(VIEWS.CA);
 

@@ -15,4 +15,4 @@ Marker shape shows whether AI was the **tool** (people using AI), the **actor** 
 - `reports/latest.md`: the latest weekly report; `reports/YYYY-MM-DD.md` keeps older ones.
 - `RUNBOOK.md`: how the daily update works.
 
-Basemap © OpenStreetMap contributors © CARTO.
+Basemap © OpenStreetMap contributors (standard tiles, used under the OSMF tile usage policy).

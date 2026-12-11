@@ -76,3 +76,6 @@ h1{margin:0;font-size:22px;letter-spacing:.01em}
   .layout{grid-template-columns:1fr;grid-template-rows:60vh auto;height:auto}
   .panel{border-left:0;border-top:1px solid var(--line)}
 }
+
+/* quiet the basemap so markers carry the colour */
+.leaflet-tile-pane{filter:grayscale(1) contrast(.9) brightness(1.04)}
