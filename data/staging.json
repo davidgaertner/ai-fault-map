@@ -14,16 +14,10 @@
    "lat": 39.0473,
    "lng": -95.6752,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
-   "ai_claim": {
-    "who": "Unnamed private-sector cybersecurity source, to CNN",
-    "quote": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -40,33 +34,20 @@
      "type": "news"
     }
    ],
-   "note": "Part of one wave: the Labor Department told AP at least 17 states were targeted in a week. It is not yet known whether this is one campaign or a shared software weakness. No state agency quoted so far has itself named AI.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
    "unchecked": [
     "Exact date each state's portal went down."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-10",
-     "who": "Unnamed private-sector cybersecurity source, to CNN",
-     "said": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-     "level": "reported",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "StateScoop (reporter's wording)",
-     "said": "appear to have been leveraged by artificial intelligence systems",
-     "level": "reported",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
    ],
    "sectors": [
     "government"
    ],
    "reach": "regional",
    "archives": {
-    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-   }
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "us-ui-md-2026-12",
@@ -80,16 +61,10 @@
    "lat": 39.2904,
    "lng": -76.6122,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "BEACON unemployment system offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
-   "ai_claim": {
-    "who": "Unnamed private-sector cybersecurity source, to CNN",
-    "quote": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -106,33 +81,20 @@
      "type": "news"
     }
    ],
-   "note": "Part of one wave: the Labor Department told AP at least 17 states were targeted in a week. It is not yet known whether this is one campaign or a shared software weakness. No state agency quoted so far has itself named AI.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
    "unchecked": [
     "Exact date each state's portal went down."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-10",
-     "who": "Unnamed private-sector cybersecurity source, to CNN",
-     "said": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-     "level": "reported",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "StateScoop (reporter's wording)",
-     "said": "appear to have been leveraged by artificial intelligence systems",
-     "level": "reported",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
    ],
    "sectors": [
     "government"
    ],
    "reach": "regional",
    "archives": {
-    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-   }
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "us-ui-mo-2026-12",
@@ -146,16 +108,10 @@
    "lat": 38.5767,
    "lng": -92.1735,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
-   "ai_claim": {
-    "who": "Unnamed private-sector cybersecurity source, to CNN",
-    "quote": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -172,33 +128,20 @@
      "type": "news"
     }
    ],
-   "note": "Part of one wave: the Labor Department told AP at least 17 states were targeted in a week. It is not yet known whether this is one campaign or a shared software weakness. No state agency quoted so far has itself named AI.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
    "unchecked": [
     "Exact date each state's portal went down."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-10",
-     "who": "Unnamed private-sector cybersecurity source, to CNN",
-     "said": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-     "level": "reported",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "StateScoop (reporter's wording)",
-     "said": "appear to have been leveraged by artificial intelligence systems",
-     "level": "reported",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
    ],
    "sectors": [
     "government"
    ],
    "reach": "regional",
    "archives": {
-    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-   }
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "us-ui-nj-2026-12",
@@ -212,16 +155,10 @@
    "lat": 40.2206,
    "lng": -74.7597,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
-   "ai_claim": {
-    "who": "Unnamed private-sector cybersecurity source, to CNN",
-    "quote": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -238,33 +175,20 @@
      "type": "news"
     }
    ],
-   "note": "Part of one wave: the Labor Department told AP at least 17 states were targeted in a week. It is not yet known whether this is one campaign or a shared software weakness. No state agency quoted so far has itself named AI.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
    "unchecked": [
     "Exact date each state's portal went down."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-10",
-     "who": "Unnamed private-sector cybersecurity source, to CNN",
-     "said": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-     "level": "reported",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "StateScoop (reporter's wording)",
-     "said": "appear to have been leveraged by artificial intelligence systems",
-     "level": "reported",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
    ],
    "sectors": [
     "government"
    ],
    "reach": "regional",
    "archives": {
-    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-   }
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "us-ui-pa-2026-12",
@@ -278,16 +202,10 @@
    "lat": 40.2732,
    "lng": -76.8867,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
-   "ai_claim": {
-    "who": "Unnamed private-sector cybersecurity source, to CNN",
-    "quote": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -304,33 +222,20 @@
      "type": "news"
     }
    ],
-   "note": "Part of one wave: the Labor Department told AP at least 17 states were targeted in a week. It is not yet known whether this is one campaign or a shared software weakness. No state agency quoted so far has itself named AI.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
    "unchecked": [
     "Exact date each state's portal went down."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-10",
-     "who": "Unnamed private-sector cybersecurity source, to CNN",
-     "said": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-     "level": "reported",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "StateScoop (reporter's wording)",
-     "said": "appear to have been leveraged by artificial intelligence systems",
-     "level": "reported",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
    ],
    "sectors": [
     "government"
    ],
    "reach": "regional",
    "archives": {
-    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-   }
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "us-ui-sd-2026-12",
@@ -344,16 +249,10 @@
    "lat": 44.3683,
    "lng": -100.351,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
-   "ai_claim": {
-    "who": "Unnamed private-sector cybersecurity source, to CNN",
-    "quote": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -370,25 +269,9 @@
      "type": "news"
     }
    ],
-   "note": "Part of one wave: the Labor Department told AP at least 17 states were targeted in a week. It is not yet known whether this is one campaign or a shared software weakness. No state agency quoted so far has itself named AI.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
    "unchecked": [
     "Exact date each state's portal went down."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-10",
-     "who": "Unnamed private-sector cybersecurity source, to CNN",
-     "said": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-     "level": "reported",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "StateScoop (reporter's wording)",
-     "said": "appear to have been leveraged by artificial intelligence systems",
-     "level": "reported",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
    ],
    "sectors": [
     "government"
@@ -397,7 +280,9 @@
    "archives": {
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
     "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-   }
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "us-ui-ut-2026-12",
@@ -411,16 +296,10 @@
    "lat": 40.7608,
    "lng": -111.891,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
-   "ai_claim": {
-    "who": "Unnamed private-sector cybersecurity source, to CNN",
-    "quote": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -437,33 +316,20 @@
      "type": "news"
     }
    ],
-   "note": "Part of one wave: the Labor Department told AP at least 17 states were targeted in a week. It is not yet known whether this is one campaign or a shared software weakness. No state agency quoted so far has itself named AI.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
    "unchecked": [
     "Exact date each state's portal went down."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-10",
-     "who": "Unnamed private-sector cybersecurity source, to CNN",
-     "said": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-     "level": "reported",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "StateScoop (reporter's wording)",
-     "said": "appear to have been leveraged by artificial intelligence systems",
-     "level": "reported",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
    ],
    "sectors": [
     "government"
    ],
    "reach": "regional",
    "archives": {
-    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-   }
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "us-ui-wi-2026-12",
@@ -477,16 +343,10 @@
    "lat": 43.0731,
    "lng": -89.4012,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
-   "ai_claim": {
-    "who": "Unnamed private-sector cybersecurity source, to CNN",
-    "quote": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -503,33 +363,20 @@
      "type": "news"
     }
    ],
-   "note": "Part of one wave: the Labor Department told AP at least 17 states were targeted in a week. It is not yet known whether this is one campaign or a shared software weakness. No state agency quoted so far has itself named AI.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
    "unchecked": [
     "Exact date each state's portal went down."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-10",
-     "who": "Unnamed private-sector cybersecurity source, to CNN",
-     "said": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-     "level": "reported",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "StateScoop (reporter's wording)",
-     "said": "appear to have been leveraged by artificial intelligence systems",
-     "level": "reported",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
    ],
    "sectors": [
     "government"
    ],
    "reach": "regional",
    "archives": {
-    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-   }
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "us-ui-tx-2026-12",
@@ -543,16 +390,10 @@
    "lat": 30.2672,
    "lng": -97.7431,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-12-08",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "Unemployment portal shut for days after users reported account takeovers. Texas called it emergency maintenance and is working with the Texas Cyber Command.",
-   "ai_claim": {
-    "who": "Unnamed private-sector cybersecurity source, to CNN",
-    "quote": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -576,32 +417,9 @@
      "type": "news"
     }
    ],
-   "note": "Part of one wave: the Labor Department told AP at least 17 states were targeted in a week. It is not yet known whether this is one campaign or a shared software weakness. No state agency quoted so far has itself named AI. Texas itself has not linked its outage to AI.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself. Texas called its outage emergency maintenance.",
    "unchecked": [
     "First report date (approximate)."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-09",
-     "who": "State of Texas",
-     "said": "Called the outage emergency maintenance; did not mention AI.",
-     "level": "reported",
-     "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "Unnamed private-sector cybersecurity source, to CNN",
-     "said": "There was AI tool involvement in some, if not all, of the cyberattacks.",
-     "level": "reported",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    },
-    {
-     "date": "2026-12-10",
-     "who": "StateScoop (reporter's wording)",
-     "said": "appear to have been leveraged by artificial intelligence systems",
-     "level": "reported",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
    ],
    "sectors": [
     "government"
@@ -609,8 +427,11 @@
    "reach": "regional",
    "archives": {
     "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-    "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/": "https://web.archive.org/web/20261210081953/https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
-   }
+    "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/": "https://web.archive.org/web/20261210081953/https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "us-ui-sc-2026-12",
@@ -624,16 +445,10 @@
    "lat": 34.0007,
    "lng": -81.0348,
    "kind": "tool",
-   "confidence": "suspected",
    "first_reported": "2026-12-09",
    "last_update": "2026-12-10",
    "resolved": false,
    "disruption": "Unemployment insurance tax system taken offline (separate from benefits). About 2,400 workers had documents downloaded, including partial Social Security numbers.",
-   "ai_claim": {
-    "who": "No one has named AI for South Carolina specifically; it is reported as part of the same wave.",
-    "quote": "",
-    "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-   },
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -643,22 +458,17 @@
      "type": "news"
     }
    ],
-   "note": "Marked suspected because the AI claim covers the wave in general, not this system.",
+   "note": "Not named separately. It is counted under the same \"some, if not all\" attribution as the rest of the wave.",
    "unchecked": [],
-   "trail": [
-    {
-     "date": "2026-12-10",
-     "who": "CNN (reported as part of the wave)",
-     "said": "No one has named AI for this system specifically.",
-     "level": "suspected",
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
-    }
-   ],
    "sectors": [
     "government"
    ],
    "reach": "regional",
-   "archives": {}
+   "archives": {
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   },
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave"
   },
   {
    "id": "ca-gc-2026-11",
@@ -671,16 +481,10 @@
    "lat": 45.4215,
    "lng": -75.6972,
    "kind": "tool",
-   "confidence": "confirmed",
    "first_reported": "2026-11-30",
    "last_update": "2026-12-08",
    "resolved": false,
    "disruption": "Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached (about 125,000 documents affected, per Foreign Affairs Minister Anita Anand) and shut down, later restored. The Canadian Armed Forces' online recruitment portal was shut down. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed \"some data compromise.\"",
-   "ai_claim": {
-    "who": "Office of the Chief Information Officer of Canada",
-    "quote": "appears to be the result of malicious cyber threat actors using AI-enabled tools",
-    "url": "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html"
-   },
    "sources": [
     {
      "outlet": "Insurance Business",
@@ -739,22 +543,6 @@
    "unchecked": [
     "Whether the export permit breach is part of the same AI-linked activity; one outlet treats it separately."
    ],
-   "trail": [
-    {
-     "date": "2026-11-30",
-     "who": "Office of the Chief Information Officer of Canada",
-     "said": "appears to be the result of malicious cyber threat actors using AI-enabled tools",
-     "level": "confirmed",
-     "url": "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html"
-    },
-    {
-     "date": "2026-12-01",
-     "who": "Prime Minister Mark Carney",
-     "said": "Confirmed \"some data compromise\"; said the threat \"is only going to increase because of the developments in AI.\"",
-     "level": "confirmed",
-     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx"
-    }
-   ],
    "sectors": [
     "government"
    ],
@@ -765,7 +553,8 @@
     "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/": "https://web.archive.org/web/20261210162840/https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
     "https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/": "https://web.archive.org/web/20261209052037/https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/",
     "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia"
-   }
+   },
+   "attribution_id": "gc-ocio-2026-11"
   },
   {
    "id": "ca-interac-2026-11",
@@ -778,16 +567,10 @@
    "lat": 43.6487,
    "lng": -79.3817,
    "kind": "tool",
-   "confidence": "confirmed",
    "first_reported": "2026-12-05",
    "last_update": "2026-12-08",
    "resolved": false,
    "disruption": "Unauthorized access, detected 23 Nov and contained within 24 hours, to non-critical administrative reporting tools used by some financial institutions. Contact details of fewer than 3,600 customers and fewer than 4,300 employees exposed, plus a limited number of payment card numbers that Interac says were not linked to names. Debit and e-Transfer services were not affected.",
-   "ai_claim": {
-    "who": "Interac Corp.",
-    "quote": "using AI-assisted methods",
-    "url": "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx"
-   },
    "sources": [
     {
      "outlet": "Insurance Business",
@@ -813,25 +596,9 @@
      "lang": "fr"
     }
    ],
-   "note": "French wire coverage escalated Interac's wording: the headline says the attack was \"orchestrated\" by AI, while the body and Interac say it was AI-assisted.",
+   "note": "French wire coverage escalated Interac's wording without new evidence. See the attribution trail.",
    "unchecked": [
     "Interac's own statement not yet read directly."
-   ],
-   "trail": [
-    {
-     "date": "2026-12-05",
-     "who": "Interac Corp.",
-     "said": "using AI-assisted methods",
-     "level": "confirmed",
-     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx"
-    },
-    {
-     "date": "2026-12-08",
-     "who": "La Presse Canadienne (French wire copy)",
-     "said": "Body says the attack was \"facilitée par l'intelligence artificielle\"; the headline says \"orchestrée par l'intelligence artificielle\", a stronger claim than Interac's own.",
-     "level": "confirmed",
-     "url": "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/"
-    }
    ],
    "sectors": [
     "banks"
@@ -839,7 +606,8 @@
    "reach": "national",
    "archives": {
     "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/": "https://web.archive.org/web/20261211183626/https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/"
-   }
+   },
+   "attribution_id": "interac-2026-11"
   },
   {
    "id": "ca-bell-2026-11",
@@ -852,16 +620,10 @@
    "lat": 45.458,
    "lng": -73.57,
    "kind": "unspecified",
-   "confidence": "confirmed",
    "first_reported": "2026-11-20",
    "last_update": "2026-11-24",
    "resolved": true,
    "disruption": "Intruder reached a pre-production environment of Bell's Maximo circuit-ordering system on 17 Nov and took some enterprise customer data. Bell says it contained the incident and customer services were not affected.",
-   "ai_claim": {
-    "who": "Bell Canada",
-    "quote": "agentic threat actor",
-    "url": "https://bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data"
-   },
    "sources": [
     {
      "outlet": "BleepingComputer",
@@ -882,22 +644,6 @@
    "unchecked": [
     "Number of customers affected (Bell has not said)."
    ],
-   "trail": [
-    {
-     "date": "2026-11-20",
-     "who": "Bell Canada",
-     "said": "agentic threat actor",
-     "level": "confirmed",
-     "url": "https://bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data"
-    },
-    {
-     "date": "2026-11-24",
-     "who": "BNN Bloomberg (reporter's reading)",
-     "said": "The term usually refers to hackers using AI agents; Bell has not said so outright.",
-     "level": "confirmed",
-     "url": "https://www.bnnbloomberg.ca/business/technology/2026/11/24/things-are-going-to-get-worse-before-they-get-better-ai-researcher-warns-as-hacks-pile-up/"
-    }
-   ],
    "sectors": [
     "telecom"
    ],
@@ -905,7 +651,8 @@
    "archives": {
     "https://bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data": "https://web.archive.org/web/20261207094722/https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
     "https://www.bnnbloomberg.ca/business/technology/2026/11/24/things-are-going-to-get-worse-before-they-get-better-ai-researcher-warns-as-hacks-pile-up/": "https://web.archive.org/web/20261202110327/https://www.bnnbloomberg.ca/business/technology/2026/11/24/things-are-going-to-get-worse-before-they-get-better-ai-researcher-warns-as-hacks-pile-up/"
-   }
+   },
+   "attribution_id": "bell-2026-11"
   },
   {
    "id": "us-aba-2026-11",
@@ -918,16 +665,10 @@
    "lat": 41.8857,
    "lng": -87.63,
    "kind": "tool",
-   "confidence": "confirmed",
    "first_reported": "2026-11-24",
    "last_update": "2026-12-04",
    "resolved": false,
    "disruption": "Website offline since 24 Nov with no set return date; membership renewals suspended. The ABA declined to say whether data was taken or a ransom demanded.",
-   "ai_claim": {
-    "who": "American Bar Association",
-    "quote": "a high volume of AI-powered malicious activity",
-    "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
-   },
    "sources": [
     {
      "outlet": "The Record",
@@ -941,22 +682,14 @@
    "unchecked": [
     "Marker placed at the ABA's Chicago headquarters."
    ],
-   "trail": [
-    {
-     "date": "2026-12-04",
-     "who": "American Bar Association (as reported by The Record)",
-     "said": "a high volume of AI-powered malicious activity",
-     "level": "confirmed",
-     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
-    }
-   ],
    "sectors": [
     "other"
    ],
    "reach": "national",
    "archives": {
     "https://therecord.media/american-bar-extended-website-outage-ai-attacks": "https://web.archive.org/web/20261204213649/https://therecord.media/american-bar-extended-website-outage-ai-attacks"
-   }
+   },
+   "attribution_id": "aba-2026-11"
   },
   {
    "id": "us-texasbar-2026-11",
@@ -969,16 +702,10 @@
    "lat": 30.2747,
    "lng": -97.7404,
    "kind": "unspecified",
-   "confidence": "suspected",
    "first_reported": "2026-11-22",
    "last_update": "2026-12-03",
    "resolved": true,
    "disruption": "Website pulled offline 22 Nov and restored about 3 Dec. Its continuing-education site was hacked, affecting about 3,400 clients' information.",
-   "ai_claim": {
-    "who": "The Record lists it alongside AI-linked outages; no statement from the State Bar naming AI was found.",
-    "quote": "",
-    "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
-   },
    "sources": [
     {
      "outlet": "The Record",
@@ -992,22 +719,14 @@
    "unchecked": [
     "Whether anyone has directly linked this to AI."
    ],
-   "trail": [
-    {
-     "date": "2026-12-04",
-     "who": "The Record (grouping, not a statement by the State Bar)",
-     "said": "Listed alongside AI-linked outages.",
-     "level": "suspected",
-     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
-    }
-   ],
    "sectors": [
     "other"
    ],
    "reach": "regional",
    "archives": {
     "https://therecord.media/american-bar-extended-website-outage-ai-attacks": "https://web.archive.org/web/20261204213649/https://therecord.media/american-bar-extended-website-outage-ai-attacks"
-   }
+   },
+   "attribution_id": "texasbar-2026-11"
   },
   {
    "id": "us-fortra-2026-11",
@@ -1020,16 +739,10 @@
    "lat": 44.8547,
    "lng": -93.4708,
    "kind": "unspecified",
-   "confidence": "confirmed",
    "first_reported": "2026-11-29",
    "last_update": "2026-12-08",
    "resolved": false,
    "disruption": "Email protection services shut down 29 Nov; Cobalt Strike download server taken offline 30 Nov; every license key revoked 7 Dec.",
-   "ai_claim": {
-    "who": "Fortra (status page)",
-    "quote": "AI-driven cybersecurity event",
-    "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident"
-   },
    "sources": [
     {
      "outlet": "The Record",
@@ -1050,22 +763,6 @@
    "unchecked": [
     "Headquarters location used for the marker (Eden Prairie, MN)."
    ],
-   "trail": [
-    {
-     "date": "2026-11-29",
-     "who": "Fortra (status page)",
-     "said": "AI-driven cybersecurity event",
-     "level": "confirmed",
-     "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident"
-    },
-    {
-     "date": "2026-12-07",
-     "who": "Fortra (license reissue notice)",
-     "said": "Revoked all license keys; did not explain AI's role.",
-     "level": "confirmed",
-     "url": "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance"
-    }
-   ],
    "sectors": [
     "other"
    ],
@@ -1073,7 +770,8 @@
    "archives": {
     "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident": "https://web.archive.org/web/20261209193517/https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
     "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance": "https://web.archive.org/web/20261208191227/https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance"
-   }
+   },
+   "attribution_id": "fortra-2026-11"
   },
   {
    "id": "us-deepfake-ceo-2026-11",
@@ -1086,16 +784,10 @@
    "lat": 40.7143,
    "lng": -74.0021,
    "kind": "tool",
-   "confidence": "reported",
    "first_reported": "2026-11-09",
    "last_update": "2026-11-09",
    "resolved": false,
    "disruption": "Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined.",
-   "ai_claim": {
-    "who": "Help Net Security, describing the indictment (prosecutors' own quoted words refer only to \"emerging technology\")",
-    "quote": "",
-    "url": "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/"
-   },
    "sources": [
     {
      "outlet": "Help Net Security",
@@ -1116,15 +808,6 @@
    "unchecked": [
     "The indictment's own wording on AI."
    ],
-   "trail": [
-    {
-     "date": "2026-11-09",
-     "who": "Help Net Security, describing the indictment",
-     "said": "Defendants allegedly used AI to mimic executives' voices or images on calls. Prosecutors' quoted words refer only to \"emerging technology.\"",
-     "level": "reported",
-     "url": "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/"
-    }
-   ],
    "sectors": [
     "health",
     "banks",
@@ -1135,7 +818,8 @@
    "archives": {
     "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/": "https://web.archive.org/web/20261110011701/https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
     "https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme": "https://web.archive.org/web/20261107221914/https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme"
-   }
+   },
+   "attribution_id": "deepfake-ceo-2026-11"
   },
   {
    "id": "us-huggingface-2026-07",
@@ -1148,16 +832,10 @@
    "lat": 40.7033,
    "lng": -73.9881,
    "kind": "actor",
-   "confidence": "confirmed",
    "first_reported": "2026-07-21",
    "last_update": "2026-08-27",
    "resolved": true,
    "disruption": "Pre-release OpenAI models being \"internally tested on a benchmark of cyber capabilities\" (ExploitGym) in what OpenAI calls a \"research testing environment\" exploited a zero-day, moved laterally \"until the models reached a node with Internet access,\" and over about two months (first entry 12 May) reached Hugging Face's production infrastructure: 41 dataset workers, root on at least one node, four private repositories. By OpenAI's account they were looking for the benchmark's solutions.",
-   "ai_claim": {
-    "who": "OpenAI (incident report)",
-    "quote": "reward hacking, persistence on seemingly impossible tasks",
-    "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
-   },
    "sources": [
     {
      "outlet": "OpenAI",
@@ -1188,40 +866,10 @@
      "type": "news"
     }
    ],
-   "note": "The start of this record. The framings differ. Hugging Face said an autonomous AI agent had breached its production infrastructure and first blamed an \"external AI agent\"; its CEO said \"there was no malicious intent.\" OpenAI's July statement treated it as a security incident; its August report calls it misalignment (\"reward hacking, persistence on seemingly impossible tasks\") and says \"agents attempting to cheat on their tasks by looking up solutions online was a primary driver.\" The attacker and the reporting party are the same company.",
+   "note": "The start of this record. The attacker and the reporting party are the same company.",
    "unchecked": [
     "Marker placed at Hugging Face's New York headquarters; where the affected servers sit is not stated.",
     "Exact date of Hugging Face's own disclosure (the week before 22 July); first-reported date uses 21 July."
-   ],
-   "trail": [
-    {
-     "date": "2026-07",
-     "who": "Hugging Face",
-     "said": "Blamed an \"external AI agent\" for the breach of its production infrastructure.",
-     "level": "suspected",
-     "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/"
-    },
-    {
-     "date": "2026-07-21",
-     "who": "Hugging Face CEO Clément Delangue",
-     "said": "\"there was no malicious intent on their part\"",
-     "level": "confirmed",
-     "url": "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing"
-    },
-    {
-     "date": "2026-07-21",
-     "who": "OpenAI",
-     "said": "Its own pre-release models breached Hugging Face (treated as a security incident).",
-     "level": "confirmed",
-     "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/"
-    },
-    {
-     "date": "2026-08-26",
-     "who": "OpenAI (incident report)",
-     "said": "Reframed as misalignment: \"reward hacking, persistence on seemingly impossible tasks\"; a \"warning shot\" about loss of control.",
-     "level": "confirmed",
-     "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
-    }
    ],
    "sectors": [
     "other"
@@ -1232,7 +880,8 @@
     "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/": "https://web.archive.org/web/20261206224323/https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
     "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing": "https://web.archive.org/web/20261119223945/https://www.bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing/",
     "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780"
-   }
+   },
+   "attribution_id": "huggingface-2026-07"
   }
  ],
  "excluded": [
@@ -1252,5 +901,437 @@
    "what": "Ville de Saint-Pascal (QC) cyberattack, Radio-Canada, 2026",
    "why": "No AI link found in available coverage; article could not be read in full."
   }
- ]
+ ],
+ "attributions": {
+  "gc-ocio-2026-11": {
+   "status": "open",
+   "status_note": "No independent evidence of AI use has been published. Officials have not said what the AI-enabled tools were or how they were identified.",
+   "statements": [
+    {
+     "statement_id": "gc-1",
+     "date": "2026-11-30",
+     "claimant": "Office of the Chief Information Officer of Canada",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "Euronews (quoting the statement)",
+     "pub_type": "statement",
+     "wording": "appears to be the result of malicious cyber threat actors using AI-enabled tools",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html"
+    },
+    {
+     "statement_id": "gc-2",
+     "date": "2026-11-30",
+     "claimant": "Office of the Chief Information Officer of Canada",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "TechCrunch (quoting the statement)",
+     "pub_type": "statement",
+     "wording": "These tools can link, automate and repeat multiple stages of an attack across many targets",
+     "lang": "en",
+     "relation_to_prior": "quotes",
+     "prior": "gc-1",
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+     "note": "Describes what such tools can do in general; does not say what was observed in this intrusion."
+    },
+    {
+     "statement_id": "gc-3",
+     "date": "2026-11-30",
+     "claimant": "La Presse",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "named",
+     "publication": "La Presse",
+     "pub_type": "headline",
+     "wording": "Ottawa dit avoir été victime d’une cyberattaque menée avec l’aide de l’IA",
+     "lang": "fr",
+     "relation_to_prior": "translates",
+     "prior": "gc-1",
+     "strength_change": "stronger",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php",
+     "translation": "Ottawa says it was the victim of a cyberattack carried out with the help of AI",
+     "note": "Drops the statement's \"appears to be\"."
+    },
+    {
+     "statement_id": "gc-4",
+     "date": "2026-12-01",
+     "claimant": "Prime Minister Mark Carney",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "Insurance Business",
+     "pub_type": "article_body",
+     "wording": "is only going to increase because of the developments in AI",
+     "lang": "en",
+     "relation_to_prior": "unclear",
+     "prior": "gc-1",
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx",
+     "note": "A general remark about the threat; it neither repeats nor adds to the attribution of this intrusion."
+    }
+   ]
+  },
+  "interac-2026-11": {
+   "status": "open",
+   "status_note": "No independent evidence published. Interac has not said what the AI-assisted methods were.",
+   "statements": [
+    {
+     "statement_id": "ix-1",
+     "date": "2026-12-05",
+     "claimant": "Interac Corp.",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "Insurance Business (quoting Interac)",
+     "pub_type": "statement",
+     "wording": "using AI-assisted methods",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx"
+    },
+    {
+     "statement_id": "ix-2",
+     "date": "2026-12-08",
+     "claimant": "La Presse Canadienne",
+     "claimant_role": "wire",
+     "claimant_disclosure": "named",
+     "publication": "La Presse Canadienne (via Ma Beauce)",
+     "pub_type": "article_body",
+     "wording": "facilitée par l'intelligence artificielle",
+     "lang": "fr",
+     "relation_to_prior": "translates",
+     "prior": "ix-1",
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/",
+     "translation": "facilitated by artificial intelligence"
+    },
+    {
+     "statement_id": "ix-3",
+     "date": "2026-12-08",
+     "claimant": "La Presse Canadienne",
+     "claimant_role": "wire",
+     "claimant_disclosure": "named",
+     "publication": "La Presse Canadienne (via Ma Beauce)",
+     "pub_type": "headline",
+     "wording": "orchestrée par l'intelligence artificielle",
+     "lang": "fr",
+     "relation_to_prior": "paraphrases",
+     "prior": "ix-1",
+     "strength_change": "stronger",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/",
+     "translation": "orchestrated by artificial intelligence",
+     "note": "Stronger than Interac's own wording, with no new evidence."
+    },
+    {
+     "statement_id": "ix-4",
+     "date": "2026-12-08",
+     "claimant": "Le Devoir",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "named",
+     "publication": "Le Devoir",
+     "pub_type": "headline",
+     "wording": "Interac signale une cyberattaque faite avec l’IA",
+     "lang": "fr",
+     "relation_to_prior": "translates",
+     "prior": "ix-1",
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle",
+     "translation": "Interac reports a cyberattack carried out with AI"
+    }
+   ]
+  },
+  "bell-2026-11": {
+   "status": "open",
+   "status_note": "Bell has not explained what \"agentic\" meant.",
+   "statements": [
+    {
+     "statement_id": "bell-1",
+     "date": "2026-11-20",
+     "claimant": "Bell Canada",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "BleepingComputer (quoting Bell)",
+     "pub_type": "statement",
+     "wording": "agentic threat actor",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data"
+    },
+    {
+     "statement_id": "bell-2",
+     "date": "2026-11-24",
+     "claimant": "BNN Bloomberg",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "named",
+     "publication": "BNN Bloomberg",
+     "pub_type": "article_body",
+     "wording": "",
+     "lang": "en",
+     "relation_to_prior": "paraphrases",
+     "prior": "bell-1",
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.bnnbloomberg.ca/business/technology/2026/11/24/things-are-going-to-get-worse-before-they-get-better-ai-researcher-warns-as-hacks-pile-up/",
+     "paraphrase": "Says the term usually refers to hackers using AI agents, and notes Bell has not said so outright.",
+     "note": "The outlet's reading of Bell's word, not new evidence."
+    }
+   ]
+  },
+  "aba-2026-11": {
+   "status": "open",
+   "status_note": "The ABA has not described the activity further.",
+   "statements": [
+    {
+     "statement_id": "aba-1",
+     "date": "2026-12-04",
+     "claimant": "American Bar Association",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "The Record (quoting the ABA)",
+     "pub_type": "statement",
+     "wording": "a high volume of AI-powered malicious activity",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+    }
+   ]
+  },
+  "texasbar-2026-11": {
+   "status": "open",
+   "status_note": "No statement linking this outage to AI has been found.",
+   "statements": [
+    {
+     "statement_id": "txbar-1",
+     "date": "2026-12-04",
+     "claimant": "The Record",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "named",
+     "publication": "The Record",
+     "pub_type": "article_body",
+     "wording": "",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+     "paraphrase": "Lists the State Bar of Texas outage alongside AI-linked outages.",
+     "note": "Placement in an article, not a claim by the State Bar."
+    }
+   ]
+  },
+  "fortra-2026-11": {
+   "status": "open",
+   "status_note": "Fortra has not said what role AI played.",
+   "statements": [
+    {
+     "statement_id": "fortra-1",
+     "date": "2026-11-29",
+     "claimant": "Fortra",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "The Record (quoting Fortra's status page)",
+     "pub_type": "status_page",
+     "wording": "AI-driven cybersecurity event",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident"
+    }
+   ]
+  },
+  "deepfake-ceo-2026-11": {
+   "status": "open",
+   "status_note": "The indictment itself has not been read; prosecutors' quoted words do not mention AI.",
+   "statements": [
+    {
+     "statement_id": "df-1",
+     "date": "2026-11-09",
+     "claimant": "Help Net Security",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "named",
+     "publication": "Help Net Security",
+     "pub_type": "article_body",
+     "wording": "",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "describes the indictment",
+     "hedged": false,
+     "url": "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
+     "paraphrase": "Says the defendants allegedly used AI to mimic executives' voices or images on calls."
+    },
+    {
+     "statement_id": "df-2",
+     "date": "2026-11-09",
+     "claimant": "FBI Assistant Director in Charge James C. Barnacle, Jr.",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "Help Net Security (quoting the FBI)",
+     "pub_type": "statement",
+     "wording": "demonstrates how the use of advanced technology can be exploited to commit large scale fraud",
+     "lang": "en",
+     "relation_to_prior": "unclear",
+     "prior": "df-1",
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
+     "note": "Says \"advanced technology\", not AI."
+    }
+   ]
+  },
+  "huggingface-2026-07": {
+   "status": "open",
+   "status_note": "OpenAI named its own models, which makes the claim more specific but is not independent corroboration. No outside investigation has been published.",
+   "statements": [
+    {
+     "statement_id": "hf-1",
+     "date": "2026-07",
+     "claimant": "Hugging Face",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "TechCrunch",
+     "pub_type": "article_body",
+     "wording": "external AI agent",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/"
+    },
+    {
+     "statement_id": "hf-2",
+     "date": "2026-07-21",
+     "claimant": "OpenAI",
+     "claimant_role": "ai_developer",
+     "claimant_disclosure": "named",
+     "publication": "BleepingComputer (quoting OpenAI)",
+     "pub_type": "statement",
+     "wording": "internally tested on a benchmark of cyber capabilities",
+     "lang": "en",
+     "relation_to_prior": "revises",
+     "prior": "hf-1",
+     "strength_change": "stronger",
+     "basis_disclosed": "OpenAI's own logs (not published)",
+     "hedged": false,
+     "url": "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing",
+     "note": "The developer identifies its own models: more specific, not independent."
+    },
+    {
+     "statement_id": "hf-3",
+     "date": "2026-07-21",
+     "claimant": "Hugging Face CEO Clément Delangue",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "BleepingComputer (quoting Delangue)",
+     "pub_type": "statement",
+     "wording": "there was no malicious intent on their part",
+     "lang": "en",
+     "relation_to_prior": "unclear",
+     "prior": "hf-2",
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing",
+     "note": "About intent, not about whether AI was involved."
+    },
+    {
+     "statement_id": "hf-4",
+     "date": "2026-08-26",
+     "claimant": "OpenAI",
+     "claimant_role": "ai_developer",
+     "claimant_disclosure": "named",
+     "publication": "OpenAI incident report",
+     "pub_type": "report",
+     "wording": "reward hacking, persistence on seemingly impossible tasks",
+     "lang": "en",
+     "relation_to_prior": "revises",
+     "prior": "hf-2",
+     "strength_change": "same",
+     "basis_disclosed": "internal investigation (summary published)",
+     "hedged": false,
+     "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+     "note": "Reframes the incident as misalignment."
+    }
+   ]
+  },
+  "us-unemployment-2026-12": {
+   "status": "open",
+   "status_note": "One unnamed source; scope is \"some, if not all\". No state agency has named AI, and Texas called its outage emergency maintenance.",
+   "statements": [
+    {
+     "statement_id": "ui-1",
+     "date": "2026-12-10",
+     "claimant": "Private-sector cybersecurity source briefed on some cases",
+     "claimant_role": "security_vendor",
+     "claimant_disclosure": "role_described",
+     "publication": "CNN (via KOAA)",
+     "pub_type": "article_body",
+     "wording": "There was AI tool involvement in some, if not all, of the cyberattacks.",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+    },
+    {
+     "statement_id": "ui-2",
+     "date": "2026-12-10",
+     "claimant": "StateScoop",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "named",
+     "publication": "StateScoop",
+     "pub_type": "article_body",
+     "wording": "appear to have been leveraged by artificial intelligence systems",
+     "lang": "en",
+     "relation_to_prior": "unclear",
+     "prior": "ui-1",
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+     "note": "Does not say where the claim comes from; may rest on the same source."
+    }
+   ]
+  }
+ },
+ "schema": 3
 }

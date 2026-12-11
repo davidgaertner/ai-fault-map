@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pre-publish checks for AI Fault Map. Runs on GitHub Actions (needs open internet).
+"""Pre-publish checks for AI Fault Map. They establish that quotes match and sources are archived; they cannot establish that a quote is assigned to the right speaker or scope, so those are only flagged. Runs on GitHub Actions (needs open internet).
 
 Reads data/staging.json (what the daily run proposes) and data/events.json (what is live).
 For every new or changed entry it checks:
@@ -26,7 +26,14 @@ TRAIL_LEVELS = LEVELS | {"withdrawn"}
 KINDS = {"tool","actor","unspecified"}
 SECTORS = {"health","government","schools","banks","telecom","retail","other"}
 REACH = {"local","regional","national"}
-REQUIRED = ["id","title","victim","country","region","place","lat","lng","kind","confidence","first_reported","sectors","reach","disruption","ai_claim","sources","trail"]
+REQUIRED = ["id","title","victim","country","region","place","lat","lng","kind","first_reported","sectors","reach","disruption","attribution_id","sources"]
+ROLES = {"government","affected_org","ai_developer","security_vendor","investigator","news_outlet","wire","court","unknown"}
+DISCLOSURE = {"named","role_described","unattributed"}
+RELATIONS = {"first","quotes","paraphrases","translates","republishes","adds_independent_evidence","revises","disputes","withdraws","unclear"}
+PTYPES = {"statement","article_body","headline","report","status_page","court_filing"}
+STRENGTH = {"stronger","same","weaker","n/a"}
+STATUS = {"open","corroborated","disputed","narrowed","withdrawn"}
+ATTR = {}
 DATE = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
 
 def load(p, default):
@@ -89,12 +96,11 @@ def quoted_bits(text):
     return [m for m in re.findall(r'["“]([^"“”]{8,})["”]', text or "") if len(m.split()) >= 2]
 
 def claims_of(e):
+    """(wording, url, label, statement) for every verbatim statement in the entry's attribution."""
     out = []
-    c = e.get("ai_claim") or {}
-    if c.get("quote"): out.append((c["quote"], c.get("url", ""), "AI claim"))
-    for t in e.get("trail", []):
-        for q in quoted_bits(t.get("said", "")):
-            out.append((q, t.get("url", ""), "claim trail " + t.get("date", "")))
+    for st in (ATTR.get(e.get("attribution_id")) or {}).get("statements", []):
+        if st.get("wording"):
+            out.append((st["wording"], st.get("url", ""), "statement " + st.get("statement_id", "?"), st))
     return out
 
 def found(quote, text):
@@ -116,59 +122,84 @@ def check_fields(e):
         except Exception:
             r.append("coordinates are not numbers")
     if e.get("kind") not in KINDS: r.append("kind is not tool/actor/unspecified")
-    if e.get("confidence") not in LEVELS: r.append("confidence is not confirmed/reported/suspected")
     if e.get("reach") not in REACH: r.append("reach is not local/regional/national")
     if any(s not in SECTORS for s in e.get("sectors", [])): r.append("unknown sector")
     for k in ("first_reported", "last_update"):
         if e.get(k) and not DATE.match(e[k]): r.append(f"{k} is not a date")
     if e.get("first_reported", "") > TODAY: r.append("first_reported is in the future")
-    for t in e.get("trail", []):
-        if t.get("level") not in TRAIL_LEVELS: r.append("trail item has an unknown level")
-        if not DATE.match(t.get("date", "")): r.append("trail item has no valid date")
-    if e.get("trail") and e["trail"][-1].get("level") not in (e.get("confidence"), "withdrawn"):
-        r.append("confidence does not match the latest claim-trail level")
+    a = ATTR.get(e.get("attribution_id"))
+    if not a: r.append("attribution_id does not match any attribution")
+    else:
+        if a.get("status") not in STATUS: r.append("attribution status is not allowed")
+        ids = set()
+        for st in a.get("statements", []):
+            sid = st.get("statement_id", "?")
+            ids.add(sid)
+            if not DATE.match(st.get("date", "")): r.append(f"statement {sid}: no valid date")
+            if st.get("claimant_role") not in ROLES: r.append(f"statement {sid}: unknown claimant_role")
+            if st.get("claimant_disclosure") not in DISCLOSURE: r.append(f"statement {sid}: unknown claimant_disclosure")
+            if st.get("relation_to_prior") not in RELATIONS: r.append(f"statement {sid}: unknown relation_to_prior")
+            if st.get("pub_type") not in PTYPES: r.append(f"statement {sid}: unknown pub_type")
+            if st.get("strength_change") not in STRENGTH: r.append(f"statement {sid}: unknown strength_change")
+            if st.get("prior") and st["prior"] not in ids: r.append(f"statement {sid}: prior {st['prior']} is not an earlier statement")
+            if not st.get("wording") and not st.get("paraphrase"): r.append(f"statement {sid}: neither wording nor paraphrase")
+            if not st.get("url", "").startswith("http"): r.append(f"statement {sid}: no URL")
     for s in e.get("sources", []):
         if not s.get("url", "").startswith("http"): r.append("a source has no URL")
     return r
 
+def first_word(name):
+    words = [w for w in re.findall(r"[A-Za-zÀ-ÿ]{4,}", name or "") if w.lower() not in {"private","sector","cybersecurity","source","briefed","some","cases","office","chief","information","officer","assistant","director","charge","quoting","prime","minister"}]
+    return words[0].lower() if words else ""
+
 def check_entry(e):
     reasons, warnings = check_fields(e), []
     paywalled = {s["url"] for s in e.get("sources", []) if s.get("paywalled")}
-    # 1. verbatim claims
-    for quote, url, where in claims_of(e):
-        if not url:
-            reasons.append(f"{where}: quote has no URL"); continue
-        st, body, _ = fetch(url)
-        if body and found(quote, page_text(body)):
-            if url in paywalled: warnings.append(f"{where}: verified against the free text of a paywalled page")
-            continue
-        snap = (e.get("archives") or {}).get(url) or wayback_latest(url)
-        if snap:
-            st2, body2, _ = fetch(snap, timeout=60)
-            if body2 and found(quote, page_text(body2)):
-                warnings.append(f"{where}: verified against the archived copy (live page HTTP {st or 'error'})")
+    cl = claims_of(e); matched = 0
+    for quote, url, where, st in cl:
+        st_code, body, _ = fetch(url)
+        text = page_text(body) if body else ""
+        via = "live page"
+        if not (text and found(quote, text)):
+            snap = (e.get("archives") or {}).get(url) or wayback_latest(url)
+            text2 = page_text(fetch(snap, timeout=60)[1]) if snap else ""
+            if text2 and found(quote, text2):
+                text, via = text2, "archived copy"
+            else:
+                reasons.append(f"{where}: quote not matched at {url} (HTTP {st_code or 'error'})" + (" [paywalled]" if url in paywalled else ""))
                 continue
-        reasons.append(f"{where}: quote not found verbatim at {url} (HTTP {st or 'error'})" + (" [paywalled]" if url in paywalled else ""))
-    # 2. archives
+        matched += 1
+        if via != "live page": warnings.append(f"{where}: quote matched in the archived copy only")
+        if url in paywalled: warnings.append(f"{where}: matched against the free text of a paywalled page")
+        # speaker and scope: can only be flagged, not proven
+        w = first_word(st.get("claimant", ""))
+        if w and w not in text: warnings.append(f"{where}: possible speaker mismatch ('{st.get('claimant')}' not named on the page)")
+        v = first_word(e.get("short") or e.get("victim", ""))
+        if v and v not in text and not e.get("group"): warnings.append(f"{where}: possible scope mismatch ('{e.get('short') or e.get('victim')}' not named on the page)")
     arch = dict(e.get("archives") or {})
-    urls = [s["url"] for s in e.get("sources", [])] + [c[1] for c in claims_of(e) if c[1]]
-    for u in dict.fromkeys(urls):
+    urls = [s["url"] for s in e.get("sources", [])] + [c[1] for c in cl if c[1]]
+    urls = list(dict.fromkeys(urls)); unavailable = []
+    for u in urls:
         if u in arch: continue
         a = wayback_latest(u) or wayback_save(u)
         if a: arch[u] = a
-        else: reasons.append(f"no archived copy could be made of {u}")
+        else:
+            unavailable.append(u); reasons.append(f"source unavailable for archiving: {u}")
         time.sleep(3)
     e["archives"] = arch
-    return reasons, warnings
+    summary = f"quotes matched {matched} of {len(cl)} · sources archived {sum(1 for u in urls if u in arch)} of {len(urls)}" + (f" · {len(unavailable)} source unavailable" if unavailable else "")
+    return reasons, warnings, summary
 
 def digest(e):
     x = {k: v for k, v in e.items() if k != "archives"}
+    x["_attribution"] = ATTR.get(e.get("attribution_id"))
     return hashlib.sha256(json.dumps(x, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
 
 def main():
     staging = load("data/staging.json", None)
     if staging is None:
         print("no data/staging.json; nothing to do"); return
+    ATTR.clear(); ATTR.update(staging.get("attributions", {}))
     live = load("data/events.json", {"incidents": []})
     checks = load("data/checks.json", None)
     audit = checks is None
@@ -183,9 +214,9 @@ def main():
         if prev and prev.get("hash") == h and prev.get("status") == "pass":
             e["archives"] = prev.get("archives", e.get("archives", {}))
             out.append(e); continue
-        reasons, warnings = check_entry(e)
+        reasons, warnings, summary = check_entry(e)
         checks[e["id"]] = {"hash": h, "status": "fail" if reasons else "pass", "reasons": reasons,
-                           "warnings": warnings, "archives": e.get("archives", {}), "checked": TODAY}
+                           "warnings": warnings, "summary": summary, "archives": e.get("archives", {}), "checked": TODAY}
         if not reasons:
             out.append(e); continue
         was_live = e["id"] in live_by

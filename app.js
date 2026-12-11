@@ -1,189 +1,218 @@
 (function(){
   'use strict';
   var DAY = 86400000;
-  var VIEWS = {
-    CA:  [[42,-128],[58,-55]],
-    US:  [[24.5,-125],[49.5,-66.5]],
-    ALL: [[24.5,-141],[70,-52]]
-  };
+  var VIEWS = { CA:[[42,-128],[58,-55]], US:[[24.5,-125],[49.5,-66.5]], ALL:[[24.5,-141],[70,-52]] };
   var PROV = {AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
   var STATES = {AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
-  var CONF_LABEL = {confirmed:'Confirmed',reported:'Reported',suspected:'Suspected'};
-  var KIND_LABEL = {tool:'AI as the tool',actor:'AI as the actor',unspecified:'AI named, role not said'};
-  var STATE_LABEL = {'new':'New',ongoing:'Ongoing',historical:'Historical'};
+  var SECTORS = {health:'Hospitals and health',government:'Cities and governments',schools:'Schools',banks:'Banks and payments',telecom:'Telecom',retail:'Retail',other:'Other'};
+  var KIND_LABEL = {tool:'AI as the tool',actor:'AI as the actor',unspecified:'AI named, role not explained'};
+  var STATE_LABEL = {'new':'New','ongoing':'Ongoing','resolved':'Resolved','quiet':'No public update in 90 days'};
+  var REACH_LABEL = {local:'Local',regional:'Province or state',national:'Nationwide'};
+  var ROLE_LABEL = {government:'Government statement',affected_org:'Affected organization',ai_developer:'AI developer',security_vendor:'Security source',investigator:'Investigator',news_outlet:'News outlet',wire:'Wire service',court:'Court filing',unknown:'Unattributed'};
+  var DISC_LABEL = {named:'named',role_described:'unnamed, role described',unattributed:'unattributed'};
+  var REL_LABEL = {first:'First public claim',quotes:'Quotes',paraphrases:'Paraphrases',translates:'Translates',republishes:'Republishes',adds_independent_evidence:'Adds independent evidence',revises:'Revises',disputes:'Disputes',withdraws:'Withdraws',unclear:'Relation unclear'};
+  var PTYPE_LABEL = {statement:'statement',article_body:'article body',headline:'headline',report:'report',status_page:'status page',court_filing:'court filing'};
+  var STATUS_LABEL = {open:'No independent evidence published',corroborated:'Independently corroborated',disputed:'Disputed',narrowed:'Narrowed',withdrawn:'Withdrawn'};
+  var FEATURED = 'ca-interac-2026-11';
 
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function day(s){var p=String(s).split('-');return Date.UTC(+p[0],(+p[1]||1)-1,+p[2]||1);}
-  function fmt(s){
-    if(!s) return '';
-    var p=String(s).split('-'), m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-    return (p[2]?(+p[2])+' ':'')+m[(+p[1]||1)-1]+' '+p[0];
-  }
+  function fmt(s){ if(!s) return ''; var p=String(s).split('-'), m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']; return (p[2]?(+p[2])+' ':'')+m[(+p[1]||1)-1]+' '+p[0]; }
   function today(){var d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate());}
-  var SECTORS={health:'Hospitals and health',government:'Cities and governments',schools:'Schools',banks:'Banks and payments',telecom:'Telecom',retail:'Retail',other:'Other'};
-  var sector='ALL';
-  var RANK={withdrawn:0,suspected:1,reported:2,confirmed:3};
-  function trailMoves(e){
-    var t=e.trail||[], down=false, up=false;
-    for(var i=1;i<t.length;i++){
-      var a=RANK[t[i-1].level], b=RANK[t[i].level];
-      if(b<a) down=true; if(b>a) up=true;
-    }
-    return {down:down,up:up};
-  }
-  var START=day('2026-05-12'), ref=null; // ref = slider date (ms); null = today
+
+  var START=day('2026-05-12'), ref=null, view='CA', sector='ALL';
+  var all=[], ATTR={}, CHECKS={};
   function now(){return ref==null?today():ref;}
+  function visible(e){return ref==null || day(e.first_reported)<=ref;}
   function stateOf(e){
-    var n=now(), last=Math.min(day(e.last_update||e.first_reported), n);
+    var n=now(), lastU=day(e.last_update||e.first_reported);
     if(n-day(e.first_reported)<=7*DAY) return 'new';
-    if((e.resolved && ref==null) || (e.resolved && n>=day(e.last_update||e.first_reported)) || n-last>90*DAY) return 'historical';
+    if(e.resolved && n>=lastU) return 'resolved';
+    if(n-Math.min(lastU,n)>90*DAY) return 'quiet';
     return 'ongoing';
   }
-  function confOf(e){
-    if(ref==null||!e.trail||!e.trail.length) return e.confidence;
-    var c=null; e.trail.forEach(function(t){if(day(t.date)<=ref && t.level!=='withdrawn') c=t.level;});
-    return c||e.confidence;
+  function stmts(e){
+    var a=ATTR[e.attribution_id]||{statements:[]};
+    return a.statements.filter(function(s){return ref==null || day(s.date)<=ref;});
   }
-  function visible(e){return ref==null || day(e.first_reported)<=ref;}
+  function leadLabel(e){
+    var s=stmts(e)[0]; if(!s) return 'No AI claim public yet';
+    var bits=[ROLE_LABEL[s.claimant_role]||s.claimant_role];
+    if(s.claimant_disclosure!=='named') bits.push(DISC_LABEL[s.claimant_disclosure]);
+    if(s.hedged) bits.push('tentative');
+    return bits.join(' · ');
+  }
+  function leadLine(e){
+    var s=stmts(e)[0]; if(!s) return '';
+    return esc(s.claimant)+(s.wording?': <q>'+esc(s.wording)+'</q>':': '+esc(s.paraphrase||''));
+  }
+  function wave(e){ return e.group ? all.filter(function(x){return x.group===e.group;}) : [e]; }
+  function byId(id){return all.filter(function(x){return x.id===id;})[0];}
 
   var map = L.map('map',{zoomControl:true,minZoom:2,worldCopyJump:true});
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
-    maxZoom:18,
-    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-  }).addTo(map);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
   map.fitBounds(VIEWS.CA);
-
   var cluster = L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40,spiderfyOnMaxZoom:true});
   map.addLayer(cluster);
-  var all=[], view='CA';
+  function icon(e){ return L.divIcon({className:'',iconSize:[18,18],iconAnchor:[9,9],html:'<div class="fm '+e.kind+' s-'+e._state+'"><i></i></div>'}); }
 
-  function icon(e){
-    return L.divIcon({className:'',iconSize:[18,18],iconAnchor:[9,9],
-      html:'<div class="fm '+e.kind+' c-'+e._conf+' s-'+e._state+'"><i></i></div>'});
+  function shown(){
+    return all.filter(function(e){
+      if(!visible(e)) return false;
+      if(view!=='ALL' && e.country!==view) return false;
+      if(sector!=='ALL' && (e.sectors||[]).indexOf(sector)<0) return false;
+      return true;
+    });
   }
 
-  var REACH_LABEL={local:'Local',regional:'Province or state',national:'Nationwide'};
   function render(){
+    all.forEach(function(e){e._state=stateOf(e);});
+    var list=shown();
     cluster.clearLayers();
     var tray={CA:[],US:[]};
-    all.forEach(function(e){
-      if(!visible(e)) return;
-      e._state=stateOf(e); e._conf=confOf(e);
-      if(view!=='ALL' && e.country!==view) return;
-      if(sector!=='ALL' && (e.sectors||[]).indexOf(sector)<0) return;
+    list.forEach(function(e){
       if(e.reach==='national'){ tray[e.country].push(e); return; }
       var m=L.marker([e.lat,e.lng],{icon:icon(e),title:e.title,keyboard:true});
-      m.bindTooltip('<b>'+esc(e.title)+'</b><br>'+esc(e.place)+' · '+STATE_LABEL[e._state]+' · '+CONF_LABEL[e._conf],{className:'ft',direction:'top',offset:[0,-8]});
-      m.on('click',function(){showDetail(e);});
+      m.bindTooltip('<b>'+esc(e.title)+'</b><br>'+esc(leadLabel(e))+'<br>'+STATE_LABEL[e._state],{className:'ft',direction:'top',offset:[0,-8]});
+      m.on('click',function(){open(e);});
       cluster.addLayer(m);
     });
     var t=document.getElementById('tray'), h='';
     ['CA','US'].forEach(function(cc){
       if(!tray[cc].length) return;
       h+='<div class="trayrow"><span class="traylab">Nationwide in '+(cc==='CA'?'Canada':'the US')+'</span>'+tray[cc].map(function(e){
-        return '<button type="button" class="chip" data-id="'+esc(e.id)+'" title="'+esc(e.title)+' · '+STATE_LABEL[e._state]+' · '+CONF_LABEL[e._conf]+'"><span class="fm mini '+e.kind+' c-'+e._conf+' s-'+e._state+'"><i></i></span>'+esc(e.short||e.victim.split(' (')[0])+'</button>';
+        return '<button type="button" class="chip" data-id="'+esc(e.id)+'" title="'+esc(e.title)+'"><span class="fm mini '+e.kind+' s-'+e._state+'"><i></i></span>'+esc(e.short||e.victim.split(' (')[0])+'</button>';
       }).join('')+'</div>';
     });
     t.innerHTML=h; t.hidden=!h;
-    t.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){showDetail(all.filter(function(x){return x.id===b.getAttribute('data-id');})[0]);};});
+    t.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){open(byId(b.getAttribute('data-id')));};});
+    renderList(list);
+    counts(list);
   }
 
-  function showDetail(e){
-    var d=document.getElementById('detail');
-    var c=e.ai_claim||{};
-    var h='<button class="close" type="button">Close</button>';
+  function renderList(list){
+    var seen={}, rows=[];
+    list.slice().sort(function(a,b){return b.first_reported.localeCompare(a.first_reported)||a.title.localeCompare(b.title);}).forEach(function(e){
+      if(e.group){ if(seen[e.group]) return; seen[e.group]=1; }
+      rows.push(e);
+    });
+    document.getElementById('list').innerHTML = rows.length ? rows.map(function(e){
+      var w=e.group?list.filter(function(x){return x.group===e.group;}):[e];
+      var title = e.group ? esc(e.group_title||e.title)+'<span class="cnt">'+w.length+' affected systems · 1 shared AI attribution</span>' : esc(e.title);
+      return '<li><a href="#'+esc(e.id)+'" data-id="'+esc(e.id)+'"><span class="lt">'+title+'</span>'+
+        '<span class="lm">'+esc(e.group?w.map(function(x){return x.region;}).join(', '):e.place)+' · '+REACH_LABEL[e.reach]+' · '+KIND_LABEL[e.kind]+' · '+STATE_LABEL[e._state]+'</span>'+
+        '<span class="ll"><b>'+esc(leadLabel(e))+'.</b> '+leadLine(e)+'</span></a></li>';
+    }).join('') : '<li class="empty">No entries match.</li>';
+    document.querySelectorAll('#list a').forEach(function(a){a.onclick=function(ev){ev.preventDefault();var id=a.getAttribute('data-id');open(byId(id),true);history.replaceState(null,'','#'+id);};});
+  }
+
+  function trailHTML(e, compact){
+    var ss=stmts(e);
+    if(!ss.length) return '<p class="method">No AI claim had been made public by this date.</p>';
+    return '<ol class="stmts'+(compact?' compact':'')+'">'+ss.map(function(s){
+      var flags=[];
+      if(s.strength_change==='stronger') flags.push('<span class="flagw">Stronger wording, no new evidence</span>');
+      if(s.strength_change==='weaker') flags.push('<span class="flagw">Weaker wording</span>');
+      if(s.relation_to_prior==='adds_independent_evidence') flags.push('<span class="flagw ok">Adds evidence</span>');
+      if(s.hedged) flags.push('<span class="flagw soft">Hedged</span>');
+      var words = s.wording ? '<q lang="'+esc(s.lang)+'">'+esc(s.wording)+'</q>'+(s.translation?'<span class="tr">Translation: “'+esc(s.translation)+'”</span>':'') : '<span class="para">Paraphrase: '+esc(s.paraphrase||'')+'</span>';
+      return '<li><div class="sh"><span class="d">'+fmt(s.date)+'</span> <b>'+esc(s.claimant)+'</b> <span class="role">'+esc(ROLE_LABEL[s.claimant_role]||'')+', '+esc(DISC_LABEL[s.claimant_disclosure]||'')+'</span></div>'+
+        '<div class="sw">'+words+'</div>'+
+        '<div class="sm">'+esc(REL_LABEL[s.relation_to_prior]||s.relation_to_prior)+' · '+esc(PTYPE_LABEL[s.pub_type]||s.pub_type)+' in '+(s.url?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.publication)+'</a>':esc(s.publication))+(compact?'':' · basis: '+esc(s.basis_disclosed))+'</div>'+
+        (flags.length?'<div class="sf">'+flags.join(' ')+'</div>':'')+
+        (s.note&&!compact?'<div class="sn">'+esc(s.note)+'</div>':'')+'</li>';
+    }).join('')+'</ol>';
+  }
+
+  function open(e, pan){
+    if(!e) return;
+    var d=document.getElementById('detail'), a=ATTR[e.attribution_id]||{}, w=wave(e), ck=CHECKS[e.id];
+    var h='<button class="close" type="button">Back to the list</button>';
     h+='<h2>'+esc(e.title)+'</h2>';
-    h+='<p class="meta">'+(e.reach==='national'?'Headquartered in ':'')+esc(e.place)+' · '+(e.sectors||[]).map(function(k){return SECTORS[k]||k;}).join(', ')+' ('+esc(e.sector)+')'+'<br>First reported '+fmt(e.first_reported)+(e.last_update&&e.last_update!==e.first_reported?' · last update '+fmt(e.last_update):'')+'</p>';
-    h+='<p><span class="tag '+e.confidence+'">'+CONF_LABEL[e.confidence]+'</span><span class="tag plain">'+KIND_LABEL[e.kind]+'</span><span class="tag plain">'+STATE_LABEL[e._state]+'</span></p>';
-    h+='<p><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>';
-    h+='<div class="claim">'+(c.quote?'<q>'+esc(c.quote)+'</q>':'<i>No direct statement naming AI.</i>')+'<span class="who">Who says AI was involved: '+esc(c.who)+'</span></div>';
+    h+='<p class="meta">'+(e.reach==='national'?'Nationwide · headquartered in ':REACH_LABEL[e.reach]+' · ')+esc(e.place)+' · '+(e.sectors||[]).map(function(k){return SECTORS[k]||k;}).join(', ')+'<br>'+
+       KIND_LABEL[e.kind]+' · '+STATE_LABEL[e._state]+' · first reported '+fmt(e.first_reported)+(e.last_update&&e.last_update!==e.first_reported?', last update '+fmt(e.last_update):'')+'</p>';
+    h+='<div class="lead"><span class="ll2">'+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>';
+    if(w.length>1) h+='<p class="cnt">'+w.length+' affected systems · 1 shared AI attribution</p>';
+    h+='<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(a.status_note||'')+'</p></div>';
+    h+='<h3>Who said what, in order</h3>'+trailHTML(e,false);
+    h+='<h3>What was disrupted</h3><p><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>';
     if(e.note) h+='<div class="note"><b>Our note.</b> '+esc(e.note)+'</div>';
     if(e.unchecked&&e.unchecked.length) h+='<p class="flag">Unchecked: '+e.unchecked.map(esc).join(' ')+'</p>';
-    if(e.trail&&e.trail.length){
-      h+='<h3>Claim trail</h3><ol class="trail">'+e.trail.map(function(t){
-        var lv=t.level==='withdrawn'?'<span class="tag withdrawn">Walked back</span>':'<span class="tag '+t.level+'">'+CONF_LABEL[t.level]+'</span>';
-        return '<li><span class="d">'+fmt(t.date)+'</span> '+lv+' <b>'+esc(t.who)+'</b>: '+esc(t.said)+(t.url?' <a href="'+esc(t.url)+'" target="_blank" rel="noopener">source</a>':'')+'</li>';
-      }).join('')+'</ol>';
-    }
+    if(ck&&ck.summary) h+='<p class="checks">Automatic checks, '+fmt(ck.checked)+': '+esc(ck.summary)+'</p>';
     h+='<h3>Sources</h3><ol class="srcs">'+(e.sources||[]).map(function(s){
-      return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.lang==='fr'?' <i>(in French)</i>':'')+(s.paywalled?' <i>(paywalled)</i>':'')+((e.archives||{})[s.url]?' · <a href="'+esc(e.archives[s.url])+'" target="_blank" rel="noopener">archived copy</a>':'')+(s.type==='security-firm'?' <i>(security firm)</i>':'')+'</li>';
+      var arch=(e.archives||{})[s.url];
+      return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.lang==='fr'?' (in French)':'')+(s.paywalled?' (paywalled)':'')+(s.type==='security-firm'?' (security firm)':'')+
+        ' · '+(arch?'<a href="'+esc(arch)+'" target="_blank" rel="noopener">source archived</a>':'<span class="flag">no archived copy yet</span>')+'</li>';
     }).join('')+'</ol>';
-    if(e.group){
-      var sibs=all.filter(function(x){return x.group===e.group && x.id!==e.id;});
-      if(sibs.length) h+='<p class="method">Part of a wave of '+(sibs.length+1)+' linked entries on this map.</p>';
-    }
-    d.innerHTML=h; d.hidden=false;
-    d.querySelector('.close').onclick=function(){d.hidden=true;};
+    h+='<p class="method">Link to this entry: <a href="#'+esc(e.id)+'">#'+esc(e.id)+'</a></p>';
+    d.innerHTML=h; d.hidden=false; document.getElementById('overview').hidden=true;
+    d.querySelector('.close').onclick=function(){d.hidden=true;document.getElementById('overview').hidden=false;history.replaceState(null,'',location.pathname+location.search);};
     document.getElementById('panel').scrollTop=0;
+    if(pan && e.reach!=='national'){ if(view!=='ALL'&&e.country!==view) setView('ALL'); map.setView([e.lat,e.lng],8,{animate:false}); }
   }
 
-  function counts(){
-    var t={confirmed:0,reported:0,suspected:0}, seen={}, claims=[];
-    // A wave that rests on one attribution counts as one claim: same group, same level, same quoted claim.
-    all.forEach(function(e){
-      var c=e.ai_claim||{};
-      var key=e.group ? e.group+'|'+e.confidence+'|'+(c.who||'')+'|'+(c.quote||'') : e.id;
-      if(seen[key]) return; seen[key]=1; claims.push(e);
+  function counts(list){
+    var attrIds={}; list.forEach(function(e){ if(stmts(e).length) attrIds[e.attribution_id]=1; });
+    var ids=Object.keys(attrIds), nS=0, byRole={}, stronger=0, evidence=0, reworded=0, unnamed=0;
+    ids.forEach(function(id){
+      var ss=(ATTR[id].statements||[]).filter(function(s){return ref==null||day(s.date)<=ref;});
+      nS+=ss.length;
+      var r=ss[0].claimant_role; byRole[r]=(byRole[r]||0)+1;
+      if(ss[0].claimant_disclosure!=='named') unnamed++;
+      ss.forEach(function(s){
+        if(s.strength_change==='stronger' && s.relation_to_prior!=='adds_independent_evidence') stronger++;
+        if(s.relation_to_prior==='adds_independent_evidence') evidence++;
+        if(['quotes','paraphrases','translates','republishes'].indexOf(s.relation_to_prior)>=0) reworded++;
+      });
     });
-    claims.forEach(function(e){t[e.confidence]++;});
+    document.getElementById('units').innerHTML='<b>'+list.length+'</b> affected places · <b>'+ids.length+'</b> distinct AI attributions · <b>'+nS+'</b> public statements';
+    document.getElementById('who').innerHTML='<tr class="hd"><td>Who first made the AI claim</td><td class="n">Attributions</td></tr>'+
+      Object.keys(ROLE_LABEL).filter(function(k){return byRole[k];}).map(function(k){return '<tr><td>'+ROLE_LABEL[k]+'</td><td class="n">'+byRole[k]+'</td></tr>';}).join('')+
+      (unnamed?'<tr><td><i>of which an unnamed source</i></td><td class="n">'+unnamed+'</td></tr>':'');
+    document.getElementById('moves').innerHTML='Statements that added independent evidence: <b>'+evidence+'</b><br>Statements that quoted, reworded or translated an earlier one: <b>'+reworded+'</b><br>Rewordings stronger than their source: <b>'+stronger+'</b>';
     var hq={CA:{},US:{}}, aff={CA:{},US:{}}, nat={CA:0,US:0}, tot={CA:0,US:0};
-    all.forEach(function(e){
-      var c=e.country; tot[c]++;
-      hq[c][e.region]=(hq[c][e.region]||0)+1;
-      if(e.reach==='national') nat[c]++; else aff[c][e.region]=(aff[c][e.region]||0)+1;
-    });
-    document.getElementById('tally').innerHTML=['confirmed','reported','suspected'].map(function(k){
-      return '<div class="'+k+'"><b>'+t[k]+'</b><span>'+CONF_LABEL[k]+'</span></div>';}).join('');
-    var down=0, up=0;
-    claims.forEach(function(e){var m=trailMoves(e); if(m.down) down++; if(m.up) up++;});
-    document.getElementById('claimnote').textContent=all.length+' places, '+claims.length+' distinct AI claims. A wave that rests on one attribution counts as one claim.';
-    document.getElementById('moves').innerHTML='AI claims later walked back: <b>'+down+'</b><br>AI claims later firmed up: <b>'+up+'</b>';
+    list.forEach(function(e){ var c=e.country; tot[c]++; hq[c][e.region]=(hq[c][e.region]||0)+1; if(e.reach==='national') nat[c]++; else aff[c][e.region]=(aff[c][e.region]||0)+1; });
     function table(cc,names,keys){
-      var head='<tr class="hd"><td></td><td class="n">Head&shy;quartered</td><td class="n">Affected</td></tr>';
-      var body=keys.map(function(k){return '<tr><td>'+esc(names[k]||k)+'</td><td class="n">'+(hq[cc][k]||0)+'</td><td class="n">'+(aff[cc][k]||0)+'</td></tr>';}).join('');
-      return head+body+'<tr><td>Nationwide</td><td class="n">–</td><td class="n">'+nat[cc]+'</td></tr><tr class="total"><td>Entries</td><td class="n">'+tot[cc]+'</td><td class="n">'+tot[cc]+'</td></tr>';
+      return '<tr class="hd"><td></td><td class="n">Head&shy;quartered</td><td class="n">Affected</td></tr>'+keys.map(function(k){return '<tr><td>'+esc(names[k]||k)+'</td><td class="n">'+(hq[cc][k]||0)+'</td><td class="n">'+(aff[cc][k]||0)+'</td></tr>';}).join('')+
+        '<tr><td>Nationwide</td><td class="n">–</td><td class="n">'+nat[cc]+'</td></tr><tr class="total"><td>Affected places</td><td class="n">'+tot[cc]+'</td><td class="n">'+tot[cc]+'</td></tr>';
     }
-    document.getElementById('counts-ca').innerHTML=table('CA',PROV,Object.keys(PROV));
-    var usKeys=Object.keys(STATES).filter(function(k){return hq.US[k]||aff.US[k];}).sort(function(a,b){return ((hq.US[b]||0)+(aff.US[b]||0))-((hq.US[a]||0)+(aff.US[a]||0))||a.localeCompare(b);});
-    document.getElementById('counts-us').innerHTML=table('US',STATES,usKeys);
-    var sec={};
-    all.forEach(function(e){(e.sectors||[]).forEach(function(k){sec[k]=(sec[k]||0)+1;});});
-    document.getElementById('counts-sector').innerHTML=Object.keys(SECTORS).map(function(k){
-      return '<tr><td>'+SECTORS[k]+'</td><td class="n">'+(sec[k]||0)+'</td></tr>';}).join('');
+    document.getElementById('counts-ca').innerHTML=table('CA',PROV,Object.keys(PROV).filter(function(k){return hq.CA[k]||aff.CA[k];}));
+    document.getElementById('counts-us').innerHTML=table('US',STATES,Object.keys(STATES).filter(function(k){return hq.US[k]||aff.US[k];}));
+    var sec={}; list.forEach(function(e){(e.sectors||[]).forEach(function(k){sec[k]=(sec[k]||0)+1;});});
+    document.getElementById('counts-sector').innerHTML=Object.keys(SECTORS).map(function(k){return '<tr><td>'+SECTORS[k]+'</td><td class="n">'+(sec[k]||0)+'</td></tr>';}).join('');
   }
 
-  document.querySelectorAll('.switch button').forEach(function(b){
-    b.addEventListener('click',function(){
-      view=b.getAttribute('data-view');
-      document.querySelectorAll('.switch button').forEach(function(x){x.classList.toggle('on',x===b);});
-      map.fitBounds(VIEWS[view]);
-      render();
-    });
-  });
+  function featured(){
+    var e=byId(FEATURED), box=document.getElementById('featured'); if(!e||!box) return;
+    box.innerHTML='<h2>How a claim changes: Interac</h2><p class="method">Interac said its breach used “AI-assisted methods.” Follow the wording through the French wire copy.</p>'+trailHTML(e,true)+
+      '<p><a href="#'+esc(e.id)+'" id="feat-open">Open the full Interac entry</a></p>';
+    document.getElementById('feat-open').onclick=function(ev){ev.preventDefault();open(e);history.replaceState(null,'','#'+e.id);};
+  }
 
+  function setView(v){
+    view=v;
+    document.querySelectorAll('.switch button').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-view')===v);});
+    map.fitBounds(VIEWS[v]); render();
+  }
+  document.querySelectorAll('.switch button').forEach(function(b){ b.addEventListener('click',function(){setView(b.getAttribute('data-view'));}); });
   var sel=document.getElementById('sector');
   sel.innerHTML='<option value="ALL">All sectors</option>'+Object.keys(SECTORS).map(function(k){return '<option value="'+k+'">'+SECTORS[k]+'</option>';}).join('');
   sel.addEventListener('change',function(){sector=sel.value;render();});
 
   var slider=document.getElementById('slider'), playBtn=document.getElementById('play'), dlab=document.getElementById('tdate'), timer=null;
-  var SPAN=Math.round((today()-START)/DAY);
-  slider.max=SPAN; slider.value=SPAN;
+  var SPAN=Math.round((today()-START)/DAY); slider.max=SPAN; slider.value=SPAN;
   function setDay(v){
-    v=+v; slider.value=v;
-    ref = v>=SPAN ? null : START+v*DAY;
-    var d=new Date(ref==null?today():ref);
-    dlab.textContent=(ref==null?'Today, ':'')+fmt(d.toISOString().slice(0,10));
-    render();
+    v=+v; slider.value=v; ref = v>=SPAN ? null : START+v*DAY;
+    dlab.textContent=(ref==null?'Public as of today, ':'Public by ')+fmt(new Date(ref==null?today():ref).toISOString().slice(0,10));
+    if(all.length){ render(); featured(); }
   }
-  slider.addEventListener('input',function(){stop();setDay(slider.value);});
   function stop(){if(timer){clearInterval(timer);timer=null;playBtn.textContent='Play';}}
+  slider.addEventListener('input',function(){stop();setDay(slider.value);});
   playBtn.addEventListener('click',function(){
     if(timer){stop();return;}
     if(+slider.value>=SPAN) setDay(0);
     playBtn.textContent='Pause';
-    timer=setInterval(function(){
-      var v=Math.min(SPAN,+slider.value+2); setDay(v); if(v>=SPAN) stop();
-    },120);
+    timer=setInterval(function(){var v=Math.min(SPAN,+slider.value+2); setDay(v); if(v>=SPAN) stop();},120);
   });
 
   fetch('data/baseline.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(b){
@@ -191,22 +220,18 @@
       return '<p><b>'+(i.country==='CA'?'Canada':'United States')+': '+esc(i.figure)+'</b> '+esc(i.label)+', '+esc(i.period)+'. <i>'+esc(i.caveat)+'</i> <a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(i.source)+'</a></p>';
     }).join('');
   }).catch(function(){});
+  fetch('data/checks.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(c){CHECKS=c;}).catch(function(){});
 
   fetch('data/events.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(data){
     document.getElementById('updated').textContent=fmt(data.updated);
-    all=(data.incidents||[]).map(function(e){e._state=stateOf(e);e._conf=e.confidence;return e;});
-    counts(); setDay(SPAN);
-    function fromHash(){
-      var h=decodeURIComponent(location.hash.slice(1));
-      var hit=all.filter(function(e){return e.id===h;})[0];
-      if(!hit) return;
-      if(view!=='ALL'&&hit.country!==view){document.querySelector('.switch button[data-view=ALL]').click();}
-      showDetail(hit); setTimeout(function(){map.setView([hit.lat,hit.lng],9,{animate:false});},350);
-    }
-    fromHash(); window.addEventListener('hashchange',fromHash);
+    ATTR=data.attributions||{};
+    all=data.incidents||[];
+    setDay(SPAN);
     if(data.excluded&&data.excluded.length){
       document.getElementById('excluded-wrap').innerHTML='<b>Looked at and left off:</b> '+data.excluded.map(function(x){return esc(x.what)+' ('+esc(x.why)+')';}).join('; ')+'.';
     }
+    function fromHash(){ var e=byId(decodeURIComponent(location.hash.slice(1))); if(e) setTimeout(function(){open(e,true);},300); }
+    fromHash(); window.addEventListener('hashchange',fromHash);
   }).catch(function(){
     document.getElementById('overview').insertAdjacentHTML('afterbegin','<p class="flag">The incident data could not be loaded.</p>');
   });

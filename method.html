@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How this record is kept · AI Fault Map</title>
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
-<body>
+<body class="doc">
 <header class="top">
   <div class="title">
     <h1><a href="./" style="color:inherit;text-decoration:none">AI Fault Map</a></h1>
@@ -17,41 +17,40 @@
 </header>
 <main class="page">
 
-<p>AI Fault Map records attacks linked to artificial intelligence that disrupt or breach public services and private businesses in Canada and the United States. It also records harm caused by AI agents acting on their own, even where no one meant to attack. It records who made the link and how firmly. It does not decide whether AI was involved.</p>
+<p>AI Fault Map records attacks linked to artificial intelligence that disrupt or breach public services and private businesses in Canada and the United States. It also records harm caused by AI agents acting on their own, even where no one meant to attack. Its subject is the public claim that AI was involved: who made it, in what words, what it drew on, and what happened to it. The map does not decide whether AI was involved.</p>
 
 <h2>What counts as an entry</h2>
-<p>An entry is an attack, or harm done by an AI agent, that disrupts or breaches a public service, an institution or a business in Canada or the United States, where a news outlet or a government body has linked it to AI. That includes ransomware, intrusions, account takeovers, deepfake and AI-written fraud and harm done by AI agents themselves, whether or not anyone intended it. The record begins with the Hugging Face incident: pre-release OpenAI agents first got into systems on 12 May 2026 and reached Hugging Face's production servers before OpenAI raised the alert on 19 July.</p>
-<p>Incidents with no reported AI link are not entered, however large. Some that were looked at and left off are listed on the map with the reason.</p>
+<p>An entry is an attack, or harm done by an AI agent, that disrupts or breaches a public service, an institution or a business in Canada or the United States, where someone has publicly linked it to AI. That includes ransomware, intrusions, account takeovers, deepfake and AI-written fraud, and harm done by AI agents themselves, whether or not anyone intended it. The record begins with the Hugging Face incident: OpenAI's pre-release models made their first entry into systems on 12 May 2026 and reached Hugging Face's production servers before OpenAI raised the alert on 19 July. Incidents with no public AI link are not entered, however large. Some that were looked at and left off are listed on the map with the reason.</p>
+
+<h2>How each claim is recorded</h2>
+<p>The map does not grade claims as confirmed or unconfirmed. A government statement can be tentative, and a headline can sound certain while adding nothing. Instead, every public statement about AI's involvement is recorded on its own, with:</p>
+<ul>
+  <li><b>Who made it</b>: a government, the affected organization, an AI developer, a security source, an investigator, a news outlet or a wire service, and whether they are named, described by role only, or unattributed.</li>
+  <li><b>What they said</b>: the original wording, with its hedges, in the original language with a translation where needed. It notes whether the words come from a statement, an article body, a headline, a report or a status page. A statement that can only be paraphrased is marked as a paraphrase.</li>
+  <li><b>What it draws on</b>: whether it is the first public claim, or quotes, paraphrases, translates or republishes an earlier one, adds independent evidence, revises, disputes or withdraws it. It also records whether the wording is stronger or weaker than its source, and what basis, if any, the speaker disclosed.</li>
+</ul>
+<p>Statements that rest on the same underlying claim are grouped into one <b>attribution</b>. The map counts attributions, not articles: five outlets repeating one source is one attribution with five statements. When one attribution covers a wave of attacks, each affected organization gets its own entry, but the wave counts once (for example, "10 affected systems · 1 shared AI attribution"). Each attribution also records <b>what happened to the claim</b>: no independent evidence published, independently corroborated, disputed, narrowed or withdrawn.</p>
+<p>An AI developer naming its own models makes a claim more specific. It does not count as independent corroboration.</p>
 
 <h2>We never attribute AI ourselves</h2>
-<p>Each entry quotes the person or body that linked the incident to AI, in their own words, with a link. Where the map adds context, it appears under <i>Our note</i> and is kept apart from the sourced facts. Claims that have not been checked against a primary source are marked <i>Unchecked</i>.</p>
+<p>Every link to AI comes from a quoted or paraphrased public statement, with a link. Context added by the map appears under <i>Our note</i>, kept apart from the sourced statements. Points not checked against a primary source are marked <i>Unchecked</i>.</p>
 
-<h2>How strong the AI claim is</h2>
+<h2>Tool, actor or unexplained</h2>
 <ul>
-  <li><b>Confirmed.</b> An official, or the organization that was hit, says AI was used. The marker is red. Official wording is often hedged ("appears to"); the quote shows exactly how.</li>
-  <li><b>Reported.</b> A credible news outlet says AI was involved, citing investigators or security firms. The marker is amber.</li>
-  <li><b>Suspected.</b> AI has been raised as a possibility but not established. The marker is grey-blue.</li>
-</ul>
-<p>The tallies count claims, not places. When one statement covers a wave of attacks on many organizations, each organization gets its own marker, but the wave counts once in the confirmed, reported and suspected totals, because it rests on one attribution.</p>
-<p>Claims change. Each entry carries a <b>claim trail</b>: a dated list of who said what about AI, and at what level. When a claim firms up, or is dropped or walked back, the trail shows it, and the panel counts how many claims have moved in each direction.</p>
-
-<h2>Tool, actor or unspecified</h2>
-<ul>
-  <li><b>AI as the tool</b> (circle): people used AI to carry out the attack, for example to find weaknesses, write phishing, or fake a voice.</li>
+  <li><b>AI as the tool</b> (circle): people used AI to carry out the attack.</li>
   <li><b>AI as the actor</b> (diamond): AI agents caused the harm themselves, with no person directing that harm.</li>
-  <li><b>Unspecified</b> (square): AI was named, but its role was not explained.</li>
+  <li><b>AI named, role not explained</b> (square): AI was named, but its role was not explained.</li>
 </ul>
+<p>The role is also written out on every entry; the shapes are a shorthand.</p>
 
-<h2>New, ongoing, historical</h2>
+<h2>Time</h2>
 <ul>
   <li><b>New</b> (pulsing): first reported in the last 7 days.</li>
   <li><b>Ongoing</b> (solid): the service is still disrupted, or the story is still developing.</li>
-  <li><b>Historical</b> (hollow): resolved, or nothing new for 90 days.</li>
+  <li><b>Resolved</b> (hollow): an outcome was reported, such as a service restored.</li>
+  <li><b>No public update in 90 days</b> (dashed): a gap in the public record, not an outcome.</li>
 </ul>
-<p>The timeline slider replays the record. States and claim levels are worked out as of the date on the slider.</p>
-
-<h2>Where the markers sit</h2>
-<p>Markers are placed at the affected organization's location, usually its headquarters. Where that is a stand-in, for instance a court where charges were laid, the entry says so. A wave that hits many organizations gets one marker for each, linked as a group.</p>
+<p>The timeline slider replays what was public by each date: which entries had been reported, and which statements had been made. It does not reconstruct what was happening on the ground.</p>
 
 <h2>Reach</h2>
 <p>Each entry records how far the harm reached: local (one site or city), provincial or state, or nationwide. A nationwide harm, such as an attack on federal networks or a national payment system, is not pinned to a headquarters. It sits in the nationwide tray above the map. The counts separate where an organization is headquartered from where a local or provincial harm landed.</p>
@@ -66,28 +65,34 @@
   <li>French-language news and regulators: Radio-Canada, La Presse, Le Devoir, La Presse Canadienne, regional Quebec outlets, and the Commission d'accès à l'information du Québec.</li>
   <li>US news: AP, Reuters, The New York Times, The Washington Post, NPR, CNN, NBC, Bloomberg, WIRED.</li>
   <li>Sector and security press: StateScoop, GovTech, Cybersecurity Dive, Healthcare Dive, K-12 Dive, The Record, BleepingComputer, The Register.</li>
-  <li>Local and regional news, found by search, where outages at cities, hospitals and school districts are usually first reported.</li>
+  <li>Local and regional news, found by search.</li>
   <li>Security-firm reports, labelled as such, because those firms also sell protection.</li>
 </ul>
-<p>Paywalled stories are logged from their headlines and free coverage, marked as paywalled, and checked when possible. Several stories about one incident are merged into one entry that lists every source.</p>
+<p>Paywalled stories are logged from their headlines and free coverage and marked as paywalled.</p>
 
-<h2>Checks before anything is published</h2>
-<p>Every new or changed entry passes automatic checks before it goes live. Each quoted AI claim must appear word for word at its source, or in an archived copy of it. Each source must have an archived copy in the Wayback Machine, linked from the entry. Required fields, dates and map coordinates are validated. An entry that fails is held back, and a change that fails leaves the last published version in place. Held entries are listed in the weekly report with the reason.</p>
-
-<h2>For scale</h2>
-<p>No public count of cyber incidents covers the same period as this record, in either country. The panel shows the nearest published counts, with their periods and what they measure, for scale only. The map does not calculate an AI-linked share from counts that do not match.</p>
-
-<h2>Updates</h2>
-<p>The record is searched and updated every morning, Eastern time. Entries go up without a separate approval step and are reviewed weekly. The full record is available as <a href="data/ai-fault-map.csv">CSV</a> and <a href="data/events.json">JSON</a>, and new entries as an <a href="feed.xml">RSS feed</a>.</p>
+<h2>What the automatic checks do, and what they don't</h2>
+<p>An AI agent carries out the daily update. A Claude model searches the sources, decides what qualifies, records the statements and writes the entries, following these rules. Its work then passes through automatic checks before publication, with no human approval step. Each entry shows the result:</p>
+<ul>
+  <li><b>Quote matched</b>: the recorded wording was found word for word at the source, or in an archived copy of it.</li>
+  <li><b>Source archived</b>: a copy of the source was saved to the Wayback Machine and is linked from the entry.</li>
+  <li><b>Source unavailable</b>: the source could not be archived or read.</li>
+</ul>
+<p>Required fields, dates and map coordinates are also validated. A new entry that fails is held back, and a change that fails leaves the last published version in place. The checks cannot establish that a quote is assigned to the right speaker or applied to the right organization. Where the speaker or the organization is not named on the source page, the entry is flagged for the weekly review, and nothing more is claimed.</p>
 
 <h2>What the map can't see</h2>
-<p>The record holds only what was reported. Most attacks are never made public: organizations settle quietly, restore from backups, or disclose only to a regulator.</p>
+<p>The record holds only what was made public. Most attacks are never disclosed: organizations settle quietly, restore from backups, or report only to a regulator.</p>
 <p>US federal and state breach-notification laws bring more incidents into public view than Canada's rules do. Part of the difference between the two countries on this map reflects disclosure, not attack rates.</p>
-<p>The sources lean English. French-language outlets are now searched every morning, but coverage of Quebec is still likely to lag coverage of English Canada.</p>
-<p>The daily update is carried out by an AI agent. A Claude model searches the sources, decides what qualifies, assigns claim levels and writes the entries, following the written rules on this page. Its judgements are visible in the data and open to correction like any other.</p>
+<p>The sources lean English. French-language outlets are searched every morning, but coverage of Quebec is still likely to lag coverage of English Canada.</p>
+<p>The record is assembled by an AI. Its judgements about what qualifies and how statements relate are visible in the data and open to correction.</p>
+
+<h2>Published incident totals</h2>
+<p>No public count of cyber incidents covers the same period as this record. The map's method note lists the nearest published totals, with their periods and what they measure, as context. They measure different things from this record, and no AI-linked share is calculated from them.</p>
+
+<h2>Open data</h2>
+<p>The full record is available as <a href="data/ai-fault-map.csv">CSV</a> and <a href="data/events.json">JSON</a>, with every statement, its relations and archive links. New entries are available as an <a href="feed.xml">RSS feed</a>.</p>
 
 <h2>Corrections</h2>
-<p>If an entry is wrong, out of date, or missing, <a href="https://github.com/davidgaertner/ai-fault-map/issues/new">open an issue on GitHub</a> with the entry's title and a link to your source. Corrections are made in the record and noted in the entry's claim trail.</p>
+<p id="corrections">If an entry is wrong, out of date, or missing, <a href="https://github.com/davidgaertner/ai-fault-map/issues/new">open an issue on GitHub</a> with the entry's title and a link to your source. Corrections are checked against sources and recorded in the entry's statements.</p>
 
 </main>
 </body>

@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Fault Map</title>
-<meta name="description" content="AI-linked attacks on public and private services in Canada and the United States, as reported, with how sure anyone is that AI was involved.">
+<meta name="description" content="Who said AI was behind attacks on public and private services in Canada and the United States, in their own words, and what happened to each claim.">
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <header class="top">
   <div class="title">
     <h1>AI Fault Map</h1>
-    <p class="sub">AI-linked attacks on public and private services in Canada and the United States, as reported.</p>
+    <p class="sub">Who said AI was behind attacks on services in Canada and the United States, in their own words, and what happened to each claim.</p>
   </div>
   <nav><a href="method.html">How this record is kept</a>
     <label class="sel">Sector <select id="sector"></select></label></nav>
@@ -26,65 +26,69 @@
 </header>
 
 <main class="layout">
-  <div class="mapwrap">
-    <div id="map" aria-label="Map of incidents"></div>
-    <div id="tray" class="tray" hidden></div>
-    <div class="timeline">
-      <button id="play" type="button">Play</button>
-      <input id="slider" type="range" min="0" step="1" aria-label="Date">
-      <span id="tdate"></span>
-    </div>
-  </div>
-
   <aside class="panel" id="panel">
     <section id="detail" hidden></section>
-
     <section id="overview">
-      <h2>The record</h2>
-      <p class="since">Since the Hugging Face incident, 12 May 2026. Updated <span id="updated"></span>.</p>
+      <div id="featured" class="featured"></div>
 
-      <div class="tally" id="tally"></div>
-      <p class="method" id="claimnote"></p>
+      <p class="units" id="units"></p>
+      <p class="since">Public record since the Hugging Face incident, 12 May 2026. Updated <span id="updated"></span>.</p>
+
+      <h3>Entries</h3>
+      <ul class="list" id="list"></ul>
+
+      <h3>The claims</h3>
+      <table class="counts" id="who"></table>
       <p class="moves" id="moves"></p>
-      <h3>For scale</h3>
-      <div class="baseline" id="baseline"></div>
 
-      <h3>Canada</h3>
-      <p class="method">Headquartered: where the organization is based. Affected: where a local or provincial harm landed. Nationwide entries are not pinned to one place; they sit in the tray above the map.</p>
-      <table class="counts" id="counts-ca"></table>
-      <h3>United States</h3>
-      <table class="counts" id="counts-us"></table>
+      <details><summary>Counts by place and sector</summary>
+        <p class="method">Headquartered: where the organization is based. Affected: where a local or provincial harm landed. Nationwide entries sit in the tray above the map.</p>
+        <h3>Canada</h3><table class="counts" id="counts-ca"></table>
+        <h3>United States</h3><table class="counts" id="counts-us"></table>
+        <h3>By sector</h3><table class="counts" id="counts-sector"></table>
+        <p class="method">An entry can count in more than one sector.</p>
+      </details>
 
-      <h3>By sector</h3>
-      <table class="counts" id="counts-sector"></table>
-      <p class="method">An entry can count in more than one sector.</p>
+      <details><summary>Method note: published incident totals</summary>
+        <div class="baseline" id="baseline"></div>
+      </details>
 
-      <h3>Reading the markers</h3>
-      <ul class="legend">
-        <li><span class="k swatch conf-confirmed"></span><b>Confirmed</b>: an official or the victim says AI was used.</li>
-        <li><span class="k swatch conf-reported"></span><b>Reported</b>: a credible outlet says so, citing investigators or security firms.</li>
-        <li><span class="k swatch conf-suspected"></span><b>Suspected</b>: AI has been floated, not established.</li>
-        <li><span class="k shape tool"></span><b>Circle</b>: AI as the tool (people using AI to attack).</li>
-        <li><span class="k shape actor"></span><b>Diamond</b>: AI as the actor (agents causing the harm).</li>
-        <li><span class="k shape unspecified"></span><b>Square</b>: AI named, role not said.</li>
-        <li><span class="k state new"></span><b>New</b>: first reported in the last 7 days.</li>
-        <li><span class="k state ongoing"></span><b>Ongoing</b>: still disrupted or still developing.</li>
-        <li><span class="k state historical"></span><b>Historical</b>: resolved, or nothing new for 90 days.</li>
-      </ul>
+      <details><summary>Reading the map</summary>
+        <ul class="legend">
+          <li><span class="k shape tool"></span><b>Circle</b>: AI as the tool (people using AI to attack).</li>
+          <li><span class="k shape actor"></span><b>Diamond</b>: AI as the actor (agents causing the harm).</li>
+          <li><span class="k shape unspecified"></span><b>Square</b>: AI named, role not explained.</li>
+          <li><span class="k state new"></span><b>New</b>: first reported in the last 7 days.</li>
+          <li><span class="k state ongoing"></span><b>Ongoing</b>: still disrupted or still developing.</li>
+          <li><span class="k state resolved"></span><b>Resolved</b>: a reported outcome.</li>
+          <li><span class="k state quiet"></span><b>No public update in 90 days</b>: a gap in the record, not an outcome.</li>
+        </ul>
+        <p class="method">Markers show where and what kind. Who made the AI claim, and how firmly, is given in words on every entry and in the list.</p>
+      </details>
 
       <h3>Method</h3>
-      <p class="method">Each entry records who said AI was involved, in their words, with links. The map does not make that attribution itself. <a href="method.html">How this record is kept</a>, and how to send a correction.</p>
+      <p class="method">Each entry quotes who said AI was involved, in their words, and links each statement to the one it draws on. The map does not make the attribution itself. <a href="method.html">How this record is kept</a>, and how to send a correction.</p>
       <p class="method" id="excluded-wrap"></p>
 
       <h3>Open data</h3>
       <p class="dl"><a href="data/ai-fault-map.csv" download>Download CSV</a> <a href="data/events.json" download>Download JSON</a> <a href="feed.xml">RSS feed</a></p>
-      <p class="method">The full record, with sources and claim trails. Free to reuse with credit to AI Fault Map.</p>
+      <p class="method">The full record, with sources, statements and archive links. Free to reuse with credit to AI Fault Map.</p>
     </section>
   </aside>
+
+  <div class="mapwrap">
+    <div id="map" aria-label="Map of affected places"></div>
+    <div id="tray" class="tray" hidden></div>
+    <div class="timeline">
+      <button id="play" type="button">Play</button>
+      <input id="slider" type="range" min="0" step="1" aria-label="Show what was public by this date">
+      <span id="tdate"></span>
+    </div>
+  </div>
 </main>
 
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>
