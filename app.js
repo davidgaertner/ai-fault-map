@@ -1,6 +1,9 @@
 (function(){
   'use strict';
   var DAY = 86400000;
+  // Correction form (Google Form, no account needed). Empty = GitHub Issues only.
+  var CORRECTION_FORM = '';
+  var ISSUES = 'https://github.com/davidgaertner/ai-fault-map/issues/new';
   var VIEWS = { CA:[[42,-128],[58,-55]], US:[[24.5,-125],[49.5,-66.5]], ALL:[[24.5,-141],[70,-52]] };
   var PROV = {AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
   var STATES = {AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
@@ -145,6 +148,7 @@
         ' · '+(arch?'<a href="'+esc(arch)+'" target="_blank" rel="noopener">source archived</a>':'<span class="flag">no archived copy yet</span>')+'</li>';
     }).join('')+'</ol>';
     h+='<p class="method">Link to this entry: <a href="#'+esc(e.id)+'">#'+esc(e.id)+'</a></p>';
+    h+='<p class="method">Something wrong or out of date? '+(CORRECTION_FORM?'<a href="'+esc(CORRECTION_FORM)+'" target="_blank" rel="noopener">Send a correction</a> (no account needed; mention #'+esc(e.id)+'), or ':'')+'<a href="'+ISSUES+'?title='+encodeURIComponent('Correction: '+e.id)+'" target="_blank" rel="noopener">'+(CORRECTION_FORM?'open a GitHub issue':'Open a GitHub issue')+'</a>.</p>';
     d.innerHTML=h; d.hidden=false; document.getElementById('overview').hidden=true;
     d.querySelector('.close').onclick=function(){d.hidden=true;document.getElementById('overview').hidden=false;history.replaceState(null,'',location.pathname+location.search);};
     document.getElementById('panel').scrollTop=0;

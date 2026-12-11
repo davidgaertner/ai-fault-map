@@ -28,7 +28,7 @@ Look for new or updated incidents since the last `updated` date in `data/events.
 - `resolved: true` only when an outcome is reported (service restored, case closed). Silence is not resolution; the map shows 90 quiet days separately.
 - Merge duplicate stories into `sources`. Tag French sources `lang: "fr"`. Paywalled: log from headline and free coverage, `paywalled: true`.
 - Things looked at and rejected go in `excluded` with a reason.
-- Corrections from GitHub issues (or the correction form, if added): check against sources, update the entry, add a statement if the claim changed.
+- Corrections come from two routes: GitHub issues, and the Google Form "AI Fault Map: send a correction" (form id 1JIv7ZdHqwdOipq6hl0pCJv4iR64pZw2vaXBolDCiAcw, owned by the maintainer, private). Its responses land in the private Google Sheet "AI Fault Map: send a correction (Responses)" in the same Drive; read it with the Google Sheets connector (find it with Google Drive search by that title). Check each correction against sources, update the entry, add a statement if the claim changed. Never copy a submitter's name or contact details into the repo or the report.
 
 ## 3. Publish (through the automatic checks)
 - Write the full proposed record to `data/staging.json`, never to `data/events.json` directly. Set `updated` to today. Commit to `main` and push.
@@ -45,7 +45,7 @@ Look for new or updated incidents since the last `updated` date in `data/events.
   - Everything added or updated this week.
   - Statements added this week, with relations: anything that adds independent evidence, disputes, withdraws, or rewords a claim more strongly.
   - Paywalled stories to check (with links).
-  - Open GitHub issues (corrections).
+  - New corrections since last Friday: open GitHub issues, plus new rows in the correction form's responses Sheet (by timestamp). For each, say what it asked and what was done. If the Sheet can't be reached, say so.
   - Held entries from `data/held.json`, with reasons.
   - Speaker or scope flags from `data/checks.json` warnings.
   - Tally: affected places, distinct AI attributions, public statements; who first made each claim; Canada vs US.
