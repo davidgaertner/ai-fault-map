@@ -20,12 +20,31 @@
     return (p[2]?(+p[2])+' ':'')+m[(+p[1]||1)-1]+' '+p[0];
   }
   function today(){var d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate());}
+  var SECTORS={health:'Hospitals and health',government:'Cities and governments',schools:'Schools',banks:'Banks and payments',telecom:'Telecom',retail:'Retail',other:'Other'};
+  var sector='ALL';
+  var RANK={withdrawn:0,suspected:1,reported:2,confirmed:3};
+  function trailMoves(e){
+    var t=e.trail||[], down=false, up=false;
+    for(var i=1;i<t.length;i++){
+      var a=RANK[t[i-1].level], b=RANK[t[i].level];
+      if(b<a) down=true; if(b>a) up=true;
+    }
+    return {down:down,up:up};
+  }
+  var START=day('2026-05-12'), ref=null; // ref = slider date (ms); null = today
+  function now(){return ref==null?today():ref;}
   function stateOf(e){
-    var now=today();
-    if(now-day(e.first_reported)<=7*DAY) return 'new';
-    if(e.resolved || now-day(e.last_update||e.first_reported)>90*DAY) return 'historical';
+    var n=now(), last=Math.min(day(e.last_update||e.first_reported), n);
+    if(n-day(e.first_reported)<=7*DAY) return 'new';
+    if((e.resolved && ref==null) || (e.resolved && n>=day(e.last_update||e.first_reported)) || n-last>90*DAY) return 'historical';
     return 'ongoing';
   }
+  function confOf(e){
+    if(ref==null||!e.trail||!e.trail.length) return e.confidence;
+    var c=null; e.trail.forEach(function(t){if(day(t.date)<=ref && t.level!=='withdrawn') c=t.level;});
+    return c||e.confidence;
+  }
+  function visible(e){return ref==null || day(e.first_reported)<=ref;}
 
   var map = L.map('map',{zoomControl:true,minZoom:2,worldCopyJump:true});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
@@ -40,15 +59,18 @@
 
   function icon(e){
     return L.divIcon({className:'',iconSize:[18,18],iconAnchor:[9,9],
-      html:'<div class="fm '+e.kind+' c-'+e.confidence+' s-'+e._state+'"><i></i></div>'});
+      html:'<div class="fm '+e.kind+' c-'+e._conf+' s-'+e._state+'"><i></i></div>'});
   }
 
   function render(){
     cluster.clearLayers();
     all.forEach(function(e){
+      if(!visible(e)) return;
+      e._state=stateOf(e); e._conf=confOf(e);
       if(view!=='ALL' && e.country!==view) return;
+      if(sector!=='ALL' && (e.sectors||[]).indexOf(sector)<0) return;
       var m=L.marker([e.lat,e.lng],{icon:icon(e),title:e.title,keyboard:true});
-      m.bindTooltip('<b>'+esc(e.title)+'</b><br>'+esc(e.place)+' · '+STATE_LABEL[e._state]+' · '+CONF_LABEL[e.confidence],{className:'ft',direction:'top',offset:[0,-8]});
+      m.bindTooltip('<b>'+esc(e.title)+'</b><br>'+esc(e.place)+' · '+STATE_LABEL[e._state]+' · '+CONF_LABEL[e._conf],{className:'ft',direction:'top',offset:[0,-8]});
       m.on('click',function(){showDetail(e);});
       cluster.addLayer(m);
     });
@@ -59,12 +81,18 @@
     var c=e.ai_claim||{};
     var h='<button class="close" type="button">Close</button>';
     h+='<h2>'+esc(e.title)+'</h2>';
-    h+='<p class="meta">'+esc(e.place)+' · '+esc(e.sector)+'<br>First reported '+fmt(e.first_reported)+(e.last_update&&e.last_update!==e.first_reported?' · last update '+fmt(e.last_update):'')+'</p>';
+    h+='<p class="meta">'+esc(e.place)+' · '+(e.sectors||[]).map(function(k){return SECTORS[k]||k;}).join(', ')+' ('+esc(e.sector)+')'+'<br>First reported '+fmt(e.first_reported)+(e.last_update&&e.last_update!==e.first_reported?' · last update '+fmt(e.last_update):'')+'</p>';
     h+='<p><span class="tag '+e.confidence+'">'+CONF_LABEL[e.confidence]+'</span><span class="tag plain">'+KIND_LABEL[e.kind]+'</span><span class="tag plain">'+STATE_LABEL[e._state]+'</span></p>';
     h+='<p><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>';
     h+='<div class="claim">'+(c.quote?'<q>'+esc(c.quote)+'</q>':'<i>No direct statement naming AI.</i>')+'<span class="who">Who says AI was involved: '+esc(c.who)+'</span></div>';
     if(e.note) h+='<div class="note"><b>Our note.</b> '+esc(e.note)+'</div>';
     if(e.unchecked&&e.unchecked.length) h+='<p class="flag">Unchecked: '+e.unchecked.map(esc).join(' ')+'</p>';
+    if(e.trail&&e.trail.length){
+      h+='<h3>Claim trail</h3><ol class="trail">'+e.trail.map(function(t){
+        var lv=t.level==='withdrawn'?'<span class="tag withdrawn">Walked back</span>':'<span class="tag '+t.level+'">'+CONF_LABEL[t.level]+'</span>';
+        return '<li><span class="d">'+fmt(t.date)+'</span> '+lv+' <b>'+esc(t.who)+'</b>: '+esc(t.said)+(t.url?' <a href="'+esc(t.url)+'" target="_blank" rel="noopener">source</a>':'')+'</li>';
+      }).join('')+'</ol>';
+    }
     h+='<h3>Sources</h3><ol class="srcs">'+(e.sources||[]).map(function(s){
       return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.paywalled?' <i>(paywalled)</i>':'')+(s.type==='security-firm'?' <i>(security firm)</i>':'')+'</li>';
     }).join('')+'</ol>';
@@ -87,6 +115,9 @@
     });
     document.getElementById('tally').innerHTML=['confirmed','reported','suspected'].map(function(k){
       return '<div class="'+k+'"><b>'+t[k]+'</b><span>'+CONF_LABEL[k]+'</span></div>';}).join('');
+    var down=0, up=0;
+    all.forEach(function(e){var m=trailMoves(e); if(m.down) down++; if(m.up) up++;});
+    document.getElementById('moves').innerHTML='AI claims later walked back: <b>'+down+'</b><br>AI claims later firmed up: <b>'+up+'</b>';
     function rows(obj,names,total){
       var keys=Object.keys(obj).sort(function(a,b){return obj[b]-obj[a]||a.localeCompare(b);});
       return keys.map(function(k){return '<tr><td>'+esc(names?names[k]||k:k)+'</td><td class="n">'+obj[k]+'</td></tr>';}).join('')+
@@ -95,6 +126,10 @@
     var caRows=Object.keys(PROV).map(function(k){return '<tr><td>'+PROV[k]+'</td><td class="n">'+(ca[k]||0)+'</td></tr>';}).join('');
     document.getElementById('counts-ca').innerHTML=caRows+'<tr class="total"><td>Total</td><td class="n">'+nCA+'</td></tr>';
     document.getElementById('counts-us').innerHTML=rows(us,STATES,nUS);
+    var sec={};
+    all.forEach(function(e){(e.sectors||[]).forEach(function(k){sec[k]=(sec[k]||0)+1;});});
+    document.getElementById('counts-sector').innerHTML=Object.keys(SECTORS).map(function(k){
+      return '<tr><td>'+SECTORS[k]+'</td><td class="n">'+(sec[k]||0)+'</td></tr>';}).join('');
   }
 
   document.querySelectorAll('.switch button').forEach(function(b){
@@ -106,10 +141,43 @@
     });
   });
 
+  var sel=document.getElementById('sector');
+  sel.innerHTML='<option value="ALL">All sectors</option>'+Object.keys(SECTORS).map(function(k){return '<option value="'+k+'">'+SECTORS[k]+'</option>';}).join('');
+  sel.addEventListener('change',function(){sector=sel.value;render();});
+
+  var slider=document.getElementById('slider'), playBtn=document.getElementById('play'), dlab=document.getElementById('tdate'), timer=null;
+  var SPAN=Math.round((today()-START)/DAY);
+  slider.max=SPAN; slider.value=SPAN;
+  function setDay(v){
+    v=+v; slider.value=v;
+    ref = v>=SPAN ? null : START+v*DAY;
+    var d=new Date(ref==null?today():ref);
+    dlab.textContent=(ref==null?'Today, ':'')+fmt(d.toISOString().slice(0,10));
+    render();
+  }
+  slider.addEventListener('input',function(){stop();setDay(slider.value);});
+  function stop(){if(timer){clearInterval(timer);timer=null;playBtn.textContent='Play';}}
+  playBtn.addEventListener('click',function(){
+    if(timer){stop();return;}
+    if(+slider.value>=SPAN) setDay(0);
+    playBtn.textContent='Pause';
+    timer=setInterval(function(){
+      var v=Math.min(SPAN,+slider.value+2); setDay(v); if(v>=SPAN) stop();
+    },120);
+  });
+
   fetch('data/events.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(data){
     document.getElementById('updated').textContent=fmt(data.updated);
-    all=(data.incidents||[]).map(function(e){e._state=stateOf(e);return e;});
-    counts(); render();
+    all=(data.incidents||[]).map(function(e){e._state=stateOf(e);e._conf=e.confidence;return e;});
+    counts(); setDay(SPAN);
+    function fromHash(){
+      var h=decodeURIComponent(location.hash.slice(1));
+      var hit=all.filter(function(e){return e.id===h;})[0];
+      if(!hit) return;
+      if(view!=='ALL'&&hit.country!==view){document.querySelector('.switch button[data-view=ALL]').click();}
+      showDetail(hit); setTimeout(function(){map.setView([hit.lat,hit.lng],9,{animate:false});},350);
+    }
+    fromHash(); window.addEventListener('hashchange',fromHash);
     if(data.excluded&&data.excluded.length){
       document.getElementById('excluded-wrap').innerHTML='<b>Looked at and left off:</b> '+data.excluded.map(function(x){return esc(x.what)+' ('+esc(x.why)+')';}).join('; ')+'.';
     }

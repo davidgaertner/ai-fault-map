@@ -22,15 +22,21 @@ Look for new or updated incidents since the last `updated` date in `data/events.
 - Paywalled: log from headline and free coverage, set `paywalled: true`, add to the weekly report's check list.
 - Update `last_update` when a story develops; set `resolved: true` when service is restored and the story has closed.
 - Things looked at and rejected go in `excluded` with a reason.
+- `sectors`: one or more of `health`, `government` (cities and governments), `schools`, `banks` (banks and payments), `telecom`, `retail`, `other`.
+- `trail`: dated list of `{date, who, said, level, url}`. Add a new trail item whenever a source states, firms up, softens, or walks back the AI link. Use level `withdrawn` when the AI claim is retracted. Keep `confidence` and `ai_claim` matching the latest trail item. Never delete old trail items.
+- Corrections from GitHub issues: check them against sources, fix the entry, add a trail item if the AI claim changed, and close the issue with a note.
 
 ## 3. Publish
-- Set `updated` to today. Validate the JSON. Commit to `main` and push.
+- Set `updated` to today. Validate the JSON. Run `python3 tools/build.py` to regenerate `data/ai-fault-map.csv` and `feed.xml`. Commit to `main` and push.
+- If you change `app.js` or `style.css`, bump the `?v=` number on them in `index.html` and `method.html`.
 
 ## 4. Fridays: weekly report
 - Write `reports/YYYY-MM-DD.md` and copy it to `reports/latest.md`:
   - Map link: https://davidgaertner.github.io/ai-fault-map/
   - Biggest stories this week (3 to 5, one line each, with confidence level).
   - Everything added or updated this week.
+  - Claim level changes this week (from the trails): firmed up, softened, walked back.
   - Paywalled stories to check (with links).
+  - Open GitHub issues (corrections).
   - Tally: confirmed / reported / suspected, Canada vs US.
 - Post the same report in the project thread.

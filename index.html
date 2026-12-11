@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Fault Map</title>
 <meta name="description" content="AI-linked attacks on public and private services in Canada and the United States, as reported, with how sure anyone is that AI was involved.">
+<link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header class="top">
@@ -15,6 +16,8 @@
     <h1>AI Fault Map</h1>
     <p class="sub">AI-linked attacks on public and private services in Canada and the United States, as reported.</p>
   </div>
+  <nav><a href="method.html">How this record is kept</a>
+    <label class="sel">Sector <select id="sector"></select></label></nav>
   <div class="switch" role="group" aria-label="Country">
     <button data-view="CA" class="on">Canada</button>
     <button data-view="US">United States</button>
@@ -23,7 +26,14 @@
 </header>
 
 <main class="layout">
-  <div id="map" aria-label="Map of incidents"></div>
+  <div class="mapwrap">
+    <div id="map" aria-label="Map of incidents"></div>
+    <div class="timeline">
+      <button id="play" type="button">Play</button>
+      <input id="slider" type="range" min="0" step="1" aria-label="Date">
+      <span id="tdate"></span>
+    </div>
+  </div>
 
   <aside class="panel" id="panel">
     <section id="detail" hidden></section>
@@ -33,11 +43,16 @@
       <p class="since">Since the Hugging Face incident, 12 May 2026. Updated <span id="updated"></span>.</p>
 
       <div class="tally" id="tally"></div>
+      <p class="moves" id="moves"></p>
 
       <h3>Canada</h3>
       <table class="counts" id="counts-ca"></table>
       <h3>United States</h3>
       <table class="counts" id="counts-us"></table>
+
+      <h3>By sector</h3>
+      <table class="counts" id="counts-sector"></table>
+      <p class="method">An entry can count in more than one sector.</p>
 
       <h3>Reading the markers</h3>
       <ul class="legend">
@@ -53,14 +68,18 @@
       </ul>
 
       <h3>Method</h3>
-      <p class="method">Each entry records who said AI was involved, in their words, with links. The map does not make that attribution itself. Notes marked <i>Our note</i> are interpretation and are kept apart from the sourced facts. Markers sit at the victim's headquarters unless the entry says otherwise. Updated each morning from news and government sources. Paywalled stories are logged from headlines and free coverage.</p>
+      <p class="method">Each entry records who said AI was involved, in their words, with links. The map does not make that attribution itself. <a href="method.html">How this record is kept</a>, and how to send a correction.</p>
       <p class="method" id="excluded-wrap"></p>
+
+      <h3>Open data</h3>
+      <p class="dl"><a href="data/ai-fault-map.csv" download>Download CSV</a> <a href="data/events.json" download>Download JSON</a> <a href="feed.xml">RSS feed</a></p>
+      <p class="method">The full record, with sources and claim trails. Free to reuse with credit to AI Fault Map.</p>
     </section>
   </aside>
 </main>
 
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>

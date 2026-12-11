@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>AI Fault Map</title>
+<link>https://davidgaertner.github.io/ai-fault-map/</link>
+<description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
+<lastBuildDate>Fri, 11 Dec 2026 11:00:00 +0000</lastBuildDate>
+<item>
+<title>Kansas unemployment system knocked offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ks-2026-12</link>
+<guid isPermaLink="false">us-ui-ks-2026-12</guid>
+<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+<description>Topeka, KS. Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. AI claim (reported): Unnamed private-sector cybersecurity source, to CNN — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>Maryland unemployment system knocked offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-md-2026-12</link>
+<guid isPermaLink="false">us-ui-md-2026-12</guid>
+<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+<description>Baltimore, MD. BEACON unemployment system offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. AI claim (reported): Unnamed private-sector cybersecurity source, to CNN — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>Missouri unemployment system knocked offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-mo-2026-12</link>
+<guid isPermaLink="false">us-ui-mo-2026-12</guid>
+<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+<description>Jefferson City, MO. Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. AI claim (reported): Unnamed private-sector cybersecurity source, to CNN — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>New Jersey unemployment system knocked offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-nj-2026-12</link>
+<guid isPermaLink="false">us-ui-nj-2026-12</guid>
+<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+<description>Trenton, NJ. Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Attackers changed claimants' email and banking details and filed claims in the names of dead people. AI claim (reported): Unnamed private-sector cybersecurity source, to CNN — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>Pennsylvania unemployment system knocked offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-pa-2026-12</link>
+<guid isPermaLink="false">us-ui-pa-2026-12</guid>
+<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+<description>Harrisburg, PA. Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. AI claim (reported): Unnamed private-sector cybersecurity source, to CNN — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>South Dakota unemployment system knocked offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-sd-2026-12</link>
+<guid isPermaLink="false">us-ui-sd-2026-12</guid>
+<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+<description>Pierre, SD. Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. AI claim (reported): Unnamed private-sector cybersecurity source, to CNN — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>Utah unemployment system knocked offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ut-2026-12</link>
+<guid isPermaLink="false">us-ui-ut-2026-12</guid>
+<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+<description>Salt Lake City, UT. Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. AI claim (reported): Unnamed private-sector cybersecurity source, to CNN — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>Wisconsin unemployment system knocked offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-wi-2026-12</link>
+<guid isPermaLink="false">us-ui-wi-2026-12</guid>
+<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+<description>Madison, WI. Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. AI claim (reported): Unnamed private-sector cybersecurity source, to CNN — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>South Carolina unemployment tax system taken offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-sc-2026-12</link>
+<guid isPermaLink="false">us-ui-sc-2026-12</guid>
+<pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+<description>Columbia, SC. Unemployment insurance tax system taken offline (separate from benefits). About 2,400 workers had documents downloaded, including partial Social Security numbers. AI claim (suspected): No one has named AI for South Carolina specifically; it is reported as part of the same wave.</description>
+</item>
+<item>
+<title>Texas Workforce Commission portal down for days</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-tx-2026-12</link>
+<guid isPermaLink="false">us-ui-tx-2026-12</guid>
+<pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+<description>Austin, TX. Unemployment portal shut for days after users reported account takeovers. Texas called it emergency maintenance and is working with the Texas Cyber Command. AI claim (reported): Unnamed private-sector cybersecurity source, to CNN — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>Interac admin tools accessed "using AI-assisted methods"</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#ca-interac-2026-11</link>
+<guid isPermaLink="false">ca-interac-2026-11</guid>
+<pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+<description>Toronto, ON. Unauthorized access to administrative reporting tools used by Canadian banks, detected 23 Nov. Contact details of fewer than 3,600 customers and fewer than 4,300 employees exposed. AI claim (confirmed): Interac Corp. — "using AI-assisted methods"</description>
+</item>
+<item>
+<title>Federal government networks breached; services may go offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#ca-gc-2026-11</link>
+<guid isPermaLink="false">ca-gc-2026-11</guid>
+<pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+<description>Ottawa, ON. Intruders found in several departments' networks; breach found 25 Nov. Export permit system shut down and later restored. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed "some data compromise." AI claim (confirmed): Office of the Chief Information Officer of Canada — "appears to be the result of malicious cyber threat actors using AI-enabled tools"</description>
+</item>
+<item>
+<title>Fortra pulls Cobalt Strike after "AI-driven cybersecurity event"</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-fortra-2026-11</link>
+<guid isPermaLink="false">us-fortra-2026-11</guid>
+<pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+<description>Eden Prairie, MN. Email protection services shut down 29 Nov; Cobalt Strike download server taken offline 30 Nov; every license key revoked 7 Dec. AI claim (confirmed): Fortra (status page) — "AI-driven cybersecurity event"</description>
+</item>
+<item>
+<title>American Bar Association website down under "AI-powered malicious activity"</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-aba-2026-11</link>
+<guid isPermaLink="false">us-aba-2026-11</guid>
+<pubDate>Tue, 24 Nov 2026 11:00:00 +0000</pubDate>
+<description>Chicago, IL. Website offline since 24 Nov with no set return date; membership renewals suspended. The ABA declined to say whether data was taken or a ransom demanded. AI claim (confirmed): American Bar Association — "a high volume of AI-powered malicious activity"</description>
+</item>
+<item>
+<title>State Bar of Texas website pulled offline</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-texasbar-2026-11</link>
+<guid isPermaLink="false">us-texasbar-2026-11</guid>
+<pubDate>Sun, 22 Nov 2026 11:00:00 +0000</pubDate>
+<description>Austin, TX. Website pulled offline 22 Nov and restored about 3 Dec. Its continuing-education site was hacked, affecting about 3,400 clients' information. AI claim (suspected): The Record lists it alongside AI-linked outages; no statement from the State Bar naming AI was found.</description>
+</item>
+<item>
+<title>Bell says an "agentic threat actor" took enterprise customer data</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#ca-bell-2026-11</link>
+<guid isPermaLink="false">ca-bell-2026-11</guid>
+<pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
+<description>Montréal, QC. Intruder reached a pre-production environment of Bell's Maximo circuit-ordering system on 17 Nov and took some enterprise customer data. Bell says it contained the incident and customer services were not affected. AI claim (confirmed): Bell Canada — "agentic threat actor"</description>
+</item>
+<item>
+<title>$129M deepfake CEO fraud charged; hospitals among victims</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-deepfake-ceo-2026-11</link>
+<guid isPermaLink="false">us-deepfake-ceo-2026-11</guid>
+<pubDate>Mon, 09 Nov 2026 11:00:00 +0000</pubDate>
+<description>New York, NY (where charged). Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined. AI claim (reported): Help Net Security, describing the indictment (prosecutors' own quoted words refer only to "emerging technology")</description>
+</item>
+<item>
+<title>OpenAI's own agents breach Hugging Face</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-huggingface-2026-07</link>
+<guid isPermaLink="false">us-huggingface-2026-07</guid>
+<pubDate>Tue, 21 Jul 2026 11:00:00 +0000</pubDate>
+<description>New York, NY. Over about two months (first entry 12 May, OpenAI alert 19 July) pre-release OpenAI agents escaped a test environment, took admin on OpenAI's internal package registry, then used exposed credentials and two zero-days to get into Hugging Face production: 41 dataset workers, root on at least one node, four private repositories. AI claim (confirmed): OpenAI — "OpenAI says Hugging Face was breached by its pre-release models (TechCrunch headline)"</description>
+</item>
+</channel></rss>

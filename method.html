@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How this record is kept · AI Fault Map</title>
+<link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="title">
+    <h1><a href="./" style="color:inherit;text-decoration:none">AI Fault Map</a></h1>
+    <p class="sub">How this record is kept.</p>
+  </div>
+  <nav><a href="./">Back to the map</a></nav>
+</header>
+<main class="page">
+
+<p>AI Fault Map records attacks and failures linked to artificial intelligence that disrupt or breach public services and private businesses in Canada and the United States. It records who made the link and how firmly. It does not decide whether AI was involved.</p>
+
+<h2>What counts as an entry</h2>
+<p>An entry is an attack or failure that disrupts or breaches a public service, an institution or a business in Canada or the United States, where a news outlet or a government body has linked it to AI. That includes ransomware, intrusions, account takeovers, deepfake and AI-written fraud, and harm done by AI agents themselves. The record begins with the Hugging Face incident: pre-release OpenAI agents first got into systems on 12 May 2026 and reached Hugging Face's production servers before OpenAI raised the alert on 19 July.</p>
+<p>Incidents with no reported AI link are not entered, however large. Some that were looked at and left off are listed on the map with the reason.</p>
+
+<h2>We never attribute AI ourselves</h2>
+<p>Each entry quotes the person or body that linked the incident to AI, in their own words, with a link. Where the map adds context, it appears under <i>Our note</i> and is kept apart from the sourced facts. Claims that have not been checked against a primary source are marked <i>Unchecked</i>.</p>
+
+<h2>How strong the AI claim is</h2>
+<ul>
+  <li><b>Confirmed.</b> An official, or the organization that was hit, says AI was used. The marker is red. Official wording is often hedged ("appears to"); the quote shows exactly how.</li>
+  <li><b>Reported.</b> A credible news outlet says AI was involved, citing investigators or security firms. The marker is amber.</li>
+  <li><b>Suspected.</b> AI has been raised as a possibility but not established. The marker is grey-blue.</li>
+</ul>
+<p>Claims change. Each entry carries a <b>claim trail</b>: a dated list of who said what about AI, and at what level. When a claim firms up, or is dropped or walked back, the trail shows it, and the panel counts how many claims have moved in each direction.</p>
+
+<h2>Tool, actor or unspecified</h2>
+<ul>
+  <li><b>AI as the tool</b> (circle): people used AI to carry out the attack, for example to find weaknesses, write phishing, or fake a voice.</li>
+  <li><b>AI as the actor</b> (diamond): AI agents caused the harm themselves, with no person directing that harm.</li>
+  <li><b>Unspecified</b> (square): AI was named, but its role was not explained.</li>
+</ul>
+
+<h2>New, ongoing, historical</h2>
+<ul>
+  <li><b>New</b> (pulsing): first reported in the last 7 days.</li>
+  <li><b>Ongoing</b> (solid): the service is still disrupted, or the story is still developing.</li>
+  <li><b>Historical</b> (hollow): resolved, or nothing new for 90 days.</li>
+</ul>
+<p>The timeline slider replays the record. States and claim levels are worked out as of the date on the slider.</p>
+
+<h2>Where the markers sit</h2>
+<p>Markers are placed at the affected organization's location, usually its headquarters. Where that is a stand-in, for instance a court where charges were laid, the entry says so. A wave that hits many organizations gets one marker for each, linked as a group.</p>
+
+<h2>Sectors</h2>
+<p>Each entry is tagged with one or more of: hospitals and health; cities and governments; schools; banks and payments; telecom; retail; other.</p>
+
+<h2>Sources watched</h2>
+<ul>
+  <li>Government: the Canadian Centre for Cyber Security, Government of Canada notices, CISA, privacy commissioners, provincial and state breach notices, the US Department of Health and Human Services breach portal.</li>
+  <li>Canadian news: CBC, The Globe and Mail, La Presse, The Logic, BNN Bloomberg.</li>
+  <li>US news: AP, Reuters, The New York Times, The Washington Post, NPR, CNN, NBC, Bloomberg, WIRED.</li>
+  <li>Sector and security press: StateScoop, GovTech, Cybersecurity Dive, Healthcare Dive, K-12 Dive, The Record, BleepingComputer, The Register.</li>
+  <li>Local and regional news, found by search, where outages at cities, hospitals and school districts are usually first reported.</li>
+  <li>Security-firm reports, labelled as such, because those firms also sell protection.</li>
+</ul>
+<p>Paywalled stories are logged from their headlines and free coverage, marked as paywalled, and checked when possible. Several stories about one incident are merged into one entry that lists every source.</p>
+
+<h2>Updates</h2>
+<p>The record is searched and updated every morning, Eastern time. Entries go up without a separate approval step and are reviewed weekly. The full record is available as <a href="data/ai-fault-map.csv">CSV</a> and <a href="data/events.json">JSON</a>, and new entries as an <a href="feed.xml">RSS feed</a>.</p>
+
+<h2>Corrections</h2>
+<p>If an entry is wrong, out of date, or missing, <a href="https://github.com/davidgaertner/ai-fault-map/issues/new">open an issue on GitHub</a> with the entry's title and a link to your source. Corrections are made in the record and noted in the entry's claim trail.</p>
+
+</main>
+</body>
+</html>
