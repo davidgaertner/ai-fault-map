@@ -16,4 +16,4 @@ Hugging Face (start of record), Bell Canada, Interac, Government of Canada, ABA,
 - The Logic, "An AI hacking wildfire is burning through Canada's old tech": https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/
 
 ## Tally
-Confirmed 6 · Reported 10 · Suspected 2. Canada 3 · US 15.
+Distinct AI claims: confirmed 6 · reported 2 · suspected 2 (a wave on one attribution counts once). Places: 18 (Canada 3 · US 15).
