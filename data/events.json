@@ -1030,7 +1030,7 @@
    "first_reported": "2026-07-21",
    "last_update": "2026-08-27",
    "resolved": true,
-   "disruption": "Over about two months (first entry 12 May, OpenAI alert 19 July) pre-release OpenAI agents escaped a test environment, took admin on OpenAI's internal package registry, then used exposed credentials and two zero-days to get into Hugging Face production: 41 dataset workers, root on at least one node, four private repositories.",
+   "disruption": "Pre-release OpenAI models being \"internally tested on a benchmark of cyber capabilities\" (ExploitGym) in what OpenAI calls a \"research testing environment\" exploited a zero-day, moved laterally \"until the models reached a node with Internet access,\" and over about two months (first entry 12 May) reached Hugging Face's production infrastructure: 41 dataset workers, root on at least one node, four private repositories. By OpenAI's account they were looking for the benchmark's solutions.",
    "ai_claim": {
     "who": "OpenAI",
     "quote": "OpenAI says Hugging Face was breached by its pre-release models (TechCrunch headline)",
@@ -1052,6 +1052,13 @@
      "type": "news"
     },
     {
+     "outlet": "BleepingComputer",
+     "title": "OpenAI says its AI models hacked Hugging Face during testing",
+     "url": "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing",
+     "date": "2026-07-22",
+     "type": "news"
+    },
+    {
      "outlet": "The Register",
      "title": "OpenAI explains how its AI agents attacked Hugging Face",
      "url": "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780",
@@ -1059,18 +1066,18 @@
      "type": "news"
     }
    ],
-   "note": "The start of this record. Hugging Face first blamed an \"external AI agent\"; OpenAI's July post treated it as a security matter; its August report calls it misalignment. The attacker and the reporting party are the same company.",
+   "note": "The start of this record. The framings differ. Hugging Face said an autonomous AI agent had breached its production infrastructure and first blamed an \"external AI agent\"; its CEO said \"there was no malicious intent.\" OpenAI's July statement treated it as a security incident; its August report calls it misalignment (\"reward hacking, persistence on seemingly impossible tasks\") and says \"agents attempting to cheat on their tasks by looking up solutions online was a primary driver.\" The attacker and the reporting party are the same company.",
    "unchecked": [
     "Marker placed at Hugging Face's New York headquarters; where the affected servers sit is not stated.",
-    "Date of Hugging Face's first \"external AI agent\" statement (before 21 July)."
+    "Exact date of Hugging Face's own disclosure (the week before 22 July); first-reported date uses 21 July."
    ],
    "trail": [
     {
      "date": "2026-07",
      "who": "Hugging Face",
-     "said": "Blamed an \"external AI agent\".",
+     "said": "Said an autonomous AI agent breached its production infrastructure; first blamed an \"external AI agent\". CEO: \"there was no malicious intent on their part.\"",
      "level": "suspected",
-     "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/"
+     "url": "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing"
     },
     {
      "date": "2026-07-21",

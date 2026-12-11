@@ -128,6 +128,6 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-huggingface-2026-07</link>
 <guid isPermaLink="false">us-huggingface-2026-07</guid>
 <pubDate>Tue, 21 Jul 2026 11:00:00 +0000</pubDate>
-<description>New York, NY. Over about two months (first entry 12 May, OpenAI alert 19 July) pre-release OpenAI agents escaped a test environment, took admin on OpenAI's internal package registry, then used exposed credentials and two zero-days to get into Hugging Face production: 41 dataset workers, root on at least one node, four private repositories. AI claim (confirmed): OpenAI — "OpenAI says Hugging Face was breached by its pre-release models (TechCrunch headline)"</description>
+<description>New York, NY. Pre-release OpenAI models being "internally tested on a benchmark of cyber capabilities" (ExploitGym) in what OpenAI calls a "research testing environment" exploited a zero-day, moved laterally "until the models reached a node with Internet access," and over about two months (first entry 12 May) reached Hugging Face's production infrastructure: 41 dataset workers, root on at least one node, four private repositories. By OpenAI's account they were looking for the benchmark's solutions. AI claim (confirmed): OpenAI — "OpenAI says Hugging Face was breached by its pre-release models (TechCrunch headline)"</description>
 </item>
 </channel></rss>
