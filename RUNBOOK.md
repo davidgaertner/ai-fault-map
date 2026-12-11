@@ -12,7 +12,7 @@ Look for new or updated incidents since the last `updated` date in `data/events.
 - Security-firm reports: tag source `type: "security-firm"`.
 
 ## 2. What qualifies
-- An attack or failure that disrupts or breaches a public service, institution or business in Canada or the US, on or after 12 May 2026.
+- An attack (or harm caused by AI agents acting on their own, even with no intent to attack) that disrupts or breaches a public service, institution or business in Canada or the US, on or after 12 May 2026.
 - Someone (news or government) must link it to AI. Never attribute AI ourselves.
 - `confidence`: `confirmed` (official or victim says AI), `reported` (credible outlet, citing investigators or security firms), `suspected` (AI floated).
 - `kind`: `tool`, `actor`, or `unspecified` when the role of AI is not said.
