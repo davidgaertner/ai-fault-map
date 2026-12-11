@@ -66,6 +66,13 @@ def wayback_latest(url):
     return None
 
 def wayback_save(url):
+    for attempt in range(3):
+        a = _save_once(url)
+        if a: return a
+        time.sleep(20 * (attempt + 1))
+    return None
+
+def _save_once(url):
     try:
         req = urllib.request.Request("https://web.archive.org/save/" + url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=90) as r:
