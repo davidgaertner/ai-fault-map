@@ -1,0 +1,23 @@
+{
+ "note": "No public count covers the same period as this map (12 May 2026 to now) for either country. The nearest published counts are shown for scale only; they are not comparable with the map's entries and no AI-linked share is calculated from them.",
+ "items": [
+  {
+   "country": "CA",
+   "figure": "3,216",
+   "label": "cyber incidents the Canadian Centre for Cyber Security responded to (1,528 federal, 1,688 other Canadian entities)",
+   "period": "1 Apr 2025 to 31 Mar 2026",
+   "caveat": "Different period. Counts incidents the Cyber Centre handled, not all incidents in Canada. No breakdown by AI involvement.",
+   "source": "CSE Annual Report 2025-2026",
+   "url": "https://www.cse-cst.gc.ca/en/accountability/transparency/reports/communications-security-establishment-canada-annual-report-2025-2026"
+  },
+  {
+   "country": "US",
+   "figure": "more than 1 million",
+   "label": "complaints to the FBI's Internet Crime Complaint Center, of which 22,364 involved AI",
+   "period": "calendar 2025",
+   "caveat": "Different period. Counts complaints, mostly fraud against individuals, not attacks on services. The FBI says the AI figure may be an undercount.",
+   "source": "FBI IC3 2025 Internet Crime Report, as reported by The Register",
+   "url": "https://www.theregister.com/2026/04/07/cybercrime_losses_reach_alltime_high/"
+  }
+ ]
+}

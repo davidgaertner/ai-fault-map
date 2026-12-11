@@ -62,18 +62,30 @@
       html:'<div class="fm '+e.kind+' c-'+e._conf+' s-'+e._state+'"><i></i></div>'});
   }
 
+  var REACH_LABEL={local:'Local',regional:'Province or state',national:'Nationwide'};
   function render(){
     cluster.clearLayers();
+    var tray={CA:[],US:[]};
     all.forEach(function(e){
       if(!visible(e)) return;
       e._state=stateOf(e); e._conf=confOf(e);
       if(view!=='ALL' && e.country!==view) return;
       if(sector!=='ALL' && (e.sectors||[]).indexOf(sector)<0) return;
+      if(e.reach==='national'){ tray[e.country].push(e); return; }
       var m=L.marker([e.lat,e.lng],{icon:icon(e),title:e.title,keyboard:true});
       m.bindTooltip('<b>'+esc(e.title)+'</b><br>'+esc(e.place)+' · '+STATE_LABEL[e._state]+' · '+CONF_LABEL[e._conf],{className:'ft',direction:'top',offset:[0,-8]});
       m.on('click',function(){showDetail(e);});
       cluster.addLayer(m);
     });
+    var t=document.getElementById('tray'), h='';
+    ['CA','US'].forEach(function(cc){
+      if(!tray[cc].length) return;
+      h+='<div class="trayrow"><span class="traylab">Nationwide in '+(cc==='CA'?'Canada':'the US')+'</span>'+tray[cc].map(function(e){
+        return '<button type="button" class="chip" data-id="'+esc(e.id)+'" title="'+esc(e.title)+' · '+STATE_LABEL[e._state]+' · '+CONF_LABEL[e._conf]+'"><span class="fm mini '+e.kind+' c-'+e._conf+' s-'+e._state+'"><i></i></span>'+esc(e.short||e.victim.split(' (')[0])+'</button>';
+      }).join('')+'</div>';
+    });
+    t.innerHTML=h; t.hidden=!h;
+    t.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){showDetail(all.filter(function(x){return x.id===b.getAttribute('data-id');})[0]);};});
   }
 
   function showDetail(e){
@@ -81,7 +93,7 @@
     var c=e.ai_claim||{};
     var h='<button class="close" type="button">Close</button>';
     h+='<h2>'+esc(e.title)+'</h2>';
-    h+='<p class="meta">'+esc(e.place)+' · '+(e.sectors||[]).map(function(k){return SECTORS[k]||k;}).join(', ')+' ('+esc(e.sector)+')'+'<br>First reported '+fmt(e.first_reported)+(e.last_update&&e.last_update!==e.first_reported?' · last update '+fmt(e.last_update):'')+'</p>';
+    h+='<p class="meta">'+(e.reach==='national'?'Headquartered in ':'')+esc(e.place)+' · '+(e.sectors||[]).map(function(k){return SECTORS[k]||k;}).join(', ')+' ('+esc(e.sector)+')'+'<br>First reported '+fmt(e.first_reported)+(e.last_update&&e.last_update!==e.first_reported?' · last update '+fmt(e.last_update):'')+'</p>';
     h+='<p><span class="tag '+e.confidence+'">'+CONF_LABEL[e.confidence]+'</span><span class="tag plain">'+KIND_LABEL[e.kind]+'</span><span class="tag plain">'+STATE_LABEL[e._state]+'</span></p>';
     h+='<p><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>';
     h+='<div class="claim">'+(c.quote?'<q>'+esc(c.quote)+'</q>':'<i>No direct statement naming AI.</i>')+'<span class="who">Who says AI was involved: '+esc(c.who)+'</span></div>';
@@ -94,7 +106,7 @@
       }).join('')+'</ol>';
     }
     h+='<h3>Sources</h3><ol class="srcs">'+(e.sources||[]).map(function(s){
-      return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.paywalled?' <i>(paywalled)</i>':'')+(s.type==='security-firm'?' <i>(security firm)</i>':'')+'</li>';
+      return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.lang==='fr'?' <i>(in French)</i>':'')+(s.paywalled?' <i>(paywalled)</i>':'')+((e.archives||{})[s.url]?' · <a href="'+esc(e.archives[s.url])+'" target="_blank" rel="noopener">archived copy</a>':'')+(s.type==='security-firm'?' <i>(security firm)</i>':'')+'</li>';
     }).join('')+'</ol>';
     if(e.group){
       var sibs=all.filter(function(x){return x.group===e.group && x.id!==e.id;});
@@ -114,10 +126,11 @@
       if(seen[key]) return; seen[key]=1; claims.push(e);
     });
     claims.forEach(function(e){t[e.confidence]++;});
-    var ca={},us={},nCA=0,nUS=0;
+    var hq={CA:{},US:{}}, aff={CA:{},US:{}}, nat={CA:0,US:0}, tot={CA:0,US:0};
     all.forEach(function(e){
-      if(e.country==='CA'){nCA++;ca[e.region]=(ca[e.region]||0)+1;}
-      else {nUS++;us[e.region]=(us[e.region]||0)+1;}
+      var c=e.country; tot[c]++;
+      hq[c][e.region]=(hq[c][e.region]||0)+1;
+      if(e.reach==='national') nat[c]++; else aff[c][e.region]=(aff[c][e.region]||0)+1;
     });
     document.getElementById('tally').innerHTML=['confirmed','reported','suspected'].map(function(k){
       return '<div class="'+k+'"><b>'+t[k]+'</b><span>'+CONF_LABEL[k]+'</span></div>';}).join('');
@@ -125,14 +138,14 @@
     claims.forEach(function(e){var m=trailMoves(e); if(m.down) down++; if(m.up) up++;});
     document.getElementById('claimnote').textContent=all.length+' places, '+claims.length+' distinct AI claims. A wave that rests on one attribution counts as one claim.';
     document.getElementById('moves').innerHTML='AI claims later walked back: <b>'+down+'</b><br>AI claims later firmed up: <b>'+up+'</b>';
-    function rows(obj,names,total){
-      var keys=Object.keys(obj).sort(function(a,b){return obj[b]-obj[a]||a.localeCompare(b);});
-      return keys.map(function(k){return '<tr><td>'+esc(names?names[k]||k:k)+'</td><td class="n">'+obj[k]+'</td></tr>';}).join('')+
-        '<tr class="total"><td>Total</td><td class="n">'+total+'</td></tr>';
+    function table(cc,names,keys){
+      var head='<tr class="hd"><td></td><td class="n">Head&shy;quartered</td><td class="n">Affected</td></tr>';
+      var body=keys.map(function(k){return '<tr><td>'+esc(names[k]||k)+'</td><td class="n">'+(hq[cc][k]||0)+'</td><td class="n">'+(aff[cc][k]||0)+'</td></tr>';}).join('');
+      return head+body+'<tr><td>Nationwide</td><td class="n">–</td><td class="n">'+nat[cc]+'</td></tr><tr class="total"><td>Entries</td><td class="n">'+tot[cc]+'</td><td class="n">'+tot[cc]+'</td></tr>';
     }
-    var caRows=Object.keys(PROV).map(function(k){return '<tr><td>'+PROV[k]+'</td><td class="n">'+(ca[k]||0)+'</td></tr>';}).join('');
-    document.getElementById('counts-ca').innerHTML=caRows+'<tr class="total"><td>Total</td><td class="n">'+nCA+'</td></tr>';
-    document.getElementById('counts-us').innerHTML=rows(us,STATES,nUS);
+    document.getElementById('counts-ca').innerHTML=table('CA',PROV,Object.keys(PROV));
+    var usKeys=Object.keys(STATES).filter(function(k){return hq.US[k]||aff.US[k];}).sort(function(a,b){return ((hq.US[b]||0)+(aff.US[b]||0))-((hq.US[a]||0)+(aff.US[a]||0))||a.localeCompare(b);});
+    document.getElementById('counts-us').innerHTML=table('US',STATES,usKeys);
     var sec={};
     all.forEach(function(e){(e.sectors||[]).forEach(function(k){sec[k]=(sec[k]||0)+1;});});
     document.getElementById('counts-sector').innerHTML=Object.keys(SECTORS).map(function(k){
@@ -172,6 +185,12 @@
       var v=Math.min(SPAN,+slider.value+2); setDay(v); if(v>=SPAN) stop();
     },120);
   });
+
+  fetch('data/baseline.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(b){
+    document.getElementById('baseline').innerHTML='<p>'+esc(b.note)+'</p>'+b.items.map(function(i){
+      return '<p><b>'+(i.country==='CA'?'Canada':'United States')+': '+esc(i.figure)+'</b> '+esc(i.label)+', '+esc(i.period)+'. <i>'+esc(i.caveat)+'</i> <a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(i.source)+'</a></p>';
+    }).join('');
+  }).catch(function(){});
 
   fetch('data/events.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(data){
     document.getElementById('updated').textContent=fmt(data.updated);

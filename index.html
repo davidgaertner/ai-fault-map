@@ -8,7 +8,7 @@
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="top">
@@ -28,6 +28,7 @@
 <main class="layout">
   <div class="mapwrap">
     <div id="map" aria-label="Map of incidents"></div>
+    <div id="tray" class="tray" hidden></div>
     <div class="timeline">
       <button id="play" type="button">Play</button>
       <input id="slider" type="range" min="0" step="1" aria-label="Date">
@@ -45,8 +46,11 @@
       <div class="tally" id="tally"></div>
       <p class="method" id="claimnote"></p>
       <p class="moves" id="moves"></p>
+      <h3>For scale</h3>
+      <div class="baseline" id="baseline"></div>
 
       <h3>Canada</h3>
+      <p class="method">Headquartered: where the organization is based. Affected: where a local or provincial harm landed. Nationwide entries are not pinned to one place; they sit in the tray above the map.</p>
       <table class="counts" id="counts-ca"></table>
       <h3>United States</h3>
       <table class="counts" id="counts-us"></table>
@@ -81,6 +85,6 @@
 
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>

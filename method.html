@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How this record is kept · AI Fault Map</title>
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="top">
@@ -53,13 +53,17 @@
 <h2>Where the markers sit</h2>
 <p>Markers are placed at the affected organization's location, usually its headquarters. Where that is a stand-in, for instance a court where charges were laid, the entry says so. A wave that hits many organizations gets one marker for each, linked as a group.</p>
 
+<h2>Reach</h2>
+<p>Each entry records how far the harm reached: local (one site or city), provincial or state, or nationwide. A nationwide harm, such as an attack on federal networks or a national payment system, is not pinned to a headquarters. It sits in the nationwide tray above the map. The counts separate where an organization is headquartered from where a local or provincial harm landed.</p>
+
 <h2>Sectors</h2>
 <p>Each entry is tagged with one or more of: hospitals and health; cities and governments; schools; banks and payments; telecom; retail; other.</p>
 
 <h2>Sources watched</h2>
 <ul>
   <li>Government: the Canadian Centre for Cyber Security, Government of Canada notices, CISA, privacy commissioners, provincial and state breach notices, the US Department of Health and Human Services breach portal.</li>
-  <li>Canadian news: CBC, The Globe and Mail, La Presse, The Logic, BNN Bloomberg.</li>
+  <li>Canadian news: CBC, The Globe and Mail, The Logic, BNN Bloomberg.</li>
+  <li>French-language news and regulators: Radio-Canada, La Presse, Le Devoir, La Presse Canadienne, regional Quebec outlets, and the Commission d'accès à l'information du Québec.</li>
   <li>US news: AP, Reuters, The New York Times, The Washington Post, NPR, CNN, NBC, Bloomberg, WIRED.</li>
   <li>Sector and security press: StateScoop, GovTech, Cybersecurity Dive, Healthcare Dive, K-12 Dive, The Record, BleepingComputer, The Register.</li>
   <li>Local and regional news, found by search, where outages at cities, hospitals and school districts are usually first reported.</li>
@@ -67,13 +71,19 @@
 </ul>
 <p>Paywalled stories are logged from their headlines and free coverage, marked as paywalled, and checked when possible. Several stories about one incident are merged into one entry that lists every source.</p>
 
+<h2>Checks before anything is published</h2>
+<p>Every new or changed entry passes automatic checks before it goes live. Each quoted AI claim must appear word for word at its source, or in an archived copy of it. Each source must have an archived copy in the Wayback Machine, linked from the entry. Required fields, dates and map coordinates are validated. An entry that fails is held back, and a change that fails leaves the last published version in place. Held entries are listed in the weekly report with the reason.</p>
+
+<h2>For scale</h2>
+<p>No public count of cyber incidents covers the same period as this record, in either country. The panel shows the nearest published counts, with their periods and what they measure, for scale only. The map does not calculate an AI-linked share from counts that do not match.</p>
+
 <h2>Updates</h2>
 <p>The record is searched and updated every morning, Eastern time. Entries go up without a separate approval step and are reviewed weekly. The full record is available as <a href="data/ai-fault-map.csv">CSV</a> and <a href="data/events.json">JSON</a>, and new entries as an <a href="feed.xml">RSS feed</a>.</p>
 
 <h2>What the map can't see</h2>
 <p>The record holds only what was reported. Most attacks are never made public: organizations settle quietly, restore from backups, or disclose only to a regulator.</p>
 <p>US federal and state breach-notification laws bring more incidents into public view than Canada's rules do. Part of the difference between the two countries on this map reflects disclosure, not attack rates.</p>
-<p>The sources lean English. French-language coverage, which carries much of Quebec's reporting, is thinner in what is searched each morning.</p>
+<p>The sources lean English. French-language outlets are now searched every morning, but coverage of Quebec is still likely to lag coverage of English Canada.</p>
 <p>The daily update is carried out by an AI agent. A Claude model searches the sources, decides what qualifies, assigns claim levels and writes the entries, following the written rules on this page. Its judgements are visible in the data and open to correction like any other.</p>
 
 <h2>Corrections</h2>
