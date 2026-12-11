@@ -32,6 +32,7 @@
   <li><b>Reported.</b> A credible news outlet says AI was involved, citing investigators or security firms. The marker is amber.</li>
   <li><b>Suspected.</b> AI has been raised as a possibility but not established. The marker is grey-blue.</li>
 </ul>
+<p>The tallies count claims, not places. When one statement covers a wave of attacks on many organizations, each organization gets its own marker, but the wave counts once in the confirmed, reported and suspected totals, because it rests on one attribution.</p>
 <p>Claims change. Each entry carries a <b>claim trail</b>: a dated list of who said what about AI, and at what level. When a claim firms up, or is dropped or walked back, the trail shows it, and the panel counts how many claims have moved in each direction.</p>
 
 <h2>Tool, actor or unspecified</h2>
@@ -68,6 +69,12 @@
 
 <h2>Updates</h2>
 <p>The record is searched and updated every morning, Eastern time. Entries go up without a separate approval step and are reviewed weekly. The full record is available as <a href="data/ai-fault-map.csv">CSV</a> and <a href="data/events.json">JSON</a>, and new entries as an <a href="feed.xml">RSS feed</a>.</p>
+
+<h2>What the map can't see</h2>
+<p>The record holds only what was reported. Most attacks are never made public: organizations settle quietly, restore from backups, or disclose only to a regulator.</p>
+<p>US federal and state breach-notification laws bring more incidents into public view than Canada's rules do. Part of the difference between the two countries on this map reflects disclosure, not attack rates.</p>
+<p>The sources lean English. French-language coverage, which carries much of Quebec's reporting, is thinner in what is searched each morning.</p>
+<p>The daily update is carried out by an AI agent. A Claude model searches the sources, decides what qualifies, assigns claim levels and writes the entries, following the written rules on this page. Its judgements are visible in the data and open to correction like any other.</p>
 
 <h2>Corrections</h2>
 <p>If an entry is wrong, out of date, or missing, <a href="https://github.com/davidgaertner/ai-fault-map/issues/new">open an issue on GitHub</a> with the entry's title and a link to your source. Corrections are made in the record and noted in the entry's claim trail.</p>

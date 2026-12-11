@@ -17,7 +17,7 @@ Look for new or updated incidents since the last `updated` date in `data/events.
 - `confidence`: `confirmed` (official or victim says AI), `reported` (credible outlet, citing investigators or security firms), `suspected` (AI floated).
 - `kind`: `tool`, `actor`, or `unspecified` when the role of AI is not said.
 - Quote the AI claim verbatim in `ai_claim.quote` with `who` and `url`. Put interpretation only in `note`. List open questions in `unchecked`.
-- One incident = one entry; merge duplicate stories into its `sources`. A multi-site wave gets one entry per site sharing a `group` id.
+- One incident = one entry; merge duplicate stories into its `sources`. A multi-site wave gets one entry per site sharing a `group` id. Entries in a group that rest on the same attribution must carry the identical `ai_claim` (who and quote) and `confidence`: the map counts them as one claim. If a site in the wave gets its own, different attribution, give it its own `ai_claim`, and it counts separately.
 - Place markers at the victim's headquarters unless a better location is reported; say so in `unchecked` if unsure.
 - Paywalled: log from headline and free coverage, set `paywalled: true`, add to the weekly report's check list.
 - Update `last_update` when a story develops; set `resolved: true` when service is restored and the story has closed.
@@ -38,5 +38,5 @@ Look for new or updated incidents since the last `updated` date in `data/events.
   - Claim level changes this week (from the trails): firmed up, softened, walked back.
   - Paywalled stories to check (with links).
   - Open GitHub issues (corrections).
-  - Tally: confirmed / reported / suspected, Canada vs US.
+  - Tally: distinct claims (confirmed / reported / suspected, a wave on one attribution counts once) and places, Canada vs US.
 - Post the same report in the project thread.

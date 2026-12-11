@@ -106,17 +106,24 @@
   }
 
   function counts(){
-    var t={confirmed:0,reported:0,suspected:0};
+    var t={confirmed:0,reported:0,suspected:0}, seen={}, claims=[];
+    // A wave that rests on one attribution counts as one claim: same group, same level, same quoted claim.
+    all.forEach(function(e){
+      var c=e.ai_claim||{};
+      var key=e.group ? e.group+'|'+e.confidence+'|'+(c.who||'')+'|'+(c.quote||'') : e.id;
+      if(seen[key]) return; seen[key]=1; claims.push(e);
+    });
+    claims.forEach(function(e){t[e.confidence]++;});
     var ca={},us={},nCA=0,nUS=0;
     all.forEach(function(e){
-      t[e.confidence]++;
       if(e.country==='CA'){nCA++;ca[e.region]=(ca[e.region]||0)+1;}
       else {nUS++;us[e.region]=(us[e.region]||0)+1;}
     });
     document.getElementById('tally').innerHTML=['confirmed','reported','suspected'].map(function(k){
       return '<div class="'+k+'"><b>'+t[k]+'</b><span>'+CONF_LABEL[k]+'</span></div>';}).join('');
     var down=0, up=0;
-    all.forEach(function(e){var m=trailMoves(e); if(m.down) down++; if(m.up) up++;});
+    claims.forEach(function(e){var m=trailMoves(e); if(m.down) down++; if(m.up) up++;});
+    document.getElementById('claimnote').textContent=all.length+' places, '+claims.length+' distinct AI claims. A wave that rests on one attribution counts as one claim.';
     document.getElementById('moves').innerHTML='AI claims later walked back: <b>'+down+'</b><br>AI claims later firmed up: <b>'+up+'</b>';
     function rows(obj,names,total){
       var keys=Object.keys(obj).sort(function(a,b){return obj[b]-obj[a]||a.localeCompare(b);});
