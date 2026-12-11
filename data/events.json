@@ -63,7 +63,10 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   }
   },
   {
    "id": "us-ui-md-2026-12",
@@ -126,7 +129,10 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   }
   },
   {
    "id": "us-ui-mo-2026-12",
@@ -189,7 +195,10 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   }
   },
   {
    "id": "us-ui-nj-2026-12",
@@ -252,7 +261,10 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   }
   },
   {
    "id": "us-ui-pa-2026-12",
@@ -315,7 +327,10 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   }
   },
   {
    "id": "us-ui-sd-2026-12",
@@ -378,7 +393,11 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   }
   },
   {
    "id": "us-ui-ut-2026-12",
@@ -441,7 +460,10 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   }
   },
   {
    "id": "us-ui-wi-2026-12",
@@ -504,7 +526,10 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   }
   },
   {
    "id": "us-ui-tx-2026-12",
@@ -581,7 +606,11 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/": "https://web.archive.org/web/20261210081953/https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+   }
   },
   {
    "id": "us-ui-sc-2026-12",
@@ -628,7 +657,8 @@
    "sectors": [
     "government"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {}
   },
   {
    "id": "ca-gc-2026-11",
@@ -729,7 +759,13 @@
     "government"
    ],
    "reach": "national",
-   "short": "Government of Canada"
+   "short": "Government of Canada",
+   "archives": {
+    "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx": "https://web.archive.org/web/20261211183150/https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx",
+    "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/": "https://web.archive.org/web/20261210162840/https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+    "https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/": "https://web.archive.org/web/20261209052037/https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/",
+    "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia"
+   }
   },
   {
    "id": "ca-interac-2026-11",
@@ -800,7 +836,10 @@
    "sectors": [
     "banks"
    ],
-   "reach": "national"
+   "reach": "national",
+   "archives": {
+    "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/": "https://web.archive.org/web/20261211183626/https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/"
+   }
   },
   {
    "id": "ca-bell-2026-11",
@@ -862,7 +901,11 @@
    "sectors": [
     "telecom"
    ],
-   "reach": "national"
+   "reach": "national",
+   "archives": {
+    "https://bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data": "https://web.archive.org/web/20261207094722/https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+    "https://www.bnnbloomberg.ca/business/technology/2026/11/24/things-are-going-to-get-worse-before-they-get-better-ai-researcher-warns-as-hacks-pile-up/": "https://web.archive.org/web/20261202110327/https://www.bnnbloomberg.ca/business/technology/2026/11/24/things-are-going-to-get-worse-before-they-get-better-ai-researcher-warns-as-hacks-pile-up/"
+   }
   },
   {
    "id": "us-aba-2026-11",
@@ -910,7 +953,10 @@
    "sectors": [
     "other"
    ],
-   "reach": "national"
+   "reach": "national",
+   "archives": {
+    "https://therecord.media/american-bar-extended-website-outage-ai-attacks": "https://web.archive.org/web/20261204213649/https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+   }
   },
   {
    "id": "us-texasbar-2026-11",
@@ -958,7 +1004,10 @@
    "sectors": [
     "other"
    ],
-   "reach": "regional"
+   "reach": "regional",
+   "archives": {
+    "https://therecord.media/american-bar-extended-website-outage-ai-attacks": "https://web.archive.org/web/20261204213649/https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+   }
   },
   {
    "id": "us-fortra-2026-11",
@@ -1020,7 +1069,11 @@
    "sectors": [
     "other"
    ],
-   "reach": "national"
+   "reach": "national",
+   "archives": {
+    "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident": "https://web.archive.org/web/20261209193517/https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
+    "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance": "https://web.archive.org/web/20261208191227/https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance"
+   }
   },
   {
    "id": "us-deepfake-ceo-2026-11",
@@ -1078,7 +1131,11 @@
     "retail"
    ],
    "reach": "national",
-   "short": "Deepfake CEO fraud victims"
+   "short": "Deepfake CEO fraud victims",
+   "archives": {
+    "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/": "https://web.archive.org/web/20261110011701/https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
+    "https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme": "https://web.archive.org/web/20261107221914/https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme"
+   }
   },
   {
    "id": "us-huggingface-2026-07",
@@ -1162,7 +1219,13 @@
    "sectors": [
     "other"
    ],
-   "reach": "national"
+   "reach": "national",
+   "archives": {
+    "https://openai.com/index/hugging-face-incident-and-the-road-ahead/": "https://web.archive.org/web/20261211020532/https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+    "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/": "https://web.archive.org/web/20261206224323/https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
+    "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing": "https://web.archive.org/web/20261119223945/https://www.bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing/",
+    "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780"
+   }
   }
  ],
  "excluded": [

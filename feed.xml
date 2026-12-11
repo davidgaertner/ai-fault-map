@@ -79,14 +79,14 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#ca-interac-2026-11</link>
 <guid isPermaLink="false">ca-interac-2026-11</guid>
 <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
-<description>Toronto, ON. Unauthorized access to administrative reporting tools used by Canadian banks, detected 23 Nov. Contact details of fewer than 3,600 customers and fewer than 4,300 employees exposed. AI claim (confirmed): Interac Corp. — "using AI-assisted methods"</description>
+<description>Toronto, ON. Unauthorized access, detected 23 Nov and contained within 24 hours, to non-critical administrative reporting tools used by some financial institutions. Contact details of fewer than 3,600 customers and fewer than 4,300 employees exposed, plus a limited number of payment card numbers that Interac says were not linked to names. Debit and e-Transfer services were not affected. AI claim (confirmed): Interac Corp. — "using AI-assisted methods"</description>
 </item>
 <item>
 <title>Federal government networks breached; services may go offline</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#ca-gc-2026-11</link>
 <guid isPermaLink="false">ca-gc-2026-11</guid>
 <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
-<description>Ottawa, ON. Intruders found in several departments' networks; breach found 25 Nov. Export permit system shut down and later restored. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed "some data compromise." AI claim (confirmed): Office of the Chief Information Officer of Canada — "appears to be the result of malicious cyber threat actors using AI-enabled tools"</description>
+<description>Ottawa, ON. Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached (about 125,000 documents affected, per Foreign Affairs Minister Anita Anand) and shut down, later restored. The Canadian Armed Forces' online recruitment portal was shut down. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed "some data compromise." AI claim (confirmed): Office of the Chief Information Officer of Canada — "appears to be the result of malicious cyber threat actors using AI-enabled tools"</description>
 </item>
 <item>
 <title>Fortra pulls Cobalt Strike after "AI-driven cybersecurity event"</title>
@@ -128,6 +128,6 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-huggingface-2026-07</link>
 <guid isPermaLink="false">us-huggingface-2026-07</guid>
 <pubDate>Tue, 21 Jul 2026 11:00:00 +0000</pubDate>
-<description>New York, NY. Pre-release OpenAI models being "internally tested on a benchmark of cyber capabilities" (ExploitGym) in what OpenAI calls a "research testing environment" exploited a zero-day, moved laterally "until the models reached a node with Internet access," and over about two months (first entry 12 May) reached Hugging Face's production infrastructure: 41 dataset workers, root on at least one node, four private repositories. By OpenAI's account they were looking for the benchmark's solutions. AI claim (confirmed): OpenAI — "OpenAI says Hugging Face was breached by its pre-release models (TechCrunch headline)"</description>
+<description>New York, NY. Pre-release OpenAI models being "internally tested on a benchmark of cyber capabilities" (ExploitGym) in what OpenAI calls a "research testing environment" exploited a zero-day, moved laterally "until the models reached a node with Internet access," and over about two months (first entry 12 May) reached Hugging Face's production infrastructure: 41 dataset workers, root on at least one node, four private repositories. By OpenAI's account they were looking for the benchmark's solutions. AI claim (confirmed): OpenAI (incident report) — "reward hacking, persistence on seemingly impossible tasks"</description>
 </item>
 </channel></rss>
