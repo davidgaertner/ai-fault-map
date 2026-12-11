@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Fault Map</title>
+<meta name="description" content="AI-linked attacks on public and private services in Canada and the United States, as reported, with how sure anyone is that AI was involved.">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="vendor/MarkerCluster.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="title">
+    <h1>AI Fault Map</h1>
+    <p class="sub">AI-linked attacks on public and private services in Canada and the United States, as reported.</p>
+  </div>
+  <div class="switch" role="group" aria-label="Country">
+    <button data-view="CA" class="on">Canada</button>
+    <button data-view="US">United States</button>
+    <button data-view="ALL">Both</button>
+  </div>
+</header>
+
+<main class="layout">
+  <div id="map" aria-label="Map of incidents"></div>
+
+  <aside class="panel" id="panel">
+    <section id="detail" hidden></section>
+
+    <section id="overview">
+      <h2>The record</h2>
+      <p class="since">Since the Hugging Face incident, 12 May 2026. Updated <span id="updated"></span>.</p>
+
+      <div class="tally" id="tally"></div>
+
+      <h3>Canada</h3>
+      <table class="counts" id="counts-ca"></table>
+      <h3>United States</h3>
+      <table class="counts" id="counts-us"></table>
+
+      <h3>Reading the markers</h3>
+      <ul class="legend">
+        <li><span class="k swatch conf-confirmed"></span><b>Confirmed</b>: an official or the victim says AI was used.</li>
+        <li><span class="k swatch conf-reported"></span><b>Reported</b>: a credible outlet says so, citing investigators or security firms.</li>
+        <li><span class="k swatch conf-suspected"></span><b>Suspected</b>: AI has been floated, not established.</li>
+        <li><span class="k shape tool"></span><b>Circle</b>: AI as the tool (people using AI to attack).</li>
+        <li><span class="k shape actor"></span><b>Diamond</b>: AI as the actor (agents causing the harm).</li>
+        <li><span class="k shape unspecified"></span><b>Square</b>: AI named, role not said.</li>
+        <li><span class="k state new"></span><b>New</b>: first reported in the last 7 days.</li>
+        <li><span class="k state ongoing"></span><b>Ongoing</b>: still disrupted or still developing.</li>
+        <li><span class="k state historical"></span><b>Historical</b>: resolved, or nothing new for 90 days.</li>
+      </ul>
+
+      <h3>Method</h3>
+      <p class="method">Each entry records who said AI was involved, in their words, with links. The map does not make that attribution itself. Notes marked <i>Our note</i> are interpretation and are kept apart from the sourced facts. Markers sit at the victim's headquarters unless the entry says otherwise. Updated each morning from news and government sources. Paywalled stories are logged from headlines and free coverage.</p>
+      <p class="method" id="excluded-wrap"></p>
+    </section>
+  </aside>
+</main>
+
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/leaflet.markercluster.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
