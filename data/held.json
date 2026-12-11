@@ -7,7 +7,7 @@
    "date": "2026-12-11",
    "action": "change held; last published version kept",
    "reasons": [
-    "no archived copy could be made of https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
+    "statement gc-3: quote not matched at https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php (HTTP 200)"
    ]
   },
   {
@@ -16,7 +16,16 @@
    "date": "2026-12-11",
    "action": "change held; last published version kept",
    "reasons": [
-    "no archived copy could be made of https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle"
+    "source unavailable for archiving: https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle"
+   ]
+  },
+  {
+   "id": "us-huggingface-2026-07",
+   "title": "OpenAI's own agents breach Hugging Face",
+   "date": "2026-12-11",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement hf-2: quote not matched at https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing (HTTP 200)"
    ]
   }
  ]
