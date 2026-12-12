@@ -124,6 +124,13 @@
 <description>New York, NY (where charged). Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined. First AI claim: Help Net Security</description>
 </item>
 <item>
+<title>ConnectWise shuts cloud backup after state-linked AI-driven attack</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-connectwise-2026-10</link>
+<guid isPermaLink="false">us-connectwise-2026-10</guid>
+<pubDate>Tue, 20 Oct 2026 11:00:00 +0000</pubDate>
+<description>Tampa, FL. ConnectWise switched off its Cloud Backup service on 17 October and took its SaaS Security and Cloud Management services offline hours later. Stolen credentials for ConnectWise cloud apps were used to sign in to customers' Microsoft 365 tenants; Huntress counted over 300 successful sign-ins among nearly 1,000 tenants by 19 October. Phased restoration began 21 October. First AI claim: Microsoft Threat Intelligence — "used the agentic AI penetration testing framework ARTEX to automate attacks"</description>
+</item>
+<item>
 <title>OpenAI's own agents breach Hugging Face</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-huggingface-2026-07</link>
 <guid isPermaLink="false">us-huggingface-2026-07</guid>
