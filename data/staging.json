@@ -528,7 +528,8 @@
      "url": "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php",
      "date": "2026-11-30",
      "type": "news",
-     "lang": "fr"
+     "lang": "fr",
+     "title_unmatched": "Title taken from the article's web address; the exact headline has not been matched."
     },
     {
      "outlet": "Radio-Canada",

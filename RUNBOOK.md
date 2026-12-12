@@ -28,6 +28,7 @@ Look for new or updated incidents since the last `updated` date in `data/events.
 - `resolved: true` only when an outcome is reported (service restored, case closed). Silence is not resolution; the map shows 90 quiet days separately.
 - Merge duplicate stories into `sources`. Tag French sources `lang: "fr"`. Paywalled: log from headline and free coverage, `paywalled: true`.
 - Things looked at and rejected go in `excluded` with a reason.
+- A source title you could not see on the page (for example, read from the URL) gets `title_unmatched` with a one-line reason; the site flags it.
 - `status_note` adds what the status alone doesn't say (what is still unexplained, who has or hasn't spoken). Don't open it by restating the status.
 - Corrections come from two routes: GitHub issues, and the Google Form "AI Fault Map: send a correction" (form id 1JIv7ZdHqwdOipq6hl0pCJv4iR64pZw2vaXBolDCiAcw, owned by the maintainer, private). Its responses land in the private Google Sheet "AI Fault Map: send a correction (Responses)" in the same Drive; read it with the Google Sheets connector (find it with Google Drive search by that title). Check each correction against sources, update the entry, add a statement if the claim changed. Never copy a submitter's name or contact details into the repo or the report.
 

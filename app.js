@@ -224,7 +224,7 @@
     var srcs=(e.sources||[]).filter(function(s){return cut(s.date);}), later=(e.sources||[]).length-srcs.length;
     h+='<h3>Sources</h3><ol class="srcs">'+srcs.map(function(s){
       var arch=(e.archives||{})[s.url];
-      return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.lang==='fr'?' (in French)':'')+(s.paywalled?' (paywalled)':'')+(s.type==='security-firm'?' (security firm)':'')+
+      return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.lang==='fr'?' (in French)':'')+(s.paywalled?' (paywalled)':'')+(s.type==='security-firm'?' (security firm)':'')+(s.title_unmatched?' <span class="flag">Title not matched: '+esc(s.title_unmatched)+'</span>':'')+
         ' · '+(arch?'<a href="'+esc(arch)+'" target="_blank" rel="noopener">source archived</a>':'<span class="flag">no archived copy yet</span>')+'</li>';
     }).join('')+'</ol>'+(later?'<p class="pastnote">'+later+' later '+(later===1?'source':'sources')+' hidden.</p>':'');
     h+='<p class="method">Link to this entry: <a href="#'+esc(e.id)+'">#'+esc(e.id)+'</a></p>';
