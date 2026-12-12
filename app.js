@@ -2,7 +2,7 @@
   'use strict';
   var DAY = 86400000;
   // Correction form (Google Form, no account needed). Empty = GitHub Issues only.
-  var CORRECTION_FORM = '';
+  var CORRECTION_FORM = 'https://docs.google.com/forms/d/1JIv7ZdHqwdOipq6hl0pCJv4iR64pZw2vaXBolDCiAcw/viewform';
   var ISSUES = 'https://github.com/davidgaertner/ai-fault-map/issues/new';
   var VIEWS = { CA:[[42,-128],[58,-55]], US:[[24.5,-125],[49.5,-66.5]], ALL:[[24.5,-141],[70,-52]] };
   var PROV = {AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
@@ -215,7 +215,7 @@
     h+='<div class="lead"><span class="ll2">'+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>';
     if(w.length>1) h+='<p class="cnt">'+w.length+' affected systems · 1 original AI claim. <a href="#wave-'+esc(e.group)+'" class="towave">See the whole wave</a></p>';
     h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
-             : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(a.status_note||'')+'</p></div>';
+             : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(statusNote(a))+'</p></div>';
     h+='<h3>Who said what, in order</h3>'+trailHTML(e,false);
     h+='<h3>What was disrupted</h3>'+(past?'<p class="pastnote">As described today, including details made public after '+fmtD(ref)+'.</p>':'')+'<p'+(past?' class="greyed"':'')+'><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>';
     if(e.note) h+='<div class="note"><b>Our note.</b> '+esc(e.note)+'</div>';
@@ -260,7 +260,7 @@
     h+='<p class="meta">One wave · '+ms.length+' affected systems · 1 original AI claim · '+KIND_LABEL[e.kind]+' · first reported '+fmt(ms.map(function(x){return x.first_reported;}).sort()[0])+'</p>';
     h+='<div class="lead"><span class="ll2">'+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>';
     h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
-             : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(a.status_note||'')+'</p></div>';
+             : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(statusNote(a))+'</p></div>';
     h+='<h3>Who said what, in order</h3><p class="method">The same statements cover every system in this wave, so they are shown once.</p>'+trailHTML(e,false);
     h+='<h3>The '+ms.length+' affected systems</h3><ul class="list wavelist">'+ms.map(function(x){
       return '<li><a href="#'+esc(x.id)+'" data-id="'+esc(x.id)+'"><span class="lt">'+esc(x.victim)+'</span><span class="lm">'+esc(STATES[x.region]||x.region)+' · '+STATE_LABEL[x._state]+' · first reported '+fmt(x.first_reported)+'</span></a></li>';
@@ -283,6 +283,11 @@
     var t=opener&&opener.el; opener=null;
     if(t&&document.body.contains(t)&&t.offsetParent!==null){ t.focus(); return; }
     var h=document.getElementById('list'); if(h) h.focus();
+  }
+  function statusNote(a){
+    var n=String(a.status_note||''), lab=(STATUS_LABEL[a.status]||'').toLowerCase().slice(0,22);
+    var m=n.match(/^[^.]*\.\s*/); if(m&&lab&&m[0].toLowerCase().indexOf(lab)===0) n=n.slice(m[0].length);
+    return n;
   }
   function fmtD(ms){return fmt(new Date(ms).toISOString().slice(0,10));}
   function lastBy(e){var ss=stmts(e); var l=ss.length?ss[ss.length-1].date:e.first_reported; return ', latest public statement by then '+fmt(l);}

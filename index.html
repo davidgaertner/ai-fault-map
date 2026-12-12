@@ -8,7 +8,7 @@
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=15">
 </head>
 <body>
 <a class="skip" href="#list">Skip to entries</a>
@@ -58,13 +58,13 @@
 
       <details><summary>Reading the map</summary>
         <ul class="legend">
-          <li><span class="k shape tool"></span><b>Circle</b>: AI as the tool (people using AI to attack).</li>
-          <li><span class="k shape actor"></span><b>Diamond</b>: AI as the actor (agents causing the harm).</li>
-          <li><span class="k shape unspecified"></span><b>Square</b>: AI named, role not explained.</li>
-          <li><span class="k state new"></span><b>New</b>: first reported in the last 7 days.</li>
-          <li><span class="k state ongoing"></span><b>Ongoing</b>: still disrupted or still developing.</li>
-          <li><span class="k state resolved"></span><b>Resolved</b>: a reported outcome.</li>
-          <li><span class="k state quiet"></span><b>No public update in 90 days</b>: a gap in the record, not an outcome.</li>
+          <li><span class="k shape tool"></span><span><b>Circle</b>: AI as the tool (people using AI to attack).</span></li>
+          <li><span class="k shape actor"></span><span><b>Diamond</b>: AI as the actor (agents causing the harm).</span></li>
+          <li><span class="k shape unspecified"></span><span><b>Square</b>: AI named, role not explained.</span></li>
+          <li><span class="k state new"></span><span><b>New</b>: first reported in the last 7 days.</span></li>
+          <li><span class="k state ongoing"></span><span><b>Ongoing</b>: still disrupted or still developing.</span></li>
+          <li><span class="k state resolved"></span><span><b>Resolved</b>: a reported outcome.</span></li>
+          <li><span class="k state quiet"></span><span><b>No public update in 90 days</b>: a gap in the record, not an outcome.</span></li>
         </ul>
         <p class="method">Markers show where and what kind. Who made the AI claim, and how firmly, is given in words on every entry and in the list.</p>
       </details>
@@ -74,8 +74,8 @@
       <p class="method" id="excluded-wrap"></p>
 
       <h3>Open data</h3>
-      <p class="dl"><a href="data/ai-fault-map.csv" download>Download CSV</a> <a href="data/events.json" download>Download JSON</a> <a href="feed.xml">RSS feed</a></p>
-      <p class="method">The full record, with sources, statements and archive links. Free to reuse with credit to AI Fault Map.</p>
+      <p class="dl"><a href="data/ai-fault-map.csv" download>Spreadsheet (CSV)</a> <a href="data/events.json" download>Data for developers (JSON)</a> <a href="feed.xml">RSS, for feed readers</a></p>
+      <p class="method">The full record, with sources, statements and archive links. Free to reuse with credit to AI Fault Map. The CSV opens in Excel or Google Sheets. The JSON file is the full record as the site reads it. The RSS feed lets a feed reader such as Feedly tell you when an entry is added.</p>
     </section>
   </aside>
 
@@ -93,6 +93,6 @@
 
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=18"></script>
+<script src="app.js?v=20"></script>
 </body>
 </html>

@@ -915,7 +915,7 @@
  "attributions": {
   "gc-ocio-2026-11": {
    "status": "open",
-   "status_note": "No independent evidence of AI use has been published. Officials have not said what the AI-enabled tools were or how they were identified.",
+   "status_note": "Officials have not said what the AI-enabled tools were or how they were identified.",
    "statements": [
     {
      "statement_id": "gc-1",
@@ -992,7 +992,7 @@
   },
   "interac-2026-11": {
    "status": "open",
-   "status_note": "No independent evidence published. Interac has not said what the AI-assisted methods were.",
+   "status_note": "Interac has not said what the AI-assisted methods were.",
    "statements": [
     {
      "statement_id": "ix-1",
