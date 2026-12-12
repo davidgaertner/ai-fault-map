@@ -638,7 +638,7 @@
    "first_reported": "2026-11-30",
    "last_update": "2026-12-08",
    "resolved": false,
-   "disruption": "Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached (about 125,000 documents affected, per Foreign Affairs Minister Anita Anand) and shut down, later restored. The Canadian Armed Forces' online recruitment portal was shut down. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed \"some data compromise.\"",
+   "disruption": "Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached and shut down, later restored; about 4,600 people and organizations and some 125,000 documents were affected, per Foreign Affairs Minister Anita Anand. The Canadian Armed Forces' online recruitment portal was taken offline as a precaution; no breach was found there. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed \"some data compromise.\"",
    "sources": [
     {
      "outlet": "Insurance Business",
@@ -692,6 +692,20 @@
      "date": "2026-11-30",
      "type": "news",
      "lang": "fr"
+    },
+    {
+     "outlet": "Canadian Centre for Cyber Security",
+     "title": "Update on Canada's Cyber Security Environment",
+     "url": "https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment",
+     "date": "2026-12-03",
+     "type": "government"
+    },
+    {
+     "outlet": "The Canadian Press (via rdnewsnow)",
+     "title": "Export data breach affected 4,600 people, organizations and 125,000 documents: Anand",
+     "url": "https://rdnewsnow.com/2026/12/01/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/",
+     "date": "2026-12-01",
+     "type": "news"
     }
    ],
    "note": "The official wording is hedged (\"appears\"). Which departments were hit and what data was taken has not been said.",
@@ -710,7 +724,9 @@
     "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia",
     "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html": "https://web.archive.org/web/20261211183220/https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html",
     "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261212150054/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239",
-    "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212150120/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
+    "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212150120/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php",
+    "https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment": "https://web.archive.org/web/20261205191552/https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment",
+    "https://rdnewsnow.com/2026/12/01/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/": "https://web.archive.org/web/20261212155109/https://rdnewsnow.com/2026/12/01/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/"
    },
    "attribution_id": "gc-ocio-2026-11",
    "ai_role": "execution",
@@ -1249,7 +1265,7 @@
    "evidence_note": "SpyCloud's research, from a server the hackers appeared to rent, identifies USDA as a victim; nothing published shows the AI use itself.",
    "archives": {
     "https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks": "https://web.archive.org/web/20261211063021/https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks",
-    "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt": "https://web.archive.org/web/20261209065536/https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+    "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt": "https://web.archive.org/web/20261212155813/https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
    }
   }
  ],
@@ -1349,6 +1365,24 @@
      "hedged": false,
      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx",
      "note": "A general remark about the threat; it neither repeats nor adds to the attribution of this intrusion."
+    },
+    {
+     "statement_id": "gc-5",
+     "date": "2026-12-03",
+     "claimant": "Canadian Centre for Cyber Security",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "Canadian Centre for Cyber Security",
+     "pub_type": "statement",
+     "wording": "At this time, there have been no other incidents where data have been compromised.",
+     "lang": "en",
+     "relation_to_prior": "revises",
+     "prior": "gc-1",
+     "strength_change": "weaker",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment",
+     "note": "Narrows the scope of the breach to NEXCOL; other systems, including the recruitment portal, were taken offline as a precaution. Says nothing about AI, so it carries no grade."
     }
    ]
   },

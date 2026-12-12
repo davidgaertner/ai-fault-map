@@ -86,7 +86,14 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#ca-gc-2026-11</link>
 <guid isPermaLink="false">ca-gc-2026-11</guid>
 <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
-<description>Ottawa, ON. Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached (about 125,000 documents affected, per Foreign Affairs Minister Anita Anand) and shut down, later restored. The Canadian Armed Forces' online recruitment portal was shut down. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed "some data compromise." First AI claim: Office of the Chief Information Officer of Canada — "appears to be the result of malicious cyber threat actors using AI-enabled tools"</description>
+<description>Ottawa, ON. Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached and shut down, later restored; about 4,600 people and organizations and some 125,000 documents were affected, per Foreign Affairs Minister Anita Anand. The Canadian Armed Forces' online recruitment portal was taken offline as a precaution; no breach was found there. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed "some data compromise." First AI claim: Office of the Chief Information Officer of Canada — "appears to be the result of malicious cyber threat actors using AI-enabled tools"</description>
+</item>
+<item>
+<title>USDA farm-program systems cut off after breach</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-usda-2026-11</link>
+<guid isPermaLink="false">us-usda-2026-11</guid>
+<pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+<description>Washington, DC. A cybersecurity incident between 13 and 16 November cut local Farm Service Agency and Natural Resources Conservation Service offices off from key computer systems for more than a week, including financial tools used for payments to farmers. USDA says the attackers were not able to do harm. First AI claim: Unnamed US officials, as reported by The New York Times — "and the Agriculture Department, some officials and experts said ... Officials said AI most likely let the hackers carry out several intrusions in quick succession."</description>
 </item>
 <item>
 <title>USDA farm-program systems cut off after breach</title>
@@ -134,7 +141,7 @@
 <title>$129M deepfake CEO fraud charged; hospitals among victims</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-deepfake-ceo-2026-11</link>
 <guid isPermaLink="false">us-deepfake-ceo-2026-11</guid>
-<pubDate>Mon, 09 Nov 2026 11:00:00 +0000</pubDate>
+<pubDate>Fri, 06 Nov 2026 11:00:00 +0000</pubDate>
 <description>New York, NY (where charged). Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined. First AI claim: US Attorney's Office, Southern District of New York (describing the indictment) — "would use SI to mimic the CEO's voice and/or image in calls with the employee"</description>
 </item>
 <item>

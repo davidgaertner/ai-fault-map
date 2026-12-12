@@ -141,11 +141,11 @@
   "checked": "2026-12-12"
  },
  "ca-gc-2026-11": {
-  "hash": "dfa9d7672fc92d08",
+  "hash": "37b6a900dcdbb66e",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 3 of 3 · sources archived 7 of 7",
+  "summary": "quotes matched 4 of 4 · sources archived 9 of 9",
   "archives": {
    "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx": "https://web.archive.org/web/20261211183150/https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx",
    "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/": "https://web.archive.org/web/20261210162840/https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
@@ -153,7 +153,9 @@
    "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia",
    "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html": "https://web.archive.org/web/20261211183220/https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html",
    "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261212150054/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239",
-   "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212150120/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
+   "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212150120/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php",
+   "https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment": "https://web.archive.org/web/20261205191552/https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment",
+   "https://rdnewsnow.com/2026/12/01/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/": "https://web.archive.org/web/20261212155109/https://rdnewsnow.com/2026/12/01/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/"
   },
   "checked": "2026-12-12"
  },
@@ -162,6 +164,8 @@
   "status": "pass",
   "reasons": [],
   "warnings": [
+   "statement ix-2: quote matched in the archived copy only",
+   "statement ix-3: quote matched in the archived copy only",
    "source unavailable for archiving: https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle"
   ],
   "summary": "quotes matched 4 of 4 · sources archived 3 of 4 · 1 source unavailable",
@@ -220,12 +224,13 @@
  },
  "us-deepfake-ceo-2026-11": {
   "hash": "eb9b37e06aa0f33f",
-  "status": "fail",
-  "reasons": [
-   "statement df-doj: quote not matched at https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud (HTTP 200)"
+  "status": "pass",
+  "reasons": [],
+  "warnings": [
+   "statement df-doj: quote matched in the archived copy only",
+   "statement df-doj: possible scope mismatch ('Deepfake CEO fraud victims' not named on the page)"
   ],
-  "warnings": [],
-  "summary": "quotes matched 1 of 2 · sources archived 3 of 3",
+  "summary": "quotes matched 2 of 2 · sources archived 3 of 3",
   "archives": {
    "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/": "https://web.archive.org/web/20261110011701/https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
    "https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme": "https://web.archive.org/web/20261107221914/https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme",
@@ -288,7 +293,7 @@
   "summary": "quotes matched 2 of 2 · sources archived 2 of 3 · 1 source unavailable",
   "archives": {
    "https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks": "https://web.archive.org/web/20261211063021/https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks",
-   "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt": "https://web.archive.org/web/20261209065536/https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+   "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt": "https://web.archive.org/web/20261212155813/https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
   },
   "checked": "2026-12-12"
  }
