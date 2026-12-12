@@ -129,6 +129,9 @@ def check_fields(e):
     if e.get("kind") not in KINDS: r.append("kind is not tool/actor/target/unspecified")
     if e.get("reach") not in REACH: r.append("reach is not local/regional/national")
     if "level" in e and e["level"] not in LEVELS: r.append("entry level must be confirmed, reported or suspected")
+    if e.get("group"):
+        if e.get("wave_link") not in {"claimant","same_report","timing"}: r.append("wave entry needs wave_link: claimant, same_report or timing")
+        if e.get("wave_link") == "timing" and e.get("level") != "suspected": r.append("a wave entry tied by timing only must carry level: suspected")
     if e.get("ai_role") not in AI_ROLES: r.append("ai_role must be prepare, content, execution or not_stated")
     if e.get("evidence") not in EVIDENCE: r.append("evidence must be provider_records, attack_records, victim_matched, inferred or not_disclosed")
     if any(s not in SECTORS for s in e.get("sectors", [])): r.append("unknown sector")

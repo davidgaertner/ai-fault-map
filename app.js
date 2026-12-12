@@ -33,6 +33,7 @@
     basis:'What the speaker said about how they know AI was involved. "Not said" means they gave no evidence.',
     ai_role:'What the AI did in the attack, as far as the sources say: helped prepare it, made what was sent (phishing, fake voices or video), or ran during the attack. "Not stated" when no source says.',
     evidence:'What kind of evidence has been shown for the AI link: the AI provider\'s own records, logs or tools recovered from the attack, the victim\'s records matched to AI output, or inference from speed or style. "Not disclosed" when none has been shown.',
+    wave_link:'How this attack is tied to the wave\'s AI claim: named by the person who made the claim, named in the same reporting, or linked only because it happened at the same time. Timing-only entries are marked suspected.',
     victim:'Whether the organization that was attacked has itself said AI was involved. For a government body, its own statements count.',
     claim:'An original AI claim is the first time someone said AI was involved, plus everyone who repeated it.'
   };
@@ -49,9 +50,11 @@
               : '<b>No.</b> The AI link '+(ss.length>1?'first came':'comes')+' from '+esc(ss[0].claimant)+'.';
     return '<dt>'+term('Victim named AI?','victim')+'</dt><dd>'+t+'</dd>';
   }
-  function howHTML(e,past){
+  var WLINK_LABEL={claimant:'Named by the source of the AI claim',same_report:'Named in the same reporting',timing:'Timing only'};
+  function waveLine(e){ return e.group&&e.wave_link ? '<dt>'+term('Tied to the AI claim','wave_link')+'</dt><dd><b>'+esc(WLINK_LABEL[e.wave_link])+'.</b>'+(e.wave_link_note?' '+esc(e.wave_link_note):'')+'</dd>' : ''; }
+  function howHTML(e,past,isWave){
     if(!e.ai_role&&!e.evidence) return '';
-    return '<dl class="how">'+(past?'<p class="pastnote">As known today.</p>':'')+victimLine(e)+
+    return '<dl class="how">'+(past?'<p class="pastnote">As known today.</p>':'')+victimLine(e)+(isWave?'':waveLine(e))+
       '<dt>'+term('AI\'s role','ai_role')+'</dt><dd><b>'+esc(AIROLE_LABEL[e.ai_role]||'Not stated')+'.</b>'+(e.role_note?' '+esc(e.role_note):'')+'</dd>'+
       '<dt>'+term('Evidence shown','evidence')+'</dt><dd><b>'+esc(EVID_LABEL[e.evidence]||'Not disclosed')+'.</b>'+(e.evidence_note?' '+esc(e.evidence_note):'')+(e.evidence==='provider_records'?' <span class="cav">An AI provider can see what happened on its own platform, not inside the victim\'s systems.</span>':'')+'</dd></dl>';
   }
@@ -293,10 +296,10 @@
     h+='<div class="lead"><span class="ll2">'+badge(levelOf(e))+' '+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>'+(e.level_note?'<p class="method">'+esc(e.level_note)+'</p>':'');
     h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
              : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(statusNote(a))+'</p></div>';
-    h+=howHTML(e,past);
+    h+=howHTML(e,past,true);
     h+='<h3>Who said what, in order</h3><p class="method">The same statements cover every system in this wave, so they are shown once.</p>'+trailHTML(e,false);
     h+='<h3>The '+ms.length+' affected systems</h3><ul class="list wavelist">'+ms.map(function(x){
-      return '<li><a href="#'+esc(x.id)+'" data-id="'+esc(x.id)+'"><span class="lt">'+esc(x.victim)+'</span><span class="lm">'+esc(STATES[x.region]||x.region)+' · '+STATE_LABEL[x._state]+' · first reported '+fmt(x.first_reported)+'</span></a></li>';
+      return '<li><a href="#'+esc(x.id)+'" data-id="'+esc(x.id)+'"><span class="lt">'+esc(x.victim)+'</span><span class="lm">'+esc(STATES[x.region]||x.region)+' · '+STATE_LABEL[x._state]+(x.wave_link?' · '+esc(WLINK_LABEL[x.wave_link]).toLowerCase():'')+' · first reported '+fmt(x.first_reported)+'</span></a></li>';
     }).join('')+'</ul>';
     d.innerHTML=h; d.hidden=false; document.getElementById('overview').hidden=true;
     if(location.hash!=='#wave-'+g) history.replaceState(null,'','#wave-'+g);
