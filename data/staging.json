@@ -851,11 +851,18 @@
    "lat": 40.7143,
    "lng": -74.0021,
    "kind": "tool",
-   "first_reported": "2026-11-09",
+   "first_reported": "2026-11-06",
    "last_update": "2026-11-09",
    "resolved": false,
    "disruption": "Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined.",
    "sources": [
+    {
+     "outlet": "US Attorney's Office, Southern District of New York",
+     "title": "Three Foreign Nationals Arrested And Charged With Scheme To Use Super Intelligence To Defraud Companies Of $129 Million",
+     "url": "https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud",
+     "date": "2026-11-06",
+     "type": "government"
+    },
     {
      "outlet": "Help Net Security",
      "title": "Trio accused of using deepfake CEOs and bogus lawyers to scam businesses out of $129 million",
@@ -889,8 +896,8 @@
    "attribution_id": "deepfake-ceo-2026-11",
    "ai_role": "content",
    "evidence": "not_disclosed",
-   "role_note": "Prosecutors allege AI was used to mimic executives' voices or images on calls.",
-   "evidence_note": "Described in an indictment; the evidence itself is not public."
+   "role_note": "Prosecutors allege the defendants used \"SI\" (super intelligence) \"to impersonate the voices and/or images of corporate executives\" on calls with employees.",
+   "evidence_note": "Described in the prosecutors' release; the indictment is not linked there and the evidence is not public."
   },
   {
    "id": "us-huggingface-2026-07",
@@ -1363,8 +1370,27 @@
   },
   "deepfake-ceo-2026-11": {
    "status": "open",
-   "status_note": "The indictment itself has not been read; prosecutors' quoted words do not mention AI.",
+   "status_note": "The allegation comes from prosecutors; the indictment and its evidence are not public, and nothing has been proven in court.",
    "statements": [
+    {
+     "statement_id": "df-doj",
+     "date": "2026-11-06",
+     "claimant": "US Attorney's Office, Southern District of New York (describing the indictment)",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "US Department of Justice press release",
+     "pub_type": "statement",
+     "wording": "would use SI to mimic the CEO's voice and/or image in calls with the employee",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "the grand jury indictment (not published with the release)",
+     "hedged": false,
+     "url": "https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud",
+     "level": "confirmed",
+     "note": "An allegation; the defendants are presumed innocent. The release says \"super intelligence\" (SI) throughout and never \"AI\"; news coverage reports it as AI. US Attorney Jamie McDonald: \"abused groundbreaking super intelligence technology to impersonate real people\"."
+    },
     {
      "statement_id": "df-1",
      "date": "2026-11-09",
@@ -1375,8 +1401,8 @@
      "pub_type": "article_body",
      "wording": "",
      "lang": "en",
-     "relation_to_prior": "first",
-     "prior": null,
+     "relation_to_prior": "paraphrases",
+     "prior": "df-doj",
      "strength_change": "same",
      "basis_disclosed": "describes the indictment",
      "hedged": false,
@@ -1390,12 +1416,12 @@
      "claimant": "FBI Assistant Director in Charge James C. Barnacle, Jr.",
      "claimant_role": "government",
      "claimant_disclosure": "named",
-     "publication": "Help Net Security (quoting the FBI)",
+     "publication": "Help Net Security (quoting the FBI statement in the release)",
      "pub_type": "statement",
      "wording": "demonstrates how the use of advanced technology can be exploited to commit large scale fraud",
      "lang": "en",
-     "relation_to_prior": "unclear",
-     "prior": "df-1",
+     "relation_to_prior": "quotes",
+     "prior": "df-doj",
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": false,
