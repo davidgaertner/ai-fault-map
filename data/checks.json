@@ -121,7 +121,7 @@
   "checked": "2026-12-11"
  },
  "ca-gc-2026-11": {
-  "hash": "ce9dcbd7b56766dd",
+  "hash": "24f1cedc08926ac0",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -133,12 +133,12 @@
    "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia",
    "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html": "https://web.archive.org/web/20261211183220/https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html",
    "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261211183954/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239",
-   "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261211184020/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
+   "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212002118/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
   },
-  "checked": "2026-12-11"
+  "checked": "2026-12-12"
  },
  "ca-interac-2026-11": {
-  "hash": "7a8084eaf4336c1b",
+  "hash": "ff6d94b959a14148",
   "status": "fail",
   "reasons": [
    "source unavailable for archiving: https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle"
@@ -149,7 +149,7 @@
    "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/": "https://web.archive.org/web/20261211183626/https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/",
    "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx": "https://web.archive.org/web/20261211184329/https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx"
   },
-  "checked": "2026-12-11"
+  "checked": "2026-12-12"
  },
  "ca-bell-2026-11": {
   "hash": "bd5351335b9a2491",
@@ -210,17 +210,18 @@
   "checked": "2026-12-11"
  },
  "us-huggingface-2026-07": {
-  "hash": "5441700b917c32fb",
+  "hash": "82793385499357ca",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 3 of 3 · sources archived 4 of 4",
+  "summary": "quotes matched 3 of 3 · sources archived 5 of 5",
   "archives": {
    "https://openai.com/index/hugging-face-incident-and-the-road-ahead/": "https://web.archive.org/web/20261211020532/https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
    "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/": "https://web.archive.org/web/20261206224323/https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
    "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing": "https://web.archive.org/web/20261119223945/https://www.bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing/",
-   "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780"
+   "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780",
+   "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/": "https://web.archive.org/web/20261208000353/https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/"
   },
-  "checked": "2026-12-11"
+  "checked": "2026-12-12"
  }
 }
