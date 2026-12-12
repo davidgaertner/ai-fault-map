@@ -8,19 +8,27 @@ d = json.load(open("data/events.json"))
 inc = d["incidents"]
 A = d.get("attributions", {})
 def stl(e): return (A.get(e.get("attribution_id")) or {}).get("statements", [])
+RANK = {"suspected": 1, "reported": 2, "confirmed": 3}
+def level(e):
+    best = None
+    for s in stl(e):
+        l = s.get("level")
+        if l and (best is None or RANK[l] > RANK[best]): best = l
+    if best and e.get("level") and RANK[e["level"]] < RANK[best]: best = e["level"]
+    return best or ""
 
 with open("data/ai-fault-map.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow(["id", "title", "victim", "country", "region", "place", "lat", "lng", "sectors", "kind",
-                "reach", "first_reported", "last_update", "resolved", "attribution_id", "attribution_status",
+                "reach", "level", "first_reported", "last_update", "resolved", "attribution_id", "attribution_status",
                 "first_claimant", "first_claimant_role", "first_wording", "statements", "disruption", "our_note",
                 "unchecked", "sources", "archives", "group"])
     for e in inc:
         ss = stl(e); f0 = ss[0] if ss else {}
-        trail = " || ".join(f'{t["statement_id"]} {t["date"]} {t["claimant"]} [{t["claimant_role"]}, {t["claimant_disclosure"]}] {t["pub_type"]} in {t["publication"]}: ' + (f'"{t["wording"]}"' if t.get("wording") else "paraphrase: " + t.get("paraphrase","")) + f' ({t["relation_to_prior"]}' + (f' {t["prior"]}' if t.get("prior") else "") + f'; strength {t["strength_change"]}) <{t["url"]}>' for t in ss)
+        trail = " || ".join(f'{t["statement_id"]} {t["date"]} {t["claimant"]} [{t["claimant_role"]}, {t["claimant_disclosure"]}] {t["pub_type"]}{(' ' + t['level']) if t.get('level') else ''} in {t["publication"]}: ' + (f'"{t["wording"]}"' if t.get("wording") else "paraphrase: " + t.get("paraphrase","")) + f' ({t["relation_to_prior"]}' + (f' {t["prior"]}' if t.get("prior") else "") + f'; strength {t["strength_change"]}) <{t["url"]}>' for t in ss)
         srcs = " || ".join(f'{s["outlet"]}: {s["title"]} ({s.get("date","")}) <{s["url"]}>' + (" [paywalled]" if s.get("paywalled") else "") for s in e.get("sources", []))
         w.writerow([e["id"], e["title"], e["victim"], e["country"], e["region"], e["place"], e["lat"], e["lng"],
-                    ";".join(e.get("sectors", [])), e["kind"], e.get("reach",""), e["first_reported"],
+                    ";".join(e.get("sectors", [])), e["kind"], e.get("reach",""), level(e), e["first_reported"],
                     e.get("last_update", ""), e.get("resolved", False), e.get("attribution_id",""),
                     (A.get(e.get("attribution_id")) or {}).get("status",""), f0.get("claimant",""), f0.get("claimant_role",""),
                     f0.get("wording","") or f0.get("paraphrase",""), trail, e.get("disruption", ""), e.get("note", ""),

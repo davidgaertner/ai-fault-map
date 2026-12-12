@@ -37,14 +37,14 @@
   var REL_LABEL = {first:'First public claim',quotes:'Quotes',paraphrases:'Paraphrases',translates:'Translates',republishes:'Republishes',adds_independent_evidence:'Adds independent evidence',revises:'Revises',disputes:'Disputes',withdraws:'Withdraws',unclear:'Relation unclear'};
   var PTYPE_LABEL = {statement:'statement',article_body:'article body',headline:'headline',report:'report',status_page:'status page',court_filing:'court filing'};
   var STATUS_LABEL = {open:'No independent evidence published',corroborated:'Independently corroborated',disputed:'Disputed',narrowed:'Narrowed',withdrawn:'Withdrawn'};
-  var FEATURED = 'ca-interac-2026-11';
 
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function day(s){var p=String(s).split('-');return Date.UTC(+p[0],(+p[1]||1)-1,+p[2]||1);}
   function fmt(s){ if(!s) return ''; var p=String(s).split('-'), m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']; return (p[2]?(+p[2])+' ':'')+m[(+p[1]||1)-1]+' '+p[0]; }
   function today(){var d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate());}
 
-  var START=day('2026-05-12'), ref=null, view='CA', sector='ALL';
+  var START=day('2026-05-12'), ref=null, view='CA', sector='ALL', levelF='ALL';
+  var LEVEL_LABEL={confirmed:'Confirmed',reported:'Reported',suspected:'Suspected'}, LEVEL_DEF={confirmed:'An official or the victim says AI was used.',reported:'A credible outlet says so, citing investigators or security firms.',suspected:'AI has been floated, not established.'}, RANK={suspected:1,reported:2,confirmed:3};
   var all=[], ATTR={}, CHECKS={};
   function now(){return ref==null?today():ref;}
   function visible(e){return ref==null || day(e.first_reported)<=ref;}
@@ -59,15 +59,26 @@
     var a=ATTR[e.attribution_id]||{statements:[]};
     return a.statements.filter(function(s){return ref==null || day(s.date)<=ref;});
   }
+  function levelOf(e){
+    var best=null; stmts(e).forEach(function(s){ if(s.level&&(!best||RANK[s.level]>RANK[best])) best=s.level; });
+    if(best&&e.level&&RANK[e.level]<RANK[best]) best=e.level;
+    return best;
+  }
+  function leadStmt(e){
+    var ss=stmts(e), l=levelOf(e);
+    if(l) for(var i=0;i<ss.length;i++){ if(ss[i].level===l) return ss[i]; }
+    return ss[0];
+  }
+  function badge(l){ return l?'<span class="tag '+l+'" title="'+esc(LEVEL_DEF[l])+'">'+LEVEL_LABEL[l]+'</span>':''; }
   function leadLabel(e){
-    var s=stmts(e)[0]; if(!s) return 'No AI claim public yet';
+    var s=leadStmt(e); if(!s) return 'No AI claim public yet';
     var bits=[ROLE_LABEL[s.claimant_role]||s.claimant_role];
     if(s.claimant_disclosure!=='named') bits.push(DISC_LABEL[s.claimant_disclosure]);
     if(s.hedged) bits.push('tentative');
     return bits.join(' · ');
   }
   function leadLine(e){
-    var s=stmts(e)[0]; if(!s) return '';
+    var s=leadStmt(e); if(!s) return '';
     return esc(s.claimant)+(s.wording?': <q>'+esc(s.wording)+'</q>':': '+esc(s.paraphrase||''));
   }
   function wave(e){ return e.group ? all.filter(function(x){return x.group===e.group;}) : [e]; }
@@ -82,7 +93,7 @@
   var mk=function(k,s){return '<span class="fm mini '+k+' s-'+s+'"><i></i></span>';};
   var keyCtl=L.control({position:'bottomright'});
   keyCtl.onAdd=function(){var d=L.DomUtil.create('details','mapkey');d.open=!window.matchMedia('(max-width:820px)').matches;
-    d.innerHTML='<summary>Key</summary><div class="kg"><span>'+mk('tool','ongoing')+'AI as the tool</span><span>'+mk('actor','ongoing')+'AI as the actor</span><span>'+mk('unspecified','ongoing')+'AI named, role not explained</span></div>'+
+    d.innerHTML='<summary>Key</summary><div class="kg"><span>'+mk('tool c-confirmed','ongoing')+'Confirmed</span><span>'+mk('tool c-reported','ongoing')+'Reported</span><span>'+mk('tool c-suspected','ongoing')+'Suspected</span></div><div class="kg"><span>'+mk('tool','ongoing')+'AI as the tool</span><span>'+mk('actor','ongoing')+'AI as the actor</span><span>'+mk('unspecified','ongoing')+'AI named, role not explained</span></div>'+
       '<div class="kg"><span>'+mk('tool','new')+'New (7 days)</span><span>'+mk('tool','ongoing')+'Ongoing</span><span>'+mk('tool','resolved')+'Resolved</span><span>'+mk('tool','quiet')+'No public update in 90 days</span></div>';
     L.DomEvent.disableClickPropagation(d); return d;};
   keyCtl.addTo(map);
@@ -115,19 +126,20 @@
         .setLatLng(NAT_CENTER[cc]).setContent((cc==='CA'?'Canada':'United States')+'<br><b>'+n+' nationwide '+(n===1?'entry':'entries')+'</b>').addTo(map);
     });
   }
-  function icon(e){ return L.divIcon({className:'',iconSize:[18,18],iconAnchor:[9,9],html:'<div class="fm '+e.kind+' s-'+e._state+'"><i></i></div>'}); }
+  function icon(e){ return L.divIcon({className:'',iconSize:[18,18],iconAnchor:[9,9],html:'<div class="fm '+e.kind+' s-'+e._state+' c-'+(e._level||'none')+'"><i></i></div>'}); }
 
   function shown(){
     return all.filter(function(e){
       if(!visible(e)) return false;
       if(view!=='ALL' && e.country!==view) return false;
       if(sector!=='ALL' && (e.sectors||[]).indexOf(sector)<0) return false;
+      if(levelF!=='ALL' && levelOf(e)!==levelF) return false;
       return true;
     });
   }
 
   function render(){
-    all.forEach(function(e){e._state=stateOf(e);});
+    all.forEach(function(e){e._state=stateOf(e); e._level=levelOf(e);});
     var list=shown();
     cluster.clearLayers(); markers={};
     var tray={CA:[],US:[]};
@@ -143,7 +155,7 @@
     ['CA','US'].forEach(function(cc){
       if(!tray[cc].length) return;
       h+='<div class="trayrow"><span class="traylab">Nationwide in '+(cc==='CA'?'Canada':'the US')+'</span>'+tray[cc].map(function(e){
-        return '<button type="button" class="chip" data-id="'+esc(e.id)+'" title="'+esc(e.title)+'"><span class="fm mini '+e.kind+' s-'+e._state+'"><i></i></span><span class="ct"><b>'+esc(e.short||e.victim.split(' (')[0])+'</b><span class="cs">'+STATE_LABEL[e._state]+' · '+esc(leadLabel(e))+'</span></span></button>';
+        return '<button type="button" class="chip" data-id="'+esc(e.id)+'" title="'+esc(e.title)+'"><span class="fm mini '+e.kind+' s-'+e._state+' c-'+(e._level||'none')+'"><i></i></span><span class="ct"><b>'+esc(e.short||e.victim.split(' (')[0])+'</b><span class="cs">'+(e._level?LEVEL_LABEL[e._level]+' · ':'')+STATE_LABEL[e._state]+'</span></span></button>';
       }).join('')+'</div>';
     });
     t.innerHTML=h; t.hidden=!h;
@@ -172,7 +184,7 @@
       var title = e.group ? esc(e.group_title||e.title)+'<span class="cnt">'+w.length+' affected systems · 1 original AI claim</span>' : esc(e.title);
       return '<li><a href="#'+(e.group?'wave-'+esc(e.group):esc(e.id))+'" data-id="'+esc(e.id)+'"'+(e.group?' data-wave="'+esc(e.group)+'"':'')+'><span class="lt">'+title+'</span>'+
         '<span class="lm">'+esc(e.group?w.map(function(x){return x.region;}).join(', '):e.place)+' · '+REACH_LABEL[e.reach]+' · '+KIND_LABEL[e.kind]+' · '+STATE_LABEL[e._state]+'</span>'+
-        '<span class="ll"><b>'+esc(leadLabel(e))+'.</b> '+leadLine(e)+'</span></a></li>';
+        '<span class="ll">'+badge(e._level)+' '+leadLine(e)+'</span></a></li>';
     }).join('') : '<li class="empty">No entries match.</li>';
     document.querySelectorAll('#list a').forEach(function(a){a.onclick=function(ev){ev.preventDefault();var g=a.getAttribute('data-wave');if(g){openWave(g);return;}var id=a.getAttribute('data-id');open(byId(id),true);};});
   }
@@ -187,7 +199,7 @@
       if(s.relation_to_prior==='adds_independent_evidence') flags.push('<span class="flagw ok">Adds evidence</span>');
       if(s.hedged) flags.push('<span class="flagw soft">Hedged</span>');
       var words = s.wording ? '<q lang="'+esc(s.lang)+'">'+esc(s.wording)+'</q>'+(s.translation?'<span class="tr">Translation: “'+esc(s.translation)+'”</span>':'') : '<span class="para">Paraphrase: '+esc(s.paraphrase||'')+'</span>';
-      return '<li><div class="sh"><span class="d">'+fmt(s.date)+'</span> <b>'+esc(s.claimant)+'</b> <span class="role">'+esc(ROLE_LABEL[s.claimant_role]||'')+', '+esc(DISC_LABEL[s.claimant_disclosure]||'')+'</span></div>'+
+      return '<li><div class="sh"><span class="d">'+fmt(s.date)+'</span> '+(s.level?badge(s.level)+' ':'')+'<b>'+esc(s.claimant)+'</b> <span class="role">'+esc(ROLE_LABEL[s.claimant_role]||'')+', '+esc(DISC_LABEL[s.claimant_disclosure]||'')+'</span></div>'+
         '<div class="sw">'+words+'</div>'+
         '<div class="sm">'+term(REL_LABEL[s.relation_to_prior]||s.relation_to_prior,s.relation_to_prior)+' · '+term(PTYPE_LABEL[s.pub_type]||s.pub_type,s.pub_type)+' in '+(s.url?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.publication)+'</a>':esc(s.publication))+(compact?'':' · '+term('how they know','basis')+': '+esc(/^none/i.test(s.basis_disclosed||'')?'not said':s.basis_disclosed))+'</div>'+
         (flags.length?'<div class="sf">'+flags.join(' ')+'</div>':'')+
@@ -212,7 +224,7 @@
     h+='<h2 id="dtitle" tabindex="-1">'+(past?'Breach at '+esc(e.victim)+' <span class="pastnote">(today\'s headline hidden)</span>':esc(e.title))+'</h2>';
     h+='<p class="meta">'+(e.reach==='national'?'Nationwide · headquartered in ':REACH_LABEL[e.reach]+' · ')+esc(e.place)+' · '+(e.sectors||[]).map(function(k){return SECTORS[k]||k;}).join(', ')+'<br>'+
        KIND_LABEL[e.kind]+' · '+STATE_LABEL[e._state]+' · first reported '+fmt(e.first_reported)+(past?lastBy(e):(e.last_update&&e.last_update!==e.first_reported?', last update '+fmt(e.last_update):''))+'</p>';
-    h+='<div class="lead"><span class="ll2">'+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>';
+    h+='<div class="lead"><span class="ll2">'+badge(levelOf(e))+' '+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>'+(e.level_note?'<p class="method">'+esc(e.level_note)+'</p>':'');
     if(w.length>1) h+='<p class="cnt">'+w.length+' affected systems · 1 original AI claim. <a href="#wave-'+esc(e.group)+'" class="towave">See the whole wave</a></p>';
     h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
              : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(statusNote(a))+'</p></div>';
@@ -258,7 +270,7 @@
     h+='<h2 id="dtitle" tabindex="-1">'+esc(e.group_title||e.title)+'</h2>';
     h+='<div class="dtools"><button type="button" class="copylink">Copy link</button><button type="button" class="onmap">Show on the map</button><span class="copied" role="status"></span></div>';
     h+='<p class="meta">One wave · '+ms.length+' affected systems · 1 original AI claim · '+KIND_LABEL[e.kind]+' · first reported '+fmt(ms.map(function(x){return x.first_reported;}).sort()[0])+'</p>';
-    h+='<div class="lead"><span class="ll2">'+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>';
+    h+='<div class="lead"><span class="ll2">'+badge(levelOf(e))+' '+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>'+(e.level_note?'<p class="method">'+esc(e.level_note)+'</p>':'');
     h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
              : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(statusNote(a))+'</p></div>';
     h+='<h3>Who said what, in order</h3><p class="method">The same statements cover every system in this wave, so they are shown once.</p>'+trailHTML(e,false);
@@ -306,7 +318,10 @@
         if(['quotes','paraphrases','translates','republishes'].indexOf(s.relation_to_prior)>=0) reworded++;
       });
     });
-    document.getElementById('units').innerHTML='<b>'+list.length+'</b> '+(list.length===1?'attack':'attacks')+' recorded · <b>'+ids.length+'</b> original AI '+(ids.length===1?'claim':'claims')+' · <b>'+nS+'</b> '+(nS===1?'statement':'statements')+'<span class="unitsnote">An original claim is the first time someone said AI was involved, plus everyone who repeated it.</span>';
+    var byL={confirmed:0,reported:0,suspected:0}; list.forEach(function(e){ if(e._level) byL[e._level]++; });
+    document.getElementById('units').innerHTML='<b>'+list.length+'</b> '+(list.length===1?'attack':'attacks')+' recorded'+
+      '<span class="tally">'+['confirmed','reported','suspected'].map(function(l){return '<span class="'+l+'" title="'+esc(LEVEL_DEF[l])+'"><b>'+byL[l]+'</b> '+l+'</span>';}).join(' · ')+'</span>'+
+      '<span class="unitsnote">Behind them: '+ids.length+' original AI '+(ids.length===1?'claim':'claims')+' and '+nS+' public '+(nS===1?'statement':'statements')+'. A wave of attacks resting on one claim counts once.</span>';
     document.getElementById('who').innerHTML='<tr class="hd"><td>Who first made the AI claim</td><td class="n">Original claims</td></tr>'+
       Object.keys(ROLE_LABEL).filter(function(k){return byRole[k];}).map(function(k){return '<tr><td>'+ROLE_LABEL[k]+'</td><td class="n">'+byRole[k]+'</td></tr>';}).join('')+
       (unnamed?'<tr><td><i>of which an unnamed source</i></td><td class="n">'+unnamed+'</td></tr>':'');
@@ -323,12 +338,7 @@
     document.getElementById('counts-sector').innerHTML=Object.keys(SECTORS).map(function(k){return '<tr><td>'+SECTORS[k]+'</td><td class="n">'+(sec[k]||0)+'</td></tr>';}).join('');
   }
 
-  function featured(){
-    var e=byId(FEATURED), box=document.getElementById('featured'); if(!e||!box) return;
-    box.innerHTML='<h2>The Interac breach: how the AI link was reported</h2><p class="method">Attackers got into administrative tools used by Canadian banks. Interac said they did it “using AI-assisted methods.” Follow how that wording changed in the French wire copy.</p>'+trailHTML(e,true)+
-      '<p><a href="#'+esc(e.id)+'" id="feat-open">Open the full Interac entry</a></p>';
-    document.getElementById('feat-open').onclick=function(ev){ev.preventDefault();open(e);history.replaceState(null,'','#'+e.id);};
-  }
+
 
   function setView(v){
     view=v;
@@ -339,6 +349,9 @@
   var sel=document.getElementById('sector');
   sel.innerHTML='<option value="ALL">All sectors</option>'+Object.keys(SECTORS).map(function(k){return '<option value="'+k+'">'+SECTORS[k]+'</option>';}).join('');
   sel.addEventListener('change',function(){sector=sel.value;render();});
+  var lsel=document.getElementById('levelf');
+  lsel.innerHTML='<option value="ALL">All levels</option>'+['confirmed','reported','suspected'].map(function(l){return '<option value="'+l+'">'+LEVEL_LABEL[l]+'</option>';}).join('');
+  lsel.addEventListener('change',function(){levelF=lsel.value;render();});
 
   var slider=document.getElementById('slider'), playBtn=document.getElementById('play'), dlab=document.getElementById('tdate'), timer=null;
   var SPAN=Math.round((today()-START)/DAY); slider.max=SPAN; slider.value=SPAN;
@@ -347,7 +360,7 @@
     dlab.textContent=(ref==null?'Public as of today, ':'Public by ')+fmt(new Date(ref==null?today():ref).toISOString().slice(0,10));
     var ban=document.getElementById('asof');
     if(ref==null) ban.hidden=true; else { ban.hidden=false; document.getElementById('asof-d').textContent=fmtD(ref); }
-    if(all.length){ render(); featured(); var d=document.getElementById('detail'); if(curWave&&!d.hidden){ if(all.some(function(x){return x.group===curWave&&visible(x);})) openWave(curWave); else d.querySelector('.close').click(); } else if(current&&!d.hidden){ if(visible(current)) open(current); else d.querySelector('.close').click(); } }
+    if(all.length){ render(); var d=document.getElementById('detail'); if(curWave&&!d.hidden){ if(all.some(function(x){return x.group===curWave&&visible(x);})) openWave(curWave); else d.querySelector('.close').click(); } else if(current&&!d.hidden){ if(visible(current)) open(current); else d.querySelector('.close').click(); } }
   }
   function stop(){if(timer){clearInterval(timer);timer=null;playBtn.textContent='Play';}}
   document.getElementById('asof-back').addEventListener('click',function(){stop();setDay(SPAN);});

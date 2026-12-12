@@ -8,7 +8,7 @@
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=16">
 </head>
 <body>
 <a class="skip" href="#list">Skip to the attacks</a>
@@ -18,7 +18,7 @@
     <p class="sub">A map of AI-linked attacks on public services and businesses in Canada and the United States. Each entry shows who said AI was involved, in their own words, and how that claim held up.</p>
   </div>
   <nav><a href="method.html">How this record is kept</a>
-    <label class="sel">Sector <select id="sector"></select></label></nav>
+    <label class="sel">Sector <select id="sector"></select></label> <label class="sel">AI link <select id="levelf"></select></label></nav>
   <div class="switch" role="group" aria-label="Country">
     <button type="button" data-view="CA" class="on" aria-pressed="true">Canada</button>
     <button type="button" data-view="US" aria-pressed="false">United States</button>
@@ -32,7 +32,6 @@
   <aside class="panel" id="panel">
     <section id="detail" hidden></section>
     <section id="overview">
-      <div id="featured" class="featured"></div>
 
       <p class="units" id="units" aria-live="polite"></p>
       <p class="since">Public record since the Hugging Face incident, 12 May 2026. Updated <span id="updated"></span>.</p>
@@ -58,6 +57,9 @@
 
       <details><summary>Reading the map</summary>
         <ul class="legend">
+          <li><span class="k swatch conf-confirmed"></span><span><b>Confirmed</b> (red): an official or the victim says AI was used. Their exact words are quoted, hedges included.</span></li>
+          <li><span class="k swatch conf-reported"></span><span><b>Reported</b> (orange): a credible outlet says so, citing investigators or security firms.</span></li>
+          <li><span class="k swatch conf-suspected"></span><span><b>Suspected</b> (grey-blue): AI has been floated, not established.</span></li>
           <li><span class="k shape tool"></span><span><b>Circle</b>: AI as the tool (people using AI to attack).</span></li>
           <li><span class="k shape actor"></span><span><b>Diamond</b>: AI as the actor (agents causing the harm).</span></li>
           <li><span class="k shape unspecified"></span><span><b>Square</b>: AI named, role not explained.</span></li>
@@ -66,7 +68,7 @@
           <li><span class="k state resolved"></span><span><b>Resolved</b>: a reported outcome.</span></li>
           <li><span class="k state quiet"></span><span><b>No public update in 90 days</b>: a gap in the record, not an outcome.</span></li>
         </ul>
-        <p class="method">Markers show where and what kind. Who made the AI claim, and how firmly, is given in words on every entry and in the list.</p>
+        <p class="method">Colour shows how firmly AI has been linked to the attack; shape shows what kind of AI involvement; fill shows whether it is still going on. Every entry also quotes who made the link, in their own words.</p>
       </details>
 
       <h3>Method</h3>
@@ -93,6 +95,6 @@
 
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=22"></script>
+<script src="app.js?v=23"></script>
 </body>
 </html>

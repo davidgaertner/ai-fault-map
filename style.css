@@ -205,3 +205,8 @@ a.term{color:inherit;text-decoration:underline dotted;text-underline-offset:2px;
 #dtitle:focus{outline:none}
 #dtitle:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .list:focus{outline:none}
+.units .tally{display:block;margin:2px 0 0;font-size:15px}
+.units .tally span{font-size:15px;color:var(--ink)}
+.units .tally b{display:inline;font-size:17px}
+.tag{font-size:12px!important;font-weight:600;vertical-align:1px}
+.stmts .sh .tag{margin-right:2px}

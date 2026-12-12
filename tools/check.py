@@ -33,6 +33,7 @@ RELATIONS = {"first","quotes","paraphrases","translates","republishes","adds_ind
 PTYPES = {"statement","article_body","headline","report","status_page","court_filing"}
 STRENGTH = {"stronger","same","weaker","n/a"}
 STATUS = {"open","corroborated","disputed","narrowed","withdrawn"}
+LEVELS = {"confirmed","reported","suspected"}
 ATTR = {}
 DATE = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
 
@@ -123,6 +124,7 @@ def check_fields(e):
             r.append("coordinates are not numbers")
     if e.get("kind") not in KINDS: r.append("kind is not tool/actor/unspecified")
     if e.get("reach") not in REACH: r.append("reach is not local/regional/national")
+    if "level" in e and e["level"] not in LEVELS: r.append("entry level must be confirmed, reported or suspected")
     if any(s not in SECTORS for s in e.get("sectors", [])): r.append("unknown sector")
     for k in ("first_reported", "last_update"):
         if e.get(k) and not DATE.match(e[k]): r.append(f"{k} is not a date")
@@ -138,6 +140,7 @@ def check_fields(e):
             if not DATE.match(st.get("date", "")): r.append(f"statement {sid}: no valid date")
             if st.get("claimant_role") not in ROLES: r.append(f"statement {sid}: unknown claimant_role")
             if st.get("claimant_disclosure") not in DISCLOSURE: r.append(f"statement {sid}: unknown claimant_disclosure")
+            if "level" in st and st["level"] not in LEVELS: r.append(f"statement {sid}: level must be confirmed, reported or suspected")
             if st.get("relation_to_prior") not in RELATIONS: r.append(f"statement {sid}: unknown relation_to_prior")
             if st.get("pub_type") not in PTYPES: r.append(f"statement {sid}: unknown pub_type")
             if st.get("strength_change") not in STRENGTH: r.append(f"statement {sid}: unknown strength_change")

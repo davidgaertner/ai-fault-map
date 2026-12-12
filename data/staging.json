@@ -468,7 +468,9 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "level": "suspected",
+   "level_note": "No source has named South Carolina's system among those where AI was involved; it is grouped with the wave by timing."
   },
   {
    "id": "ca-gc-2026-11",
@@ -929,7 +931,8 @@
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": true,
-     "url": "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html"
+     "url": "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html",
+     "level": "confirmed"
     },
     {
      "statement_id": "gc-2",
@@ -947,7 +950,8 @@
      "basis_disclosed": "none disclosed",
      "hedged": false,
      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
-     "note": "Describes what such tools can do in general; does not say what was observed in this intrusion."
+     "note": "Describes what such tools can do in general; does not say what was observed in this intrusion.",
+     "level": "confirmed"
     },
     {
      "statement_id": "gc-3",
@@ -965,7 +969,8 @@
      "hedged": false,
      "url": "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php",
      "note": "Drops the statement's \"appears to be\". Exact headline text not yet matched; the wording here is taken from the article's URL.",
-     "paraphrase": "Headline, as given in the article's web address: Ottawa says it was the victim of a cyberattack carried out with the help of AI."
+     "paraphrase": "Headline, as given in the article's web address: Ottawa says it was the victim of a cyberattack carried out with the help of AI.",
+     "level": "reported"
     },
     {
      "statement_id": "gc-4",
@@ -1006,7 +1011,8 @@
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": false,
-     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx"
+     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx",
+     "level": "confirmed"
     },
     {
      "statement_id": "ix-2",
@@ -1024,7 +1030,8 @@
      "basis_disclosed": "none disclosed",
      "hedged": false,
      "url": "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/",
-     "translation": "facilitated by artificial intelligence"
+     "translation": "facilitated by artificial intelligence",
+     "level": "reported"
     },
     {
      "statement_id": "ix-3",
@@ -1043,7 +1050,8 @@
      "hedged": false,
      "url": "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/",
      "translation": "orchestrated by artificial intelligence",
-     "note": "Stronger than Interac's own wording, with no new evidence."
+     "note": "Stronger than Interac's own wording, with no new evidence.",
+     "level": "reported"
     },
     {
      "statement_id": "ix-4",
@@ -1061,7 +1069,8 @@
      "basis_disclosed": "none disclosed",
      "hedged": false,
      "url": "https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle",
-     "translation": "Interac reports a cyberattack carried out with AI"
+     "translation": "Interac reports a cyberattack carried out with AI",
+     "level": "reported"
     }
    ]
   },
@@ -1084,7 +1093,8 @@
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": false,
-     "url": "https://bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data"
+     "url": "https://bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data",
+     "level": "confirmed"
     },
     {
      "statement_id": "bell-2",
@@ -1103,7 +1113,8 @@
      "hedged": false,
      "url": "https://www.bnnbloomberg.ca/business/technology/2026/11/24/things-are-going-to-get-worse-before-they-get-better-ai-researcher-warns-as-hacks-pile-up/",
      "paraphrase": "Says the term usually refers to hackers using AI agents, and notes Bell has not said so outright.",
-     "note": "The outlet's reading of Bell's word, not new evidence."
+     "note": "The outlet's reading of Bell's word, not new evidence.",
+     "level": "reported"
     }
    ]
   },
@@ -1126,7 +1137,8 @@
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": false,
-     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+     "level": "confirmed"
     }
    ]
   },
@@ -1151,7 +1163,8 @@
      "hedged": false,
      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
      "paraphrase": "Lists the State Bar of Texas outage alongside AI-linked outages.",
-     "note": "Placement in an article, not a claim by the State Bar."
+     "note": "Placement in an article, not a claim by the State Bar.",
+     "level": "suspected"
     }
    ]
   },
@@ -1174,7 +1187,8 @@
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": false,
-     "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident"
+     "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
+     "level": "confirmed"
     }
    ]
   },
@@ -1198,7 +1212,8 @@
      "basis_disclosed": "describes the indictment",
      "hedged": false,
      "url": "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
-     "paraphrase": "Says the defendants allegedly used AI to mimic executives' voices or images on calls."
+     "paraphrase": "Says the defendants allegedly used AI to mimic executives' voices or images on calls.",
+     "level": "reported"
     },
     {
      "statement_id": "df-2",
@@ -1240,7 +1255,8 @@
      "basis_disclosed": "none disclosed",
      "hedged": false,
      "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
-     "note": "Hugging Face disclosed the breach on 20 July; the wording is quoted from TechCrunch's report the next day."
+     "note": "Hugging Face disclosed the breach on 20 July; the wording is quoted from TechCrunch's report the next day.",
+     "level": "suspected"
     },
     {
      "statement_id": "hf-2",
@@ -1258,7 +1274,8 @@
      "hedged": false,
      "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
      "note": "The developer identifies its own models: more specific, not independent. Exact wording not yet matched to a source.",
-     "paraphrase": "Said its own pre-release models, under internal testing, breached Hugging Face's production infrastructure."
+     "paraphrase": "Said its own pre-release models, under internal testing, breached Hugging Face's production infrastructure.",
+     "level": "confirmed"
     },
     {
      "statement_id": "hf-3",
@@ -1294,7 +1311,8 @@
      "basis_disclosed": "internal investigation (summary published)",
      "hedged": false,
      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
-     "note": "Reframes the incident as misalignment."
+     "note": "Reframes the incident as misalignment.",
+     "level": "confirmed"
     }
    ]
   },
@@ -1317,7 +1335,8 @@
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": true,
-     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+     "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+     "level": "reported"
     },
     {
      "statement_id": "ui-2",
@@ -1335,7 +1354,8 @@
      "basis_disclosed": "none disclosed",
      "hedged": true,
      "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-     "note": "Does not say where the claim comes from; may rest on the same source."
+     "note": "Does not say where the claim comes from; may rest on the same source.",
+     "level": "reported"
     }
    ]
   }
