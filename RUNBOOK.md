@@ -3,6 +3,12 @@
 Runs each morning before 6:30 AM Eastern. Everything publishes without approval.
 
 ## 1. Search
+Search in this order:
+1. **Attack first.** Look for new breaches and outages without AI terms: victim, service and sector names with "unauthorized access", "incident update", "breach notice", "cyberattack", "outage", "systems offline" (French: "accès non autorisé", "cyberattaque", "incident de sécurité", "panne"). Keep a running list of attacks found this way in the daily notes, even with no AI claim yet.
+2. **Then AI.** For each attack found, and each attack already on the map, search the same name with AI terms ("AI-assisted", "AI-enabled", "artificial intelligence", "agentic", "deepfake", "voice cloning", "prompt injection"; French: "intelligence artificielle", "IA"). Add an entry only when someone has publicly linked that attack to AI.
+3. **Then broad AI searches** across the sources below, to catch claims the first two steps missed.
+Keep the victim's own disclosure of what happened as a source, and record the AI claim as its own statement, even when they come from different speakers.
+
 Look for new or updated incidents since the last `updated` date in `data/events.json`:
 - Government: Canadian Centre for Cyber Security, Government of Canada news, CISA, privacy commissioners, provincial and state breach notices, HHS breach portal.
 - Canadian news: CBC, The Globe and Mail, The Logic, BNN Bloomberg, BleepingComputer, The Record.
