@@ -1,121 +1,131 @@
 {
  "us-ui-ks-2026-12": {
-  "hash": "1de1f7bdd09910a2",
+  "hash": "9e1272880bcb1c84",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 2",
+  "summary": "quotes matched 3 of 3 · sources archived 3 of 3",
   "archives": {
    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html"
   },
   "checked": "2026-12-12"
  },
  "us-ui-md-2026-12": {
-  "hash": "2d3adff7365f2a36",
+  "hash": "37f34621d61e61cb",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 2",
+  "summary": "quotes matched 3 of 3 · sources archived 3 of 3",
   "archives": {
    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html"
   },
   "checked": "2026-12-12"
  },
  "us-ui-mo-2026-12": {
-  "hash": "abf350d640f67803",
+  "hash": "e5235dd313ccae77",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 2",
+  "summary": "quotes matched 3 of 3 · sources archived 3 of 3",
   "archives": {
    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html"
   },
   "checked": "2026-12-12"
  },
  "us-ui-nj-2026-12": {
-  "hash": "62a0fa7900c71e6e",
+  "hash": "e16bbd767ab2ef11",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 2",
+  "summary": "quotes matched 3 of 3 · sources archived 3 of 3",
   "archives": {
    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html"
   },
   "checked": "2026-12-12"
  },
  "us-ui-pa-2026-12": {
-  "hash": "187b18dad7a1b5f5",
+  "hash": "6245ff0f90880a92",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 2",
+  "summary": "quotes matched 3 of 3 · sources archived 3 of 3",
   "archives": {
    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html"
   },
   "checked": "2026-12-12"
  },
  "us-ui-sd-2026-12": {
-  "hash": "6d42e7cdc3dd727d",
+  "hash": "a60748b9343287ef",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 2",
+  "summary": "quotes matched 3 of 3 · sources archived 3 of 3",
   "archives": {
    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
-   "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html"
   },
   "checked": "2026-12-12"
  },
  "us-ui-ut-2026-12": {
-  "hash": "a098d16bd9d41a65",
+  "hash": "bc05814c8891a5ed",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 2",
+  "summary": "quotes matched 3 of 3 · sources archived 3 of 3",
   "archives": {
    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html"
   },
   "checked": "2026-12-12"
  },
  "us-ui-wi-2026-12": {
-  "hash": "2d7be6ea7cf79338",
+  "hash": "b83c1640b5360b3f",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 2",
+  "summary": "quotes matched 3 of 3 · sources archived 3 of 3",
   "archives": {
    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html"
   },
   "checked": "2026-12-12"
  },
  "us-ui-tx-2026-12": {
-  "hash": "12fd1dbc7cb7c787",
+  "hash": "ac195dc64026b986",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 3 of 3",
+  "summary": "quotes matched 3 of 3 · sources archived 4 of 4",
   "archives": {
    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
    "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/": "https://web.archive.org/web/20261210081953/https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
+   "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html"
   },
   "checked": "2026-12-12"
  },
  "us-ui-sc-2026-12": {
-  "hash": "548f94b5e8c51f85",
+  "hash": "ecac384bd26f26a4",
   "status": "pass",
   "reasons": [],
   "warnings": [],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 2",
+  "summary": "quotes matched 3 of 3 · sources archived 3 of 3",
   "archives": {
    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+   "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212112645/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261211083940/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
   },
   "checked": "2026-12-12"
