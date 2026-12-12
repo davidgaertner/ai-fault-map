@@ -57,7 +57,7 @@
   map.fitBounds(VIEWS.CA);
   var cluster = L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40,spiderfyOnMaxZoom:true});
   map.addLayer(cluster);
-  var NAT_CENTER={CA:[58,-100],US:[39.5,-98.5]};
+  var NAT_CENTER={CA:[58,-100],US:[47.5,-110]};
   var natLayer=null, natCounts={CA:0,US:0};
   fetch('data/countries.json').then(function(r){return r.json();}).then(function(g){
     natLayer=L.geoJSON(g,{interactive:true,style:natStyle,onEachFeature:function(f,l){l.on('click',function(){var el=document.getElementById('tray');if(el&&!el.hidden){el.classList.add('pulse');setTimeout(function(){el.classList.remove('pulse');},900);}});}}).addTo(map);
@@ -128,11 +128,11 @@
     document.getElementById('list').innerHTML = rows.length ? rows.map(function(e){
       var w=e.group?list.filter(function(x){return x.group===e.group;}):[e];
       var title = e.group ? esc(e.group_title||e.title)+'<span class="cnt">'+w.length+' affected systems · 1 shared AI attribution</span>' : esc(e.title);
-      return '<li><a href="#'+esc(e.id)+'" data-id="'+esc(e.id)+'"><span class="lt">'+title+'</span>'+
+      return '<li><a href="#'+(e.group?'wave-'+esc(e.group):esc(e.id))+'" data-id="'+esc(e.id)+'"'+(e.group?' data-wave="'+esc(e.group)+'"':'')+'><span class="lt">'+title+'</span>'+
         '<span class="lm">'+esc(e.group?w.map(function(x){return x.region;}).join(', '):e.place)+' · '+REACH_LABEL[e.reach]+' · '+KIND_LABEL[e.kind]+' · '+STATE_LABEL[e._state]+'</span>'+
         '<span class="ll"><b>'+esc(leadLabel(e))+'.</b> '+leadLine(e)+'</span></a></li>';
     }).join('') : '<li class="empty">No entries match.</li>';
-    document.querySelectorAll('#list a').forEach(function(a){a.onclick=function(ev){ev.preventDefault();var id=a.getAttribute('data-id');open(byId(id),true);history.replaceState(null,'','#'+id);};});
+    document.querySelectorAll('#list a').forEach(function(a){a.onclick=function(ev){ev.preventDefault();var g=a.getAttribute('data-wave');if(g){openWave(g);return;}var id=a.getAttribute('data-id');open(byId(id),true);};});
   }
 
   function trailHTML(e, compact){
@@ -153,7 +153,7 @@
     }).join('')+'</ol>';
   }
 
-  var current=null;
+  var current=null, curWave=null;
   var PHONE=window.matchMedia('(max-width:820px)');
   function setMode(m){
     document.body.classList.toggle('m-map',m==='map');
@@ -163,7 +163,7 @@
   document.querySelectorAll('#mtabs button').forEach(function(b){b.addEventListener('click',function(){setMode(b.getAttribute('data-m'));window.scrollTo(0,0);});});
   function open(e, pan){
     if(!e) return;
-    current=e;
+    current=e; curWave=null;
     var past=ref!=null, cut=function(s){return !past||!s||day(s)<=ref;};
     var d=document.getElementById('detail'), a=ATTR[e.attribution_id]||{}, w=wave(e), ck=CHECKS[e.id];
     var h='<button class="close" type="button">Back to the list</button>';
@@ -171,7 +171,7 @@
     h+='<p class="meta">'+(e.reach==='national'?'Nationwide · headquartered in ':REACH_LABEL[e.reach]+' · ')+esc(e.place)+' · '+(e.sectors||[]).map(function(k){return SECTORS[k]||k;}).join(', ')+'<br>'+
        KIND_LABEL[e.kind]+' · '+STATE_LABEL[e._state]+' · first reported '+fmt(e.first_reported)+(past?lastBy(e):(e.last_update&&e.last_update!==e.first_reported?', last update '+fmt(e.last_update):''))+'</p>';
     h+='<div class="lead"><span class="ll2">'+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>';
-    if(w.length>1) h+='<p class="cnt">'+w.length+' affected systems · 1 shared AI attribution</p>';
+    if(w.length>1) h+='<p class="cnt">'+w.length+' affected systems · 1 shared AI attribution. <a href="#wave-'+esc(e.group)+'" class="towave">See the whole wave</a></p>';
     h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
              : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(a.status_note||'')+'</p></div>';
     h+='<h3>Who said what, in order</h3>'+trailHTML(e,false);
@@ -189,6 +189,7 @@
     h+='<p class="method">Something wrong or out of date? '+(CORRECTION_FORM?'<a href="'+esc(CORRECTION_FORM)+'" target="_blank" rel="noopener">Send a correction</a> (no account needed; mention #'+esc(e.id)+'), or ':'')+'<a href="'+ISSUES+'?title='+encodeURIComponent('Correction: '+e.id)+'" target="_blank" rel="noopener">'+(CORRECTION_FORM?'open a GitHub issue':'Open a GitHub issue')+'</a>.</p>';
     h=h.replace('</h2>','</h2><div class="dtools"><button type="button" class="copylink">Copy link</button>'+(e.reach!=='national'?'<button type="button" class="onmap">Show on the map</button>':'')+'<span class="copied" role="status"></span></div>');
     d.innerHTML=h; d.hidden=false;
+    var tw=d.querySelector('.towave'); if(tw) tw.onclick=function(ev){ev.preventDefault();openWave(e.group);};
     if(location.hash!=='#'+e.id) history.replaceState(null,'','#'+e.id);
     d.querySelector('.copylink').onclick=function(){
       var url=location.origin+location.pathname+'#'+e.id, msg=d.querySelector('.copied');
@@ -204,6 +205,35 @@
     if(pan && e.reach!=='national'){ if(view!=='ALL'&&e.country!==view) setView('ALL'); map.setView([e.lat,e.lng],8,{animate:false}); }
   }
 
+  function openWave(g){
+    var ms=all.filter(function(x){return x.group===g&&visible(x);}); if(!ms.length) return;
+    ms.forEach(function(x){x._state=stateOf(x);});
+    ms.sort(function(a,b){return (STATES[a.region]||a.region).localeCompare(STATES[b.region]||b.region);});
+    var e=ms[0], past=ref!=null, a=ATTR[e.attribution_id]||{}, d=document.getElementById('detail');
+    current=null; curWave=g;
+    var h='<button class="close" type="button">Back to the list</button>';
+    h+='<h2 id="dtitle" tabindex="-1">'+esc(e.group_title||e.title)+'</h2>';
+    h+='<div class="dtools"><button type="button" class="copylink">Copy link</button><button type="button" class="onmap">Show on the map</button><span class="copied" role="status"></span></div>';
+    h+='<p class="meta">One wave · '+ms.length+' affected systems · 1 shared AI attribution · '+KIND_LABEL[e.kind]+' · first reported '+fmt(ms.map(function(x){return x.first_reported;}).sort()[0])+'</p>';
+    h+='<div class="lead"><span class="ll2">'+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>';
+    h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
+             : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(a.status_note||'')+'</p></div>';
+    h+='<h3>Who said what, in order</h3><p class="method">The same statements cover every system in this wave, so they are shown once.</p>'+trailHTML(e,false);
+    h+='<h3>The '+ms.length+' affected systems</h3><ul class="list wavelist">'+ms.map(function(x){
+      return '<li><a href="#'+esc(x.id)+'" data-id="'+esc(x.id)+'"><span class="lt">'+esc(x.victim)+'</span><span class="lm">'+esc(STATES[x.region]||x.region)+' · '+STATE_LABEL[x._state]+' · first reported '+fmt(x.first_reported)+'</span></a></li>';
+    }).join('')+'</ul>';
+    d.innerHTML=h; d.hidden=false; document.getElementById('overview').hidden=true;
+    if(location.hash!=='#wave-'+g) history.replaceState(null,'','#wave-'+g);
+    d.querySelector('.close').onclick=function(){d.hidden=true;document.getElementById('overview').hidden=false;history.replaceState(null,'',location.pathname+location.search);};
+    d.querySelectorAll('.wavelist a').forEach(function(l){l.onclick=function(ev){ev.preventDefault();open(byId(l.getAttribute('data-id')),true);};});
+    d.querySelector('.copylink').onclick=function(){var url=location.origin+location.pathname+'#wave-'+g,msg=d.querySelector('.copied');
+      if(navigator.clipboard&&window.isSecureContext) navigator.clipboard.writeText(url).then(function(){msg.textContent='Link copied';setTimeout(function(){msg.textContent='';},2000);},function(){msg.textContent=url;}); else msg.textContent=url;};
+    var fit=function(){ if(view!=='ALL'&&e.country!==view) setView(e.country); map.fitBounds(L.latLngBounds(ms.map(function(x){return [x.lat,x.lng];})).pad(0.15),{animate:false}); };
+    d.querySelector('.onmap').onclick=function(){setMode('map');window.scrollTo(0,0);setTimeout(fit,80);};
+    document.getElementById('panel').scrollTop=0;
+    if(PHONE.matches){ setMode('list'); var hd=document.getElementById('dtitle'), bar=document.getElementById('mtabs'); window.scrollTo(0,hd.getBoundingClientRect().top+window.scrollY-(bar?bar.offsetHeight:0)-8); hd.focus({preventScroll:true}); }
+    else setTimeout(fit,0);
+  }
   function fmtD(ms){return fmt(new Date(ms).toISOString().slice(0,10));}
   function lastBy(e){var ss=stmts(e); var l=ss.length?ss[ss.length-1].date:e.first_reported; return ', latest public statement by then '+fmt(l);}
 
@@ -262,7 +292,7 @@
     dlab.textContent=(ref==null?'Public as of today, ':'Public by ')+fmt(new Date(ref==null?today():ref).toISOString().slice(0,10));
     var ban=document.getElementById('asof');
     if(ref==null) ban.hidden=true; else { ban.hidden=false; document.getElementById('asof-d').textContent=fmtD(ref); }
-    if(all.length){ render(); featured(); var d=document.getElementById('detail'); if(current&&!d.hidden){ if(visible(current)) open(current); else d.querySelector('.close').click(); } }
+    if(all.length){ render(); featured(); var d=document.getElementById('detail'); if(curWave&&!d.hidden){ if(all.some(function(x){return x.group===curWave&&visible(x);})) openWave(curWave); else d.querySelector('.close').click(); } else if(current&&!d.hidden){ if(visible(current)) open(current); else d.querySelector('.close').click(); } }
   }
   function stop(){if(timer){clearInterval(timer);timer=null;playBtn.textContent='Play';}}
   document.getElementById('asof-back').addEventListener('click',function(){stop();setDay(SPAN);});
@@ -289,7 +319,7 @@
     if(data.excluded&&data.excluded.length){
       document.getElementById('excluded-wrap').innerHTML='<b>Looked at and left off:</b> '+data.excluded.map(function(x){return esc(x.what)+' ('+esc(x.why)+')';}).join('; ')+'.';
     }
-    function fromHash(){ var e=byId(decodeURIComponent(location.hash.slice(1))); if(e) setTimeout(function(){open(e,true);},300); }
+    function fromHash(){ var hs=decodeURIComponent(location.hash.slice(1)); if(hs.indexOf('wave-')===0){ setTimeout(function(){openWave(hs.slice(5));},300); return; } var e=byId(hs); if(e) setTimeout(function(){open(e,true);},300); }
     fromHash(); window.addEventListener('hashchange',fromHash);
   }).catch(function(){
     document.getElementById('overview').insertAdjacentHTML('afterbegin','<p class="flag">The incident data could not be loaded.</p>');
