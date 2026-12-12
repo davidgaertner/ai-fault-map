@@ -33,6 +33,13 @@ Look for new or updated incidents since the last `updated` date in `data/events.
 - `status_note` adds what the status alone doesn't say (what is still unexplained, who has or hasn't spoken). Don't open it by restating the status.
 - Corrections come from two routes: GitHub issues, and the Google Form "AI Fault Map: send a correction" (form id 1JIv7ZdHqwdOipq6hl0pCJv4iR64pZw2vaXBolDCiAcw, owned by the maintainer, private). Its responses land in the private Google Sheet "AI Fault Map: send a correction (Responses)" (spreadsheet id 1p3zxLl6M80M8E1jU_kkvv5CvtREIwL3M_uCtUXikRf4, tab "Form Responses 1"); read it with the Google Sheets connector. Find columns by their header text (Timestamp, "Which entry?", "What's wrong or missing?", "Link to your source"), not by position, since the form's question order can change. Check each correction against sources, update the entry, add a statement if the claim changed. Never copy a submitter's name or contact details into the repo or the report.
 
+## Published national totals (data/baseline.json)
+- On Fridays, before the report, check each series' `watch` links (and the `watch_candidates`) for a newer release: CSE/Cyber Centre annual report (usually June), IC3 Internet Crime Report (usually April), and any candidate that starts publishing a comparable count.
+- A new figure goes at the top of that series' `history` with `period`, `period_label`, `value`, `figure`, `detail`, `source` (with page or section), `url`, `published`, and `added` (today). Never overwrite or delete an older figure. If the definition changed, say how in `detail`.
+- Add a new series only for a national, recurring, published count. Set `ai_specific: true` only when the publisher itself counts AI (quote its definition). Never compute an AI share from these totals.
+- Quote figures exactly as the publisher gives them; verify against the primary document, not a news story.
+- The Friday report lists any new or changed figure under "National totals", with link. If nothing changed, say "No new national totals."
+
 ## 3. Publish (through the automatic checks)
 - Write the full proposed record to `data/staging.json`, never to `data/events.json` directly. Set `updated` to today. Commit to `main` and push.
 - The push starts the GitHub Action "Check and publish" (`tools/check.py`). For each new or changed entry it checks required fields and allowed values, that coordinates fall inside the country, that every statement's `wording` appears verbatim at its URL or in a Wayback copy, and that every source has an archived copy. Passing entries go to `data/events.json` with their archive links. A failing new entry stays out; a failing change keeps the last published version. Failures are written to `data/held.json` with reasons. No human approval is involved.
@@ -51,5 +58,6 @@ Look for new or updated incidents since the last `updated` date in `data/events.
   - New corrections since last Friday: open GitHub issues, plus new rows in the correction form's responses Sheet (by timestamp). For each, say what it asked and what was done. If the Sheet can't be reached, say so.
   - Held entries from `data/held.json`, with reasons.
   - Speaker or scope flags from `data/checks.json` warnings.
+  - National totals: any new figure added to data/baseline.json this week (or "No new national totals").
   - Tally: affected places, distinct AI attributions, public statements; who first made each claim; Canada vs US.
 - Post the same report in the project thread.

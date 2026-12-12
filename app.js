@@ -304,10 +304,12 @@
   var BASE=null;
   function renderScale(){
     var box=document.getElementById('scale'); if(!box||!BASE) return;
-    var items=BASE.items.filter(function(i){return view==='ALL'||i.country===view;});
-    box.innerHTML='<p class="sh">For scale: published national totals</p>'+items.map(function(i){
-      return '<p><b>'+esc(i.figure)+'</b> '+esc(i.label)+' <span class="per">('+esc(i.period)+', <a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(i.source.split(',')[0])+'</a>)</span></p>';
-    }).join('')+'<p class="cav">These totals cover different periods, definitions and kinds of events from the attacks on this map, so no AI share is worked out from them. <a href="#" id="scale-more">Why</a></p>';
+    var ser=BASE.series.filter(function(x){return view==='ALL'||x.country===view;});
+    box.innerHTML='<p class="sh">For scale: published national totals</p>'+ser.map(function(x){
+      var h=x.history, cur=h[0], prev=h[1];
+      var trend=prev?' <span class="per">(was '+esc(prev.figure)+' in '+esc(prev.period)+')</span>':'';
+      return '<p><b>'+esc(cur.figure)+'</b> '+esc(x.measure)+(x.ai_specific?'':'')+trend+'<br><span class="per">'+esc(cur.period_label)+' · <a href="'+esc(cur.url)+'" target="_blank" rel="noopener">'+esc(x.publisher)+'</a></span></p>';
+    }).join('')+'<p class="cav">These totals cover different periods, definitions and kinds of events from the attacks on this map, so no AI share is worked out from them. <a href="#" id="scale-more">What each one counts</a></p>';
     var m=document.getElementById('scale-more'); if(m) m.onclick=function(ev){ev.preventDefault(); var d=document.getElementById('baseline').closest('details'); d.open=true; d.scrollIntoView({block:'start'});};
   }
   function fmtD(ms){return fmt(new Date(ms).toISOString().slice(0,10));}
@@ -383,8 +385,11 @@
 
   fetch('data/baseline.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(b){
     BASE=b; renderScale();
-    document.getElementById('baseline').innerHTML='<p>'+esc(b.note)+'</p>'+b.items.map(function(i){
-      return '<p><b>'+(i.country==='CA'?'Canada':'United States')+': '+esc(i.figure)+'</b> '+esc(i.label)+', '+esc(i.period)+'. <i>'+esc(i.caveat)+'</i> <a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(i.source)+'</a></p>';
+    document.getElementById('baseline').innerHTML='<p>'+esc(b.note)+'</p>'+b.series.map(function(x){
+      return '<div class="ser"><p><b>'+(x.country==='CA'?'Canada':'United States')+': '+esc(x.publisher)+', '+esc(x.measure)+'</b></p><p>'+esc(x.definition)+' <i>'+esc(x.cadence)+'.</i></p>'+
+        '<table class="counts"><tr class="hd"><td>Period</td><td class="n">Figure</td><td>Source</td></tr>'+x.history.map(function(h){
+          return '<tr><td>'+esc(h.period_label)+'</td><td class="n">'+esc(h.figure)+'</td><td><a href="'+esc(h.url)+'" target="_blank" rel="noopener">'+esc(h.source)+'</a>'+(h.detail?'<br><span class="per">'+esc(h.detail)+'</span>':'')+'</td></tr>';
+        }).join('')+'</table></div>';
     }).join('');
   }).catch(function(){});
   fetch('data/checks.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(c){CHECKS=c;}).catch(function(){});

@@ -216,3 +216,4 @@ a.term{color:inherit;text-decoration:underline dotted;text-underline-offset:2px;
 .scale b{font-size:16px}
 .scale .per{font-size:13px;color:var(--muted)}
 .scale .cav{font-size:13px;color:var(--muted);margin:0}
+.ser{margin:0 0 14px}.ser .counts td{vertical-align:top;font-size:13px}.baseline .per,.scale .per{font-size:13px;color:var(--muted)}
