@@ -8,9 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
+<a class="skip" href="#list">Skip to entries</a>
 <header class="top">
   <div class="title">
     <h1>AI Fault Map</h1>
@@ -19,9 +20,9 @@
   <nav><a href="method.html">How this record is kept</a>
     <label class="sel">Sector <select id="sector"></select></label></nav>
   <div class="switch" role="group" aria-label="Country">
-    <button data-view="CA" class="on">Canada</button>
-    <button data-view="US">United States</button>
-    <button data-view="ALL">Both</button>
+    <button type="button" data-view="CA" class="on" aria-pressed="true">Canada</button>
+    <button type="button" data-view="US" aria-pressed="false">United States</button>
+    <button type="button" data-view="ALL" aria-pressed="false">Both</button>
   </div>
 </header>
 
@@ -33,11 +34,11 @@
     <section id="overview">
       <div id="featured" class="featured"></div>
 
-      <p class="units" id="units"></p>
+      <p class="units" id="units" aria-live="polite"></p>
       <p class="since">Public record since the Hugging Face incident, 12 May 2026. Updated <span id="updated"></span>.</p>
 
       <h3>Entries</h3>
-      <ul class="list" id="list"></ul>
+      <ul class="list" id="list" tabindex="-1" aria-label="Entries"></ul>
 
       <h3>The claims</h3>
       <table class="counts" id="who"></table>
@@ -92,6 +93,6 @@
 
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=15"></script>
+<script src="app.js?v=18"></script>
 </body>
 </html>
