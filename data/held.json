@@ -1,23 +1,4 @@
 {
  "updated": "2026-12-12",
- "held": [
-  {
-   "id": "ca-interac-2026-11",
-   "title": "Interac admin tools accessed \"using AI-assisted methods\"",
-   "date": "2026-12-12",
-   "action": "change held; last published version kept",
-   "reasons": [
-    "source unavailable for archiving: https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle"
-   ]
-  },
-  {
-   "id": "us-deepfake-ceo-2026-11",
-   "title": "$129M deepfake CEO fraud charged; hospitals among victims",
-   "date": "2026-12-12",
-   "action": "change held; last published version kept",
-   "reasons": [
-    "statement df-doj: quote not matched at https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud (HTTP 200)"
-   ]
-  }
- ]
+ "held": []
 }

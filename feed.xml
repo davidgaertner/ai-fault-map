@@ -89,6 +89,13 @@
 <description>Ottawa, ON. Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached (about 125,000 documents affected, per Foreign Affairs Minister Anita Anand) and shut down, later restored. The Canadian Armed Forces' online recruitment portal was shut down. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed "some data compromise." First AI claim: Office of the Chief Information Officer of Canada — "appears to be the result of malicious cyber threat actors using AI-enabled tools"</description>
 </item>
 <item>
+<title>USDA farm-program systems cut off after breach</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-usda-2026-11</link>
+<guid isPermaLink="false">us-usda-2026-11</guid>
+<pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+<description>Washington, DC. A cybersecurity incident between 13 and 16 November cut local Farm Service Agency and Natural Resources Conservation Service offices off from key computer systems for more than a week, including financial tools used for payments to farmers. USDA says the attackers were not able to do harm. First AI claim: Unnamed US officials, as reported by The New York Times — "and the Agriculture Department, some officials and experts said ... Officials said AI most likely let the hackers carry out several intrusions in quick succession."</description>
+</item>
+<item>
 <title>Fortra pulls Cobalt Strike after "AI-driven cybersecurity event"</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-fortra-2026-11</link>
 <guid isPermaLink="false">us-fortra-2026-11</guid>
