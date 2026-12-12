@@ -1087,6 +1087,59 @@
    "evidence": "not_disclosed",
    "role_note": "Microsoft says ARTEX was used for scanning, reconnaissance, password spraying and abuse of app permissions.",
    "evidence_note": "Microsoft publishes sign-in logs, password-spray telemetry and indicators for the attack, but not the traces that show ARTEX was used."
+  },
+  {
+   "id": "us-usda-2026-11",
+   "title": "USDA farm-program systems cut off after breach",
+   "victim": "US Department of Agriculture (Farm Service Agency and NRCS)",
+   "short": "USDA",
+   "sector": "Government: agriculture programs",
+   "country": "US",
+   "region": "DC",
+   "place": "Washington, DC",
+   "lat": 38.8868,
+   "lng": -77.0303,
+   "kind": "tool",
+   "first_reported": "2026-11-30",
+   "last_update": "2026-12-06",
+   "resolved": false,
+   "disruption": "A cybersecurity incident between 13 and 16 November cut local Farm Service Agency and Natural Resources Conservation Service offices off from key computer systems for more than a week, including financial tools used for payments to farmers. USDA says the attackers were not able to do harm.",
+   "sources": [
+    {
+     "outlet": "DTN Progressive Farmer",
+     "title": "ARC/PLC Signup Extended 1 Week, But Government Shutdown Risks Loom",
+     "url": "https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks",
+     "date": "2026-11-30",
+     "type": "news"
+    },
+    {
+     "outlet": "AgWeb",
+     "title": "Cyberattack Hits USDA, Agency Expects FSA Programs to be Up and Running Soon",
+     "url": "https://www.agweb.com/news/cyberattack-hits-usda-agency-expects-fsa-programs-be-and-running-soon",
+     "type": "news"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "China-linked hackers used AI tool Artex to breach US agencies, NYT reports",
+     "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
+     "date": "2026-12-06",
+     "type": "news"
+    }
+   ],
+   "note": "The AI link comes from unnamed officials quoted by The New York Times (4 December, paywalled), here through The Next Web's summary. The same report names the CIA and FBI; those breaches are not on the map because no disruption to a public service has been reported. USDA extended its ARC/PLC enrollment deadline to 18 December but cited \"a number of circumstances\", not the breach.",
+   "unchecked": [
+    "The New York Times article itself was not read (paywalled); its wording is taken from The Next Web's summary.",
+    "First reported date taken from DTN; earlier trade-press reports may exist."
+   ],
+   "sectors": [
+    "government"
+   ],
+   "reach": "national",
+   "attribution_id": "usda-2026-11",
+   "ai_role": "execution",
+   "role_note": "Officials say AI \"most likely let the hackers carry out several intrusions in quick succession\".",
+   "evidence": "not_disclosed",
+   "evidence_note": "SpyCloud's research, from a server the hackers appeared to rent, identifies USDA as a victim; nothing published shows the AI use itself."
   }
  ],
  "excluded": [
@@ -1657,6 +1710,50 @@
      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
      "level": "reported",
      "note": "Microsoft names the actor as Storm-0940, a China-state aligned group."
+    }
+   ]
+  },
+  "usda-2026-11": {
+   "status": "open",
+   "status_note": "Unnamed officials; \"most likely\". USDA has not named AI or an attacker.",
+   "statements": [
+    {
+     "statement_id": "usda-1",
+     "date": "2026-12-04",
+     "claimant": "Unnamed US officials, as reported by The New York Times",
+     "claimant_role": "government",
+     "claimant_disclosure": "role_described",
+     "publication": "The Next Web (summarizing The New York Times)",
+     "pub_type": "article_body",
+     "wording": "and the Agriculture Department, some officials and experts said ... Officials said AI most likely let the hackers carry out several intrusions in quick succession.",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
+     "level": "reported",
+     "note": "Graded reported: officials are unnamed and the claim reaches the record through a news outlet. Covers the intrusions at the CIA, FBI and USDA together.",
+     "by_victim": false
+    },
+    {
+     "statement_id": "usda-2",
+     "date": "2026-12-04",
+     "claimant": "SpyCloud",
+     "claimant_role": "security_vendor",
+     "claimant_disclosure": "named",
+     "publication": "The Next Web (summarizing The New York Times)",
+     "pub_type": "article_body",
+     "wording": "concluded with high confidence that the victims included the Agriculture Department and Charter Communications",
+     "lang": "en",
+     "relation_to_prior": "adds_independent_evidence",
+     "prior": "usda-1",
+     "strength_change": "n/a",
+     "basis_disclosed": "research from a server the hackers appeared to rent",
+     "hedged": false,
+     "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
+     "note": "Ties USDA to this hacking activity; does not itself speak to AI."
     }
    ]
   }
