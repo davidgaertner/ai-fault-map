@@ -26,6 +26,7 @@ Look for new or updated incidents since the last `updated` date in `data/events.
   - Never delete statements. A retraction is a new statement with `withdraws`.
 - `ai_role` (required): the narrowest stage the sources support: `prepare` (recon, writing tools or lures beforehand), `content` (AI-made phishing, fake voices or video delivered to victims), `execution` (AI used while the attack ran), `not_stated` (default when no source says). Optional `role_note`: one sentence, sources' words in quotes.
 - `evidence` (required): what has been made public: `provider_records` (the AI provider's own records), `attack_records` (attack logs or recovered tools showing AI use), `victim_matched` (victim's records matched to AI output), `inferred` (speed or style only), `not_disclosed` (default). Optional `evidence_note`: what exactly was shown. Never infer either field ourselves; update them when a new statement adds detail. Neither changes `level`.
+- Out of scope: AI fraud against individuals (voice-clone calls, romance scams, one-to-one impersonation) with no service, institution or business disrupted. Don't add these as entries. Fraud against an organization (e.g. a deepfaked CEO call to a company's finance team) stays in scope.
 - `kind`: `tool`, `actor`, or `unspecified` (AI named, role not explained).
 - `reach`: `local`, `regional`, or `national`. National entries go in the tray; `lat`/`lng` still give headquarters. Optional `short` label.
 - `sectors`: one or more of `health`, `government`, `schools`, `banks`, `telecom`, `retail`, `other`.
@@ -39,6 +40,7 @@ Look for new or updated incidents since the last `updated` date in `data/events.
 ## Published national totals (data/baseline.json)
 - On Fridays, before the report, check each series' `watch` links (and the `watch_candidates`) for a newer release: CSE/Cyber Centre annual report (usually June), IC3 Internet Crime Report (usually April), and any candidate that starts publishing a comparable count.
 - A new figure goes at the top of that series' `history` with `period`, `period_label`, `value`, `figure`, `detail`, `source` (with page or section), `url`, `published`, and `added` (today). Never overwrite or delete an older figure. If the definition changed, say how in `detail`.
+- The Canadian Anti-Fraud Centre is a watch candidate: if it publishes an AI-linked fraud count, add it as a new series with `ai_specific: true` and its definition quoted.
 - Add a new series only for a national, recurring, published count. Set `ai_specific: true` only when the publisher itself counts AI (quote its definition). Never compute an AI share from these totals.
 - Quote figures exactly as the publisher gives them; verify against the primary document, not a news story.
 - The Friday report lists any new or changed figure under "National totals", with link. If nothing changed, say "No new national totals."
