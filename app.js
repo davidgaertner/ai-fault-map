@@ -306,7 +306,7 @@
         if(['quotes','paraphrases','translates','republishes'].indexOf(s.relation_to_prior)>=0) reworded++;
       });
     });
-    document.getElementById('units').innerHTML='<b>'+list.length+'</b> '+(list.length===1?'entry':'entries')+' · <b>'+ids.length+'</b> original AI '+(ids.length===1?'claim':'claims')+' · <b>'+nS+'</b> '+(nS===1?'statement':'statements')+'<span class="unitsnote">An original claim is the first time someone said AI was involved, plus everyone who repeated it.</span>';
+    document.getElementById('units').innerHTML='<b>'+list.length+'</b> '+(list.length===1?'attack':'attacks')+' recorded · <b>'+ids.length+'</b> original AI '+(ids.length===1?'claim':'claims')+' · <b>'+nS+'</b> '+(nS===1?'statement':'statements')+'<span class="unitsnote">An original claim is the first time someone said AI was involved, plus everyone who repeated it.</span>';
     document.getElementById('who').innerHTML='<tr class="hd"><td>Who first made the AI claim</td><td class="n">Original claims</td></tr>'+
       Object.keys(ROLE_LABEL).filter(function(k){return byRole[k];}).map(function(k){return '<tr><td>'+ROLE_LABEL[k]+'</td><td class="n">'+byRole[k]+'</td></tr>';}).join('')+
       (unnamed?'<tr><td><i>of which an unnamed source</i></td><td class="n">'+unnamed+'</td></tr>':'');
@@ -325,7 +325,7 @@
 
   function featured(){
     var e=byId(FEATURED), box=document.getElementById('featured'); if(!e||!box) return;
-    box.innerHTML='<h2>How a claim changes: Interac</h2><p class="method">Interac said its breach used “AI-assisted methods.” Follow the wording through the French wire copy.</p>'+trailHTML(e,true)+
+    box.innerHTML='<h2>The Interac breach: how the AI link was reported</h2><p class="method">Attackers got into administrative tools used by Canadian banks. Interac said they did it “using AI-assisted methods.” Follow how that wording changed in the French wire copy.</p>'+trailHTML(e,true)+
       '<p><a href="#'+esc(e.id)+'" id="feat-open">Open the full Interac entry</a></p>';
     document.getElementById('feat-open').onclick=function(ev){ev.preventDefault();open(e);history.replaceState(null,'','#'+e.id);};
   }

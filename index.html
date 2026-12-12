@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Fault Map</title>
-<meta name="description" content="Who said AI was behind attacks on public and private services in Canada and the United States, in their own words, and what happened to each claim.">
+<meta name="description" content="A map of AI-linked attacks on public services and businesses in Canada and the United States. Each entry shows who said AI was involved, in their own words, and how that claim held up.">
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
 <link rel="stylesheet" href="style.css?v=15">
 </head>
 <body>
-<a class="skip" href="#list">Skip to entries</a>
+<a class="skip" href="#list">Skip to the attacks</a>
 <header class="top">
   <div class="title">
     <h1>AI Fault Map</h1>
-    <p class="sub">Who said AI was behind attacks on services in Canada and the United States, in their own words, and what happened to each claim.</p>
+    <p class="sub">A map of AI-linked attacks on public services and businesses in Canada and the United States. Each entry shows who said AI was involved, in their own words, and how that claim held up.</p>
   </div>
   <nav><a href="method.html">How this record is kept</a>
     <label class="sel">Sector <select id="sector"></select></label></nav>
@@ -37,10 +37,10 @@
       <p class="units" id="units" aria-live="polite"></p>
       <p class="since">Public record since the Hugging Face incident, 12 May 2026. Updated <span id="updated"></span>.</p>
 
-      <h3>Entries</h3>
-      <ul class="list" id="list" tabindex="-1" aria-label="Entries"></ul>
+      <h3>The attacks</h3>
+      <ul class="list" id="list" tabindex="-1" aria-label="Attacks"></ul>
 
-      <h3>The claims</h3>
+      <h3>Who linked them to AI</h3>
       <table class="counts" id="who"></table>
       <p class="moves" id="moves"></p>
 
@@ -70,7 +70,7 @@
       </details>
 
       <h3>Method</h3>
-      <p class="method">Each entry quotes who said AI was involved, in their words, and links each statement to the one it draws on. The map does not make the attribution itself. <a href="method.html">How this record is kept</a>, and how to send a correction.</p>
+      <p class="method">Each entry is an attack linked to AI. It quotes who made the link, in their words, and traces each statement back to the one it draws on. The map never makes the link itself. <a href="method.html">How this record is kept</a>, and how to send a correction.</p>
       <p class="method" id="excluded-wrap"></p>
 
       <h3>Open data</h3>
@@ -93,6 +93,6 @@
 
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=21"></script>
+<script src="app.js?v=22"></script>
 </body>
 </html>

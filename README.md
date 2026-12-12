@@ -2,7 +2,7 @@
 
 A public map of AI-linked attacks that shut down or disrupt public services and private businesses in Canada and the United States. The record starts with the Hugging Face incident (May 2026).
 
-Each entry records **who said AI was involved, in their words**, what each statement drew on, and what happened to the claim.
+For each attack, the entry shows **who said AI was involved, in their words**, what each statement drew on, and how the claim held up.
 
 Statements that rest on the same claim are grouped into one attribution, so the map counts attributions, not articles.
 
