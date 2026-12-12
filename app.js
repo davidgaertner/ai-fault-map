@@ -44,7 +44,7 @@
     if(!e.ai_role&&!e.evidence) return '';
     return '<dl class="how">'+(past?'<p class="pastnote">As known today.</p>':'')+
       '<dt>'+term('AI\'s role','ai_role')+'</dt><dd><b>'+esc(AIROLE_LABEL[e.ai_role]||'Not stated')+'.</b>'+(e.role_note?' '+esc(e.role_note):'')+'</dd>'+
-      '<dt>'+term('Evidence shown','evidence')+'</dt><dd><b>'+esc(EVID_LABEL[e.evidence]||'Not disclosed')+'.</b>'+(e.evidence_note?' '+esc(e.evidence_note):'')+'</dd></dl>';
+      '<dt>'+term('Evidence shown','evidence')+'</dt><dd><b>'+esc(EVID_LABEL[e.evidence]||'Not disclosed')+'.</b>'+(e.evidence_note?' '+esc(e.evidence_note):'')+(e.evidence==='provider_records'?' <span class="cav">An AI provider can see what happened on its own platform, not inside the victim\'s systems.</span>':'')+'</dd></dl>';
   }
   var STATUS_LABEL = {open:'No independent evidence published',corroborated:'Independently corroborated',disputed:'Disputed',narrowed:'Narrowed',withdrawn:'Withdrawn'};
 
@@ -247,7 +247,7 @@
     var srcs=(e.sources||[]).filter(function(s){return cut(s.date);}), later=(e.sources||[]).length-srcs.length;
     h+='<h3>Sources</h3><ol class="srcs">'+srcs.map(function(s){
       var arch=(e.archives||{})[s.url];
-      return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.lang==='fr'?' (in French)':'')+(s.paywalled?' (paywalled)':'')+(s.type==='security-firm'?' (security firm)':'')+(s.title_unmatched?' <span class="flag">Title not matched: '+esc(s.title_unmatched)+'</span>':'')+
+      return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.lang==='fr'?' (in French)':'')+(s.paywalled?' (paywalled)':'')+(s.type==='security-firm'?' (security firm)':'')+(s.type==='ai-provider'?' (AI provider\'s report)':'')+(s.title_unmatched?' <span class="flag">Title not matched: '+esc(s.title_unmatched)+'</span>':'')+
         ' · '+(arch?'<a href="'+esc(arch)+'" target="_blank" rel="noopener">source archived</a>':'<span class="flag">no archived copy yet</span>')+'</li>';
     }).join('')+'</ol>'+(later?'<p class="pastnote">'+later+' later '+(later===1?'source':'sources')+' hidden.</p>':'');
     h+='<p class="method">Link to this entry: <a href="#'+esc(e.id)+'">#'+esc(e.id)+'</a></p>';
