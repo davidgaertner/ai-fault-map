@@ -210,3 +210,9 @@ a.term{color:inherit;text-decoration:underline dotted;text-underline-offset:2px;
 .units .tally b{display:inline;font-size:17px}
 .tag{font-size:12px!important;font-weight:600;vertical-align:1px}
 .stmts .sh .tag{margin-right:2px}
+.scale{border:1px solid var(--line);border-left:4px solid var(--muted);border-radius:3px;padding:8px 10px;margin:10px 0 4px;font-size:14px}
+.scale p{margin:0 0 6px}
+.scale .sh{font-size:13px;font-weight:600;color:var(--muted)}
+.scale b{font-size:16px}
+.scale .per{font-size:13px;color:var(--muted)}
+.scale .cav{font-size:13px;color:var(--muted);margin:0}

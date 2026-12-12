@@ -301,6 +301,15 @@
     var m=n.match(/^[^.]*\.\s*/); if(m&&lab&&m[0].toLowerCase().indexOf(lab)===0) n=n.slice(m[0].length);
     return n;
   }
+  var BASE=null;
+  function renderScale(){
+    var box=document.getElementById('scale'); if(!box||!BASE) return;
+    var items=BASE.items.filter(function(i){return view==='ALL'||i.country===view;});
+    box.innerHTML='<p class="sh">For scale: published national totals</p>'+items.map(function(i){
+      return '<p><b>'+esc(i.figure)+'</b> '+esc(i.label)+' <span class="per">('+esc(i.period)+', <a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(i.source.split(',')[0])+'</a>)</span></p>';
+    }).join('')+'<p class="cav">These totals cover different periods, definitions and kinds of events from the attacks on this map, so no AI share is worked out from them. <a href="#" id="scale-more">Why</a></p>';
+    var m=document.getElementById('scale-more'); if(m) m.onclick=function(ev){ev.preventDefault(); var d=document.getElementById('baseline').closest('details'); d.open=true; d.scrollIntoView({block:'start'});};
+  }
   function fmtD(ms){return fmt(new Date(ms).toISOString().slice(0,10));}
   function lastBy(e){var ss=stmts(e); var l=ss.length?ss[ss.length-1].date:e.first_reported; return ', latest public statement by then '+fmt(l);}
 
@@ -343,7 +352,7 @@
   function setView(v){
     view=v;
     document.querySelectorAll('.switch button').forEach(function(x){var on=x.getAttribute('data-view')===v; x.classList.toggle('on',on); x.setAttribute('aria-pressed',on?'true':'false');});
-    map.fitBounds(VIEWS[v]); render();
+    map.fitBounds(VIEWS[v]); render(); renderScale();
   }
   document.querySelectorAll('.switch button').forEach(function(b){ b.addEventListener('click',function(){setView(b.getAttribute('data-view'));}); });
   var sel=document.getElementById('sector');
@@ -373,6 +382,7 @@
   });
 
   fetch('data/baseline.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(b){
+    BASE=b; renderScale();
     document.getElementById('baseline').innerHTML='<p>'+esc(b.note)+'</p>'+b.items.map(function(i){
       return '<p><b>'+(i.country==='CA'?'Canada':'United States')+': '+esc(i.figure)+'</b> '+esc(i.label)+', '+esc(i.period)+'. <i>'+esc(i.caveat)+'</i> <a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(i.source)+'</a></p>';
     }).join('');
