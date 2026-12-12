@@ -33,6 +33,7 @@
     basis:'What the speaker said about how they know AI was involved. "Not said" means they gave no evidence.',
     ai_role:'What the AI did in the attack, as far as the sources say: helped prepare it, made what was sent (phishing, fake voices or video), or ran during the attack. "Not stated" when no source says.',
     evidence:'What kind of evidence has been shown for the AI link: the AI provider\'s own records, logs or tools recovered from the attack, the victim\'s records matched to AI output, or inference from speed or style. "Not disclosed" when none has been shown.',
+    victim:'Whether the organization that was attacked has itself said AI was involved. For a government body, its own statements count.',
     claim:'An original AI claim is the first time someone said AI was involved, plus everyone who repeated it.'
   };
   function term(label,key){ return '<a class="term" href="method.html#terms" target="_blank" rel="noopener" title="'+esc(TERMS[key]||'')+'">'+esc(label)+'</a>'; }
@@ -40,9 +41,17 @@
   var PTYPE_LABEL = {statement:'statement',article_body:'article body',headline:'headline',report:'report',status_page:'status page',court_filing:'court filing'};
   var AIROLE_LABEL = {prepare:'Used to prepare the attack',content:'Used to make what was sent',execution:'Used while the attack ran',not_stated:'Not stated'};
   var EVID_LABEL = {provider_records:'The AI provider\'s own records',attack_records:'Attack logs or recovered tools',victim_matched:'Victim\'s records matched to AI output',inferred:'Inferred from speed or style',not_disclosed:'Not disclosed'};
+  function byVictim(e,s){ return s.by_victim!=null ? !!s.by_victim : (s.claimant_role==='affected_org' || (s.claimant_role==='government' && (e.sectors||[]).indexOf('government')>=0)); }
+  function victimLine(e){
+    var ss=stmts(e).filter(function(s){return s.level;}); if(!ss.length) return '';
+    var v=ss.filter(function(s){return byVictim(e,s);})[0];
+    var t = v ? '<b>Yes.</b> '+esc(v.claimant)+', '+fmt(v.date)+'.'
+              : '<b>No.</b> The AI link '+(ss.length>1?'first came':'comes')+' from '+esc(ss[0].claimant)+'.';
+    return '<dt>'+term('Victim named AI?','victim')+'</dt><dd>'+t+'</dd>';
+  }
   function howHTML(e,past){
     if(!e.ai_role&&!e.evidence) return '';
-    return '<dl class="how">'+(past?'<p class="pastnote">As known today.</p>':'')+
+    return '<dl class="how">'+(past?'<p class="pastnote">As known today.</p>':'')+victimLine(e)+
       '<dt>'+term('AI\'s role','ai_role')+'</dt><dd><b>'+esc(AIROLE_LABEL[e.ai_role]||'Not stated')+'.</b>'+(e.role_note?' '+esc(e.role_note):'')+'</dd>'+
       '<dt>'+term('Evidence shown','evidence')+'</dt><dd><b>'+esc(EVID_LABEL[e.evidence]||'Not disclosed')+'.</b>'+(e.evidence_note?' '+esc(e.evidence_note):'')+(e.evidence==='provider_records'?' <span class="cav">An AI provider can see what happened on its own platform, not inside the victim\'s systems.</span>':'')+'</dd></dl>';
   }
