@@ -138,15 +138,16 @@
   "checked": "2026-12-12"
  },
  "ca-interac-2026-11": {
-  "hash": "8fcb70aecffebc26",
+  "hash": "057fbd8f2a1c3bd4",
   "status": "fail",
   "reasons": [
    "source unavailable for archiving: https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle"
   ],
   "warnings": [],
-  "summary": "quotes matched 4 of 4 · sources archived 2 of 3 · 1 source unavailable",
+  "summary": "quotes matched 4 of 4 · sources archived 3 of 4 · 1 source unavailable",
   "archives": {
    "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/": "https://web.archive.org/web/20261211183626/https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/",
+   "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/": "https://web.archive.org/web/20261208084251/https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
    "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx": "https://web.archive.org/web/20261211184329/https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx"
   },
   "checked": "2026-12-12"
