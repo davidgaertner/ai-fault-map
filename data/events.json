@@ -17,7 +17,7 @@
    "first_reported": "2026-12-10",
    "last_update": "2026-12-11",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. As of 11 December Kansas said it could not process new claims until its IT issues were fixed.",
+   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. As of 11 December Kansas said it could not process new claims until its IT issues were fixed.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -57,7 +57,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "same_report",
+   "wave_link_note": "Listed by CNN among the unemployment sites that went offline in apparent cyberattacks; no state statement on AI."
   },
   {
    "id": "us-ui-md-2026-12",
@@ -74,7 +76,7 @@
    "first_reported": "2026-12-10",
    "last_update": "2026-12-11",
    "resolved": false,
-   "disruption": "BEACON unemployment system offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal was still down.",
+   "disruption": "BEACON unemployment system offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal was still down.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -114,7 +116,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "same_report",
+   "wave_link_note": "Listed by CNN; Maryland confirmed a cybersecurity incident and declared a state of emergency, but has not named AI."
   },
   {
    "id": "us-ui-mo-2026-12",
@@ -131,7 +135,7 @@
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -164,7 +168,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "same_report",
+   "wave_link_note": "Listed by CNN; Missouri's CIO said the state is \"experiencing the same attacks that are being experienced by other states\" (StateScoop)."
   },
   {
    "id": "us-ui-nj-2026-12",
@@ -181,7 +187,7 @@
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
-   "disruption": "Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -214,7 +220,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "same_report",
+   "wave_link_note": "Listed by CNN; New Jersey confirmed unusual activity on its single sign-on servers, without naming AI."
   },
   {
    "id": "us-ui-pa-2026-12",
@@ -231,7 +239,7 @@
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -264,7 +272,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "same_report",
+   "wave_link_note": "Listed by CNN among the sites that went offline; no state statement on the cause."
   },
   {
    "id": "us-ui-sd-2026-12",
@@ -281,7 +291,7 @@
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -314,7 +324,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "same_report",
+   "wave_link_note": "Listed by CNN; its site was briefly inaccessible. No state statement on the cause."
   },
   {
    "id": "us-ui-ut-2026-12",
@@ -331,7 +343,7 @@
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -364,7 +376,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "same_report",
+   "wave_link_note": "Listed by CNN; Utah cited a \"system issue\" delaying payments."
   },
   {
    "id": "us-ui-wi-2026-12",
@@ -381,7 +395,7 @@
    "first_reported": "2026-12-10",
    "last_update": "2026-12-10",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "Unemployment portal taken offline as a precaution after attacks on other states. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people; Wisconsin says it has found no fraudulent payments.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -414,7 +428,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "same_report",
+   "wave_link_note": "Listed by CNN; Wisconsin took its portal offline as a precaution after attacks elsewhere. No attack on its own system has been confirmed."
   },
   {
    "id": "us-ui-tx-2026-12",
@@ -472,7 +488,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "same_report",
+   "wave_link_note": "Listed by CNN as a \"cyber incident\"; Texas itself called it emergency maintenance."
   },
   {
    "id": "us-ui-sc-2026-12",
@@ -522,7 +540,9 @@
    "level": "suspected",
    "level_note": "No source has named South Carolina's system among those where AI was involved; it is grouped with the wave by timing.",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "wave_link": "timing",
+   "wave_link_note": "Named in the same reports, but its system (unemployment tax, not benefits) is different and no source puts it among the AI-linked attacks."
   },
   {
    "id": "ca-gc-2026-11",
@@ -1535,7 +1555,7 @@
   },
   "us-unemployment-2026-12": {
    "status": "open",
-   "status_note": "One unnamed source; scope is \"some, if not all\". No state agency has named AI, and Texas called its outage emergency maintenance.",
+   "status_note": "One unnamed source; scope is \"some, if not all\". No state agency has named AI, AP says it is not clear whether the attacks are connected, and Texas called its outage emergency maintenance.",
    "statements": [
     {
      "statement_id": "ui-1",
@@ -1592,6 +1612,24 @@
      "url": "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
      "level": "suspected",
      "note": "The wire's own wording, with no source named; no state official is quoted naming AI."
+    },
+    {
+     "statement_id": "ui-4",
+     "date": "2026-12-11",
+     "claimant": "Associated Press",
+     "claimant_role": "wire",
+     "claimant_disclosure": "named",
+     "publication": "Associated Press (via The Philadelphia Inquirer)",
+     "pub_type": "article_body",
+     "wording": "It’s not clear exactly how many people have been impacted by the attacks, where they came from, whether they’re connected",
+     "lang": "en",
+     "relation_to_prior": "revises",
+     "prior": "ui-3",
+     "strength_change": "weaker",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
+     "note": "A caveat on the whole wave: AP does not say the outages are all one campaign."
     }
    ]
   },
