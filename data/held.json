@@ -18,15 +18,6 @@
    "reasons": [
     "source unavailable for archiving: https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle"
    ]
-  },
-  {
-   "id": "us-barracuda-2026-11",
-   "title": "Barracuda breached through a forgotten vendor key",
-   "date": "2026-12-12",
-   "action": "new entry held",
-   "reasons": [
-    "statement bar-1: quote not matched at https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion (HTTP 200)"
-   ]
   }
  ]
 }

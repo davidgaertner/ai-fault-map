@@ -132,10 +132,8 @@
  },
  "ca-gc-2026-11": {
   "hash": "dfa9d7672fc92d08",
-  "status": "fail",
-  "reasons": [
-   "source unavailable for archiving: https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
-  ],
+  "status": "pass",
+  "reasons": [],
   "warnings": [],
   "summary": "quotes matched 3 of 3 · sources archived 6 of 7 · 1 source unavailable",
   "archives": {
@@ -144,7 +142,8 @@
    "https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/": "https://web.archive.org/web/20261209052037/https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/",
    "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia",
    "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html": "https://web.archive.org/web/20261211183220/https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html",
-   "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261212150054/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239"
+   "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261212150054/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239",
+   "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212150120/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
   },
   "checked": "2026-12-12"
  },
@@ -158,7 +157,7 @@
   "summary": "quotes matched 4 of 4 · sources archived 3 of 4 · 1 source unavailable",
   "archives": {
    "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/": "https://web.archive.org/web/20261211183626/https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/",
-   "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/": "https://web.archive.org/web/20261212145434/https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
+   "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/": "https://web.archive.org/web/20261208084251/https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
    "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx": "https://web.archive.org/web/20261212150700/https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx"
   },
   "checked": "2026-12-12"
@@ -210,14 +209,18 @@
   "checked": "2026-12-12"
  },
  "us-deepfake-ceo-2026-11": {
-  "hash": "b7c819879af4f719",
+  "hash": "eb9b37e06aa0f33f",
   "status": "pass",
   "reasons": [],
-  "warnings": [],
-  "summary": "quotes matched 1 of 1 · sources archived 2 of 2",
+  "warnings": [
+   "statement df-doj: quote matched in the archived copy only",
+   "statement df-doj: possible scope mismatch ('Deepfake CEO fraud victims' not named on the page)"
+  ],
+  "summary": "quotes matched 2 of 2 · sources archived 3 of 3",
   "archives": {
    "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/": "https://web.archive.org/web/20261110011701/https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
-   "https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme": "https://web.archive.org/web/20261107221914/https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme"
+   "https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme": "https://web.archive.org/web/20261107221914/https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme",
+   "https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud": "https://web.archive.org/web/20261129054506/https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud"
   },
   "checked": "2026-12-12"
  },
@@ -232,18 +235,18 @@
    "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/": "https://web.archive.org/web/20261206224323/https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
    "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing": "https://web.archive.org/web/20261119223945/https://www.bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing/",
    "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780",
-   "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/": "https://web.archive.org/web/20261212151348/https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/?sidebar=b"
+   "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/": "https://web.archive.org/web/20261212151339/https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/"
   },
   "checked": "2026-12-12"
  },
  "us-barracuda-2026-11": {
   "hash": "2b0184e75856cba1",
-  "status": "fail",
-  "reasons": [
-   "statement bar-1: quote not matched at https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion (HTTP 200)"
+  "status": "pass",
+  "reasons": [],
+  "warnings": [
+   "statement bar-1: quote matched in the archived copy only"
   ],
-  "warnings": [],
-  "summary": "quotes matched 0 of 1 · sources archived 2 of 2",
+  "summary": "quotes matched 1 of 1 · sources archived 2 of 2",
   "archives": {
    "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion": "https://web.archive.org/web/20261212151420/https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
    "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/": "https://web.archive.org/web/20261212151910/https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
@@ -252,33 +255,6 @@
  },
  "us-connectwise-2026-10": {
   "hash": "1ec26053df8ed633",
-  "status": "pass",
-  "reasons": [],
-  "warnings": [],
-  "summary": "quotes matched 1 of 1 · sources archived 3 of 3",
-  "archives": {
-   "https://www.itpro.com/security/connectwise-breach-cloud-services-disruption-continues-three-days-after-initial-intrusion-detected": "https://web.archive.org/web/20261212152155/https://www.itpro.com/security/connectwise-breach-cloud-services-disruption-continues-three-days-after-initial-intrusion-detected",
-   "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/": "https://web.archive.org/web/20261204124220/https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
-   "https://www.cyberscoop.com/microsoft-attributes-connectwise-supply-chain-attack-china-storm-0940/": "https://web.archive.org/web/20261201002931/https://cyberscoop.com/microsoft-attributes-connectwise-supply-chain-attack-china-storm-0940/"
-  },
-  "checked": "2026-12-12"
- },
- "us-barracuda-2026-11": {
-  "hash": "fc1c0dca788a89a5",
-  "status": "fail",
-  "reasons": [
-   "statement bar-1: quote not matched at https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion (HTTP 200)"
-  ],
-  "warnings": [],
-  "summary": "quotes matched 0 of 1 · sources archived 2 of 2",
-  "archives": {
-   "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion": "https://web.archive.org/web/20261204123428/https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
-   "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/": "https://web.archive.org/web/20261126202108/https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
-  },
-  "checked": "2026-12-12"
- },
- "us-connectwise-2026-10": {
-  "hash": "1047641f8725aaac",
   "status": "pass",
   "reasons": [],
   "warnings": [],

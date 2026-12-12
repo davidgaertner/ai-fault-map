@@ -117,11 +117,18 @@
 <description>Montréal, QC. Intruder reached a pre-production environment of Bell's Maximo circuit-ordering system on 17 Nov and took some enterprise customer data. Bell says it contained the incident and customer services were not affected. First AI claim: Bell Canada — "agentic threat actor"</description>
 </item>
 <item>
+<title>Barracuda breached through a forgotten vendor key</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-barracuda-2026-11</link>
+<guid isPermaLink="false">us-barracuda-2026-11</guid>
+<pubDate>Wed, 11 Nov 2026 11:00:00 +0000</pubDate>
+<description>Campbell, CA. Using a cloud access key Barracuda had given an AI vendor and never retired, an intruder reached about 10 cloud accounts in roughly 44 hours (1 to 2 November), read stored secrets, pulled build-system secrets from source repositories and harvested server credentials. Barracuda contained it on 4 November and asked customers of Managed XDR Cloud and Monitored Endpoint whose integration credentials may have been exposed to revoke and recreate them. First AI claim: Arve Kjoelen, Barracuda CISO — "ARTEX is an open-source, AI-driven penetration-testing framework released in July 2026 ... Because many groups use ARTEX, the match tells us how the attacker operated, not who it was."</description>
+</item>
+<item>
 <title>$129M deepfake CEO fraud charged; hospitals among victims</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-deepfake-ceo-2026-11</link>
 <guid isPermaLink="false">us-deepfake-ceo-2026-11</guid>
-<pubDate>Mon, 09 Nov 2026 11:00:00 +0000</pubDate>
-<description>New York, NY (where charged). Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined. First AI claim: Help Net Security</description>
+<pubDate>Fri, 06 Nov 2026 11:00:00 +0000</pubDate>
+<description>New York, NY (where charged). Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined. First AI claim: US Attorney's Office, Southern District of New York (describing the indictment) — "would use SI to mimic the CEO's voice and/or image in calls with the employee"</description>
 </item>
 <item>
 <title>ConnectWise shuts cloud backup after state-linked AI-driven attack</title>

@@ -609,10 +609,13 @@
     "https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/": "https://web.archive.org/web/20261209052037/https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/",
     "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia",
     "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html": "https://web.archive.org/web/20261211183220/https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html",
-    "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261211183954/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239",
-    "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212002118/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
+    "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261212150054/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239",
+    "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212150120/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
    },
-   "attribution_id": "gc-ocio-2026-11"
+   "attribution_id": "gc-ocio-2026-11",
+   "ai_role": "execution",
+   "evidence": "not_disclosed",
+   "role_note": "The government says the intruders used AI-enabled tools that \"link, automate and repeat multiple stages of an attack\"; it has not said which stages."
   },
   {
    "id": "ca-interac-2026-11",
@@ -859,11 +862,18 @@
    "lat": 40.7143,
    "lng": -74.0021,
    "kind": "tool",
-   "first_reported": "2026-11-09",
+   "first_reported": "2026-11-06",
    "last_update": "2026-11-09",
    "resolved": false,
    "disruption": "Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined.",
    "sources": [
+    {
+     "outlet": "US Attorney's Office, Southern District of New York",
+     "title": "Three Foreign Nationals Arrested And Charged With Scheme To Use Super Intelligence To Defraud Companies Of $129 Million",
+     "url": "https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud",
+     "date": "2026-11-06",
+     "type": "government"
+    },
     {
      "outlet": "Help Net Security",
      "title": "Trio accused of using deepfake CEOs and bogus lawyers to scam businesses out of $129 million",
@@ -892,13 +902,14 @@
    "short": "Deepfake CEO fraud victims",
    "archives": {
     "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/": "https://web.archive.org/web/20261110011701/https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
-    "https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme": "https://web.archive.org/web/20261107221914/https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme"
+    "https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme": "https://web.archive.org/web/20261107221914/https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme",
+    "https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud": "https://web.archive.org/web/20261129054506/https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud"
    },
    "attribution_id": "deepfake-ceo-2026-11",
    "ai_role": "content",
    "evidence": "not_disclosed",
-   "role_note": "Prosecutors allege AI was used to mimic executives' voices or images on calls.",
-   "evidence_note": "Described in an indictment; the evidence itself is not public."
+   "role_note": "Prosecutors allege the defendants used \"SI\" (super intelligence) \"to impersonate the voices and/or images of corporate executives\" on calls with employees.",
+   "evidence_note": "Described in the prosecutors' release; the indictment is not linked there and the evidence is not public."
   },
   {
    "id": "us-huggingface-2026-07",
@@ -965,13 +976,61 @@
     "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/": "https://web.archive.org/web/20261206224323/https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
     "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing": "https://web.archive.org/web/20261119223945/https://www.bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing/",
     "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780",
-    "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/": "https://web.archive.org/web/20261212151348/https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/?sidebar=b"
+    "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/": "https://web.archive.org/web/20261212151339/https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/"
    },
    "attribution_id": "huggingface-2026-07",
    "ai_role": "execution",
    "evidence": "provider_records",
    "role_note": "OpenAI says its own models carried out the intrusion.",
    "evidence_note": "OpenAI cites its own logs and investigation; it has published a summary, not the logs."
+  },
+  {
+   "id": "us-barracuda-2026-11",
+   "title": "Barracuda breached through a forgotten vendor key",
+   "victim": "Barracuda Networks",
+   "sector": "Technology: security software",
+   "country": "US",
+   "region": "CA",
+   "place": "Campbell, CA",
+   "lat": 37.2872,
+   "lng": -121.95,
+   "kind": "tool",
+   "first_reported": "2026-11-11",
+   "last_update": "2026-11-16",
+   "resolved": false,
+   "disruption": "Using a cloud access key Barracuda had given an AI vendor and never retired, an intruder reached about 10 cloud accounts in roughly 44 hours (1 to 2 November), read stored secrets, pulled build-system secrets from source repositories and harvested server credentials. Barracuda contained it on 4 November and asked customers of Managed XDR Cloud and Monitored Endpoint whose integration credentials may have been exposed to revoke and recreate them.",
+   "sources": [
+    {
+     "outlet": "Barracuda",
+     "title": "Forty-four hours: Anatomy of a machine-speed intrusion",
+     "url": "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
+     "date": "2026-11-11",
+     "type": "victim"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
+     "date": "2026-11-16",
+     "type": "news"
+    }
+   ],
+   "note": "Barracuda says the match to ARTEX shows how the attacker worked, not who it was.",
+   "unchecked": [
+    "Marker placed at Barracuda's Campbell, CA headquarters; the post does not say where the affected systems sit."
+   ],
+   "sectors": [
+    "other"
+   ],
+   "reach": "national",
+   "attribution_id": "barracuda-2026-11",
+   "ai_role": "execution",
+   "evidence": "attack_records",
+   "evidence_note": "Probe names, resource labels, order of work and hunting routines found in Barracuda's logs matched ARTEX.",
+   "archives": {
+    "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion": "https://web.archive.org/web/20261212151420/https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
+    "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/": "https://web.archive.org/web/20261212151910/https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
+   }
   },
   {
    "id": "us-connectwise-2026-10",
@@ -1333,8 +1392,27 @@
   },
   "deepfake-ceo-2026-11": {
    "status": "open",
-   "status_note": "The indictment itself has not been read; prosecutors' quoted words do not mention AI.",
+   "status_note": "The allegation comes from prosecutors; the indictment and its evidence are not public, and nothing has been proven in court.",
    "statements": [
+    {
+     "statement_id": "df-doj",
+     "date": "2026-11-06",
+     "claimant": "US Attorney's Office, Southern District of New York (describing the indictment)",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "US Department of Justice press release",
+     "pub_type": "statement",
+     "wording": "would use SI to mimic the CEO's voice and/or image in calls with the employee",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "the grand jury indictment (not published with the release)",
+     "hedged": false,
+     "url": "https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud",
+     "level": "confirmed",
+     "note": "An allegation; the defendants are presumed innocent. The release says \"super intelligence\" (SI) throughout and never \"AI\"; news coverage reports it as AI. US Attorney Jamie McDonald: \"abused groundbreaking super intelligence technology to impersonate real people\"."
+    },
     {
      "statement_id": "df-1",
      "date": "2026-11-09",
@@ -1345,8 +1423,8 @@
      "pub_type": "article_body",
      "wording": "",
      "lang": "en",
-     "relation_to_prior": "first",
-     "prior": null,
+     "relation_to_prior": "paraphrases",
+     "prior": "df-doj",
      "strength_change": "same",
      "basis_disclosed": "describes the indictment",
      "hedged": false,
@@ -1360,12 +1438,12 @@
      "claimant": "FBI Assistant Director in Charge James C. Barnacle, Jr.",
      "claimant_role": "government",
      "claimant_disclosure": "named",
-     "publication": "Help Net Security (quoting the FBI)",
+     "publication": "Help Net Security (quoting the FBI statement in the release)",
      "pub_type": "statement",
      "wording": "demonstrates how the use of advanced technology can be exploited to commit large scale fraud",
      "lang": "en",
-     "relation_to_prior": "unclear",
-     "prior": "df-1",
+     "relation_to_prior": "quotes",
+     "prior": "df-doj",
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": false,
