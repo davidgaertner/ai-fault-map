@@ -919,6 +919,96 @@
     "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780"
    },
    "attribution_id": "huggingface-2026-07"
+  },
+  {
+   "id": "us-barracuda-2026-11",
+   "title": "Barracuda breached through a forgotten vendor key",
+   "victim": "Barracuda Networks",
+   "sector": "Technology: security software",
+   "country": "US",
+   "region": "CA",
+   "place": "Campbell, CA",
+   "lat": 37.2872,
+   "lng": -121.95,
+   "kind": "tool",
+   "first_reported": "2026-11-11",
+   "last_update": "2026-11-16",
+   "resolved": false,
+   "disruption": "Using a cloud access key Barracuda had given an AI vendor and never retired, an intruder reached about 10 cloud accounts in roughly 44 hours (1 to 2 November), read stored secrets, pulled build-system secrets from source repositories and harvested server credentials. Barracuda contained it on 4 November and asked customers of Managed XDR Cloud and Monitored Endpoint whose integration credentials may have been exposed to revoke and recreate them.",
+   "sources": [
+    {
+     "outlet": "Barracuda",
+     "title": "Forty-four hours: Anatomy of a machine-speed intrusion",
+     "url": "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
+     "date": "2026-11-11",
+     "type": "victim"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
+     "date": "2026-11-16",
+     "type": "news"
+    }
+   ],
+   "note": "Barracuda says the match to ARTEX shows how the attacker worked, not who it was.",
+   "unchecked": [
+    "Marker placed at Barracuda's Campbell, CA headquarters; the post does not say where the affected systems sit."
+   ],
+   "sectors": [
+    "other"
+   ],
+   "reach": "national",
+   "attribution_id": "barracuda-2026-11"
+  },
+  {
+   "id": "us-connectwise-2026-10",
+   "title": "ConnectWise shuts cloud backup after state-linked AI-driven attack",
+   "victim": "ConnectWise",
+   "sector": "Technology: IT management software",
+   "country": "US",
+   "region": "FL",
+   "place": "Tampa, FL",
+   "lat": 27.9506,
+   "lng": -82.4572,
+   "kind": "tool",
+   "first_reported": "2026-10-20",
+   "last_update": "2026-10-21",
+   "resolved": false,
+   "disruption": "ConnectWise switched off its Cloud Backup service on 17 October and took its SaaS Security and Cloud Management services offline hours later. Stolen credentials for ConnectWise cloud apps were used to sign in to customers' Microsoft 365 tenants; Huntress counted over 300 successful sign-ins among nearly 1,000 tenants by 19 October. Phased restoration began 21 October.",
+   "sources": [
+    {
+     "outlet": "ITPro",
+     "title": "ConnectWise breach: Cloud services disruption continues three days after initial intrusion detected",
+     "url": "https://www.itpro.com/security/connectwise-breach-cloud-services-disruption-continues-three-days-after-initial-intrusion-detected",
+     "date": "2026-10-20",
+     "type": "news"
+    },
+    {
+     "outlet": "Microsoft Threat Intelligence",
+     "title": "AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+     "date": "2026-10-21",
+     "type": "security-firm"
+    },
+    {
+     "outlet": "CyberScoop",
+     "title": "Microsoft pins ConnectWise supply-chain attack to China-state aligned threat group",
+     "url": "https://www.cyberscoop.com/microsoft-attributes-connectwise-supply-chain-attack-china-storm-0940/",
+     "date": "2026-10-21",
+     "type": "news"
+    }
+   ],
+   "note": "ConnectWise sells remote IT tools to managed service providers, so the harm reaches their clients. ConnectWise itself has not said AI was used.",
+   "unchecked": [
+    "Marker placed at ConnectWise's Tampa, FL headquarters.",
+    "How many affected customers are in Canada or the US is not stated."
+   ],
+   "sectors": [
+    "other"
+   ],
+   "reach": "national",
+   "attribution_id": "connectwise-2026-10"
   }
  ],
  "excluded": [
@@ -1403,6 +1493,55 @@
      "url": "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
      "level": "suspected",
      "note": "The wire's own wording, with no source named; no state official is quoted naming AI."
+    }
+   ]
+  },
+  "barracuda-2026-11": {
+   "status": "open",
+   "status_note": "Barracuda names the tool, not the attacker.",
+   "statements": [
+    {
+     "statement_id": "bar-1",
+     "date": "2026-11-11",
+     "claimant": "Arve Kjoelen, Barracuda CISO",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "Barracuda blog",
+     "pub_type": "statement",
+     "wording": "ARTEX is an open-source, AI-driven penetration-testing framework released in July 2026 ... Because many groups use ARTEX, the match tells us how the attacker operated, not who it was.",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "The attacker's probe names, machine-style resource labels, order of work and credential- and wallet-hunting routines matched ARTEX.",
+     "hedged": false,
+     "url": "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
+     "level": "confirmed"
+    }
+   ]
+  },
+  "connectwise-2026-10": {
+   "status": "open",
+   "status_note": "The AI link comes from Microsoft; ConnectWise has not named AI.",
+   "statements": [
+    {
+     "statement_id": "cw-1",
+     "date": "2026-10-21",
+     "claimant": "Microsoft Threat Intelligence",
+     "claimant_role": "security_vendor",
+     "claimant_disclosure": "named",
+     "publication": "Microsoft Security blog",
+     "pub_type": "report",
+     "wording": "used the agentic AI penetration testing framework ARTEX to automate attacks",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "same",
+     "basis_disclosed": "Sign-in and Graph API logs and password-spray telemetry tied to Storm-0940 infrastructure; Microsoft assesses Storm-0940 was behind the ConnectWise compromise.",
+     "hedged": false,
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+     "level": "reported",
+     "note": "Microsoft names the actor as Storm-0940, a China-state aligned group."
     }
    ]
   }
