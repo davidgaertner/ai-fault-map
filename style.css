@@ -165,3 +165,26 @@ summary{cursor:pointer;font-size:13px;font-weight:600}
 .natlab::before{display:none}
 .tray.pulse .trayrow{outline:2px solid var(--ink)}
 @media (max-width:820px){.mapnote{font-size:12.5px;padding:6px 9px;bottom:58px}.chip{min-width:0}}
+.asof{background:#1b1f24;color:#fff;padding:8px 20px;font-size:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.asof[hidden]{display:none}
+.asof button{font:inherit;font-size:13px;background:#fff;color:#1b1f24;border:0;border-radius:3px;padding:4px 10px;cursor:pointer}
+.greyed{color:#6b7280}
+.pastnote,.st.past{font-size:13px;color:#6b7280;font-style:italic}
+.mtabs{display:none}
+.onmap{display:none}
+@media (max-width:820px){
+  .mtabs{display:flex;position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid var(--line);padding:6px 12px;gap:0}
+  .mtabs button{flex:1;font:inherit;font-size:15px;padding:9px 0;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+  .mtabs button:first-child{border-radius:4px 0 0 4px}
+  .mtabs button:last-child{border-radius:0 4px 4px 0;border-left:0}
+  .mtabs button.on{background:var(--ink);color:#fff}
+  body.m-map .panel{display:none}
+  body:not(.m-map) .mapwrap{display:none}
+  body.m-map .mapwrap{height:calc(100vh - 60px);height:calc(100dvh - 60px);min-height:0}
+  .onmap{display:inline-block;font:inherit;font-size:14px;margin:0 0 8px;padding:6px 10px;border:1px solid var(--ink);background:#fff;border-radius:3px;cursor:pointer}
+  .detail .close{position:sticky;top:56px;z-index:5}
+}
+.dtools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px}
+.copylink{font:inherit;font-size:13px;padding:4px 10px;border:1px solid var(--ink);background:#fff;border-radius:3px;cursor:pointer}
+.copied{font-size:12.5px;color:var(--muted);word-break:break-all}
+@media (max-width:820px){.onmap{margin:0}}

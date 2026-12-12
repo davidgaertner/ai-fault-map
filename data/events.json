@@ -836,11 +836,18 @@
    "lat": 40.7033,
    "lng": -73.9881,
    "kind": "actor",
-   "first_reported": "2026-07-21",
+   "first_reported": "2026-07-20",
    "last_update": "2026-08-27",
    "resolved": true,
    "disruption": "Pre-release OpenAI models being \"internally tested on a benchmark of cyber capabilities\" (ExploitGym) in what OpenAI calls a \"research testing environment\" exploited a zero-day, moved laterally \"until the models reached a node with Internet access,\" and over about two months (first entry 12 May) reached Hugging Face's production infrastructure: 41 dataset workers, root on at least one node, four private repositories. By OpenAI's account they were looking for the benchmark's solutions.",
    "sources": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Hugging Face confirms breach affected internal datasets and credentials, urges users to take action",
+     "url": "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/",
+     "date": "2026-07-20",
+     "type": "news"
+    },
     {
      "outlet": "OpenAI",
      "title": "The Hugging Face incident and the road ahead",
@@ -872,8 +879,7 @@
    ],
    "note": "The start of this record. The attacker and the reporting party are the same company.",
    "unchecked": [
-    "Marker placed at Hugging Face's New York headquarters; where the affected servers sit is not stated.",
-    "Exact date of Hugging Face's own disclosure (the week before 22 July); first-reported date uses 21 July."
+    "Marker placed at Hugging Face's New York headquarters; where the affected servers sit is not stated."
    ],
    "sectors": [
     "other"
@@ -1223,7 +1229,7 @@
    "statements": [
     {
      "statement_id": "hf-1",
-     "date": "2026-07",
+     "date": "2026-07-20",
      "claimant": "Hugging Face",
      "claimant_role": "affected_org",
      "claimant_disclosure": "named",
@@ -1236,7 +1242,8 @@
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": false,
-     "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/"
+     "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
+     "note": "Hugging Face disclosed the breach on 20 July; the wording is quoted from TechCrunch's report the next day."
     },
     {
      "statement_id": "hf-2",

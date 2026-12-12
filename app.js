@@ -108,7 +108,7 @@
     t.innerHTML=h; t.hidden=!h;
     natCounts={CA:(view==='US'?0:tray.CA.length),US:(view==='CA'?0:tray.US.length)}; paintNat();
     var pinned=list.length-tray.CA.length-tray.US.length, nat=natCounts.CA+natCounts.US, note=document.getElementById('mapnote');
-    if(!list.length){ note.textContent='No entries were public by this date.'; note.hidden=false; }
+    if(!list.length){ note.textContent='No entries were public yet on '+fmtD(ref==null?today():ref)+'.'; note.hidden=false; }
     else if(!pinned && nat){
       var where=view==='CA'?'Canadian ':view==='US'?'US ':'';
       note.textContent=(nat===1?'The one '+where+'entry here is nationwide':'All '+nat+' '+where+'entries here are nationwide')+', so nothing is pinned to one place. '+(nat===1?'It is':'They are')+' in the cards above, and the shading marks the whole country.';
@@ -153,33 +153,59 @@
     }).join('')+'</ol>';
   }
 
+  var current=null;
+  var PHONE=window.matchMedia('(max-width:820px)');
+  function setMode(m){
+    document.body.classList.toggle('m-map',m==='map');
+    document.querySelectorAll('#mtabs button').forEach(function(b){var on=b.getAttribute('data-m')===m;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+    if(m==='map') setTimeout(function(){map.invalidateSize();},50);
+  }
+  document.querySelectorAll('#mtabs button').forEach(function(b){b.addEventListener('click',function(){setMode(b.getAttribute('data-m'));window.scrollTo(0,0);});});
   function open(e, pan){
     if(!e) return;
+    current=e;
+    var past=ref!=null, cut=function(s){return !past||!s||day(s)<=ref;};
     var d=document.getElementById('detail'), a=ATTR[e.attribution_id]||{}, w=wave(e), ck=CHECKS[e.id];
     var h='<button class="close" type="button">Back to the list</button>';
-    h+='<h2>'+esc(e.title)+'</h2>';
+    h+='<h2 id="dtitle" tabindex="-1">'+(past?'Breach at '+esc(e.victim)+' <span class="pastnote">(today\'s headline hidden)</span>':esc(e.title))+'</h2>';
     h+='<p class="meta">'+(e.reach==='national'?'Nationwide · headquartered in ':REACH_LABEL[e.reach]+' · ')+esc(e.place)+' · '+(e.sectors||[]).map(function(k){return SECTORS[k]||k;}).join(', ')+'<br>'+
-       KIND_LABEL[e.kind]+' · '+STATE_LABEL[e._state]+' · first reported '+fmt(e.first_reported)+(e.last_update&&e.last_update!==e.first_reported?', last update '+fmt(e.last_update):'')+'</p>';
+       KIND_LABEL[e.kind]+' · '+STATE_LABEL[e._state]+' · first reported '+fmt(e.first_reported)+(past?lastBy(e):(e.last_update&&e.last_update!==e.first_reported?', last update '+fmt(e.last_update):''))+'</p>';
     h+='<div class="lead"><span class="ll2">'+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>';
     if(w.length>1) h+='<p class="cnt">'+w.length+' affected systems · 1 shared AI attribution</p>';
-    h+='<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(a.status_note||'')+'</p></div>';
+    h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
+             : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(a.status_note||'')+'</p></div>';
     h+='<h3>Who said what, in order</h3>'+trailHTML(e,false);
-    h+='<h3>What was disrupted</h3><p><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>';
+    h+='<h3>What was disrupted</h3>'+(past?'<p class="pastnote">As described today, including details made public after '+fmtD(ref)+'.</p>':'')+'<p'+(past?' class="greyed"':'')+'><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>';
     if(e.note) h+='<div class="note"><b>Our note.</b> '+esc(e.note)+'</div>';
     if(e.unchecked&&e.unchecked.length) h+='<p class="flag">Unchecked: '+e.unchecked.map(esc).join(' ')+'</p>';
-    if(ck&&ck.summary) h+='<p class="checks">Automatic checks, '+fmt(ck.checked)+': '+esc(ck.summary)+'</p>';
-    h+='<h3>Sources</h3><ol class="srcs">'+(e.sources||[]).map(function(s){
+    if(ck&&ck.summary&&!past) h+='<p class="checks">Automatic checks, '+fmt(ck.checked)+': '+esc(ck.summary)+'</p>';
+    var srcs=(e.sources||[]).filter(function(s){return cut(s.date);}), later=(e.sources||[]).length-srcs.length;
+    h+='<h3>Sources</h3><ol class="srcs">'+srcs.map(function(s){
       var arch=(e.archives||{})[s.url];
       return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>, '+esc(s.outlet)+(s.date?', '+fmt(s.date):'')+(s.lang==='fr'?' (in French)':'')+(s.paywalled?' (paywalled)':'')+(s.type==='security-firm'?' (security firm)':'')+
         ' · '+(arch?'<a href="'+esc(arch)+'" target="_blank" rel="noopener">source archived</a>':'<span class="flag">no archived copy yet</span>')+'</li>';
-    }).join('')+'</ol>';
+    }).join('')+'</ol>'+(later?'<p class="pastnote">'+later+' later '+(later===1?'source':'sources')+' hidden.</p>':'');
     h+='<p class="method">Link to this entry: <a href="#'+esc(e.id)+'">#'+esc(e.id)+'</a></p>';
     h+='<p class="method">Something wrong or out of date? '+(CORRECTION_FORM?'<a href="'+esc(CORRECTION_FORM)+'" target="_blank" rel="noopener">Send a correction</a> (no account needed; mention #'+esc(e.id)+'), or ':'')+'<a href="'+ISSUES+'?title='+encodeURIComponent('Correction: '+e.id)+'" target="_blank" rel="noopener">'+(CORRECTION_FORM?'open a GitHub issue':'Open a GitHub issue')+'</a>.</p>';
-    d.innerHTML=h; d.hidden=false; document.getElementById('overview').hidden=true;
-    d.querySelector('.close').onclick=function(){d.hidden=true;document.getElementById('overview').hidden=false;history.replaceState(null,'',location.pathname+location.search);};
+    h=h.replace('</h2>','</h2><div class="dtools"><button type="button" class="copylink">Copy link</button>'+(e.reach!=='national'?'<button type="button" class="onmap">Show on the map</button>':'')+'<span class="copied" role="status"></span></div>');
+    d.innerHTML=h; d.hidden=false;
+    if(location.hash!=='#'+e.id) history.replaceState(null,'','#'+e.id);
+    d.querySelector('.copylink').onclick=function(){
+      var url=location.origin+location.pathname+'#'+e.id, msg=d.querySelector('.copied');
+      var done=function(){msg.textContent='Link copied';setTimeout(function(){msg.textContent='';},2000);};
+      if(navigator.clipboard&&window.isSecureContext) navigator.clipboard.writeText(url).then(done,function(){msg.textContent=url;});
+      else msg.textContent=url;
+    };
+    var om=d.querySelector('.onmap'); if(om) om.onclick=function(){ if(view!=='ALL'&&e.country!==view) setView('ALL'); setMode('map'); window.scrollTo(0,0); setTimeout(function(){map.setView([e.lat,e.lng],8,{animate:false});},80); }; document.getElementById('overview').hidden=true;
+    d.querySelector('.close').onclick=function(){current=null;d.hidden=true;document.getElementById('overview').hidden=false;history.replaceState(null,'',location.pathname+location.search);};
     document.getElementById('panel').scrollTop=0;
+    if(PHONE.matches){ setMode('list'); var hd=document.getElementById('dtitle'), bar=document.getElementById('mtabs');
+      window.scrollTo(0, hd.getBoundingClientRect().top+window.scrollY-(bar?bar.offsetHeight:0)-8); hd.focus({preventScroll:true}); }
     if(pan && e.reach!=='national'){ if(view!=='ALL'&&e.country!==view) setView('ALL'); map.setView([e.lat,e.lng],8,{animate:false}); }
   }
+
+  function fmtD(ms){return fmt(new Date(ms).toISOString().slice(0,10));}
+  function lastBy(e){var ss=stmts(e); var l=ss.length?ss[ss.length-1].date:e.first_reported; return ', latest public statement by then '+fmt(l);}
 
   function counts(list){
     var attrIds={}; list.forEach(function(e){ if(stmts(e).length) attrIds[e.attribution_id]=1; });
@@ -234,13 +260,16 @@
   function setDay(v){
     v=+v; slider.value=v; ref = v>=SPAN ? null : START+v*DAY;
     dlab.textContent=(ref==null?'Public as of today, ':'Public by ')+fmt(new Date(ref==null?today():ref).toISOString().slice(0,10));
-    if(all.length){ render(); featured(); }
+    var ban=document.getElementById('asof');
+    if(ref==null) ban.hidden=true; else { ban.hidden=false; document.getElementById('asof-d').textContent=fmtD(ref); }
+    if(all.length){ render(); featured(); var d=document.getElementById('detail'); if(current&&!d.hidden){ if(visible(current)) open(current); else d.querySelector('.close').click(); } }
   }
   function stop(){if(timer){clearInterval(timer);timer=null;playBtn.textContent='Play';}}
+  document.getElementById('asof-back').addEventListener('click',function(){stop();setDay(SPAN);});
   slider.addEventListener('input',function(){stop();setDay(slider.value);});
   playBtn.addEventListener('click',function(){
     if(timer){stop();return;}
-    if(+slider.value>=SPAN) setDay(0);
+    if(+slider.value>=SPAN){ var f=Math.min.apply(null,shown().map(function(e){return day(e.first_reported);})); setDay(isFinite(f)?Math.max(0,Math.round((f-START)/DAY)):0); }
     playBtn.textContent='Pause';
     timer=setInterval(function(){var v=Math.min(SPAN,+slider.value+2); setDay(v); if(v>=SPAN) stop();},120);
   });
