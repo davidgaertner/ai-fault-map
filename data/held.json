@@ -2,6 +2,15 @@
  "updated": "2026-12-12",
  "held": [
   {
+   "id": "ca-gc-2026-11",
+   "title": "Federal government networks breached; services may go offline",
+   "date": "2026-12-12",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "source unavailable for archiving: https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
+   ]
+  },
+  {
    "id": "ca-interac-2026-11",
    "title": "Interac admin tools accessed \"using AI-assisted methods\"",
    "date": "2026-12-12",

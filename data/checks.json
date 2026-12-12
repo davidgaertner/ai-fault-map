@@ -1,6 +1,6 @@
 {
  "us-ui-ks-2026-12": {
-  "hash": "9e1272880bcb1c84",
+  "hash": "ee61fa1f06dd44f7",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -13,7 +13,7 @@
   "checked": "2026-12-12"
  },
  "us-ui-md-2026-12": {
-  "hash": "37f34621d61e61cb",
+  "hash": "d5bd65bc656dae99",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -26,7 +26,7 @@
   "checked": "2026-12-12"
  },
  "us-ui-mo-2026-12": {
-  "hash": "e5235dd313ccae77",
+  "hash": "4dfff691bfcdd288",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -39,7 +39,7 @@
   "checked": "2026-12-12"
  },
  "us-ui-nj-2026-12": {
-  "hash": "e16bbd767ab2ef11",
+  "hash": "c1a24c268da6040b",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -52,7 +52,7 @@
   "checked": "2026-12-12"
  },
  "us-ui-pa-2026-12": {
-  "hash": "6245ff0f90880a92",
+  "hash": "3896bbaa463279c7",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -65,7 +65,7 @@
   "checked": "2026-12-12"
  },
  "us-ui-sd-2026-12": {
-  "hash": "a60748b9343287ef",
+  "hash": "7677b481a9f386ec",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -78,7 +78,7 @@
   "checked": "2026-12-12"
  },
  "us-ui-ut-2026-12": {
-  "hash": "bc05814c8891a5ed",
+  "hash": "c1f363a6290feef9",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -91,7 +91,7 @@
   "checked": "2026-12-12"
  },
  "us-ui-wi-2026-12": {
-  "hash": "b83c1640b5360b3f",
+  "hash": "19fcf1ff3d7b5fa0",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -104,7 +104,7 @@
   "checked": "2026-12-12"
  },
  "us-ui-tx-2026-12": {
-  "hash": "ac195dc64026b986",
+  "hash": "2f8c236bbba01632",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -118,7 +118,7 @@
   "checked": "2026-12-12"
  },
  "us-ui-sc-2026-12": {
-  "hash": "ecac384bd26f26a4",
+  "hash": "7a8de8494275e1cf",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -131,24 +131,25 @@
   "checked": "2026-12-12"
  },
  "ca-gc-2026-11": {
-  "hash": "db8c844039ff48e4",
-  "status": "pass",
-  "reasons": [],
+  "hash": "dfa9d7672fc92d08",
+  "status": "fail",
+  "reasons": [
+   "source unavailable for archiving: https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
+  ],
   "warnings": [],
-  "summary": "quotes matched 3 of 3 · sources archived 7 of 7",
+  "summary": "quotes matched 3 of 3 · sources archived 6 of 7 · 1 source unavailable",
   "archives": {
    "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx": "https://web.archive.org/web/20261211183150/https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx",
    "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/": "https://web.archive.org/web/20261210162840/https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
    "https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/": "https://web.archive.org/web/20261209052037/https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/",
    "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia",
    "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html": "https://web.archive.org/web/20261211183220/https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html",
-   "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261211183954/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239",
-   "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212002118/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php"
+   "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261212150054/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239"
   },
   "checked": "2026-12-12"
  },
  "ca-interac-2026-11": {
-  "hash": "057fbd8f2a1c3bd4",
+  "hash": "bd64c16c7caa401f",
   "status": "fail",
   "reasons": [
    "source unavailable for archiving: https://www.ledevoir.com/economie/techno/1030745/interac-signale-cyberattaque-orchestree-intelligence-artificielle"
@@ -158,12 +159,12 @@
   "archives": {
    "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/": "https://web.archive.org/web/20261211183626/https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/",
    "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/": "https://web.archive.org/web/20261212145434/https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
-   "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx": "https://web.archive.org/web/20261211184329/https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx"
+   "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx": "https://web.archive.org/web/20261212150700/https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx"
   },
   "checked": "2026-12-12"
  },
  "ca-bell-2026-11": {
-  "hash": "4302067da50dbdd7",
+  "hash": "f962caf4a39c8a06",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -175,7 +176,7 @@
   "checked": "2026-12-12"
  },
  "us-aba-2026-11": {
-  "hash": "91836a1f577169f2",
+  "hash": "de5ced0ba7817852",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -186,7 +187,7 @@
   "checked": "2026-12-12"
  },
  "us-texasbar-2026-11": {
-  "hash": "46d731405a2489b1",
+  "hash": "9530142f2751f081",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -197,7 +198,7 @@
   "checked": "2026-12-12"
  },
  "us-fortra-2026-11": {
-  "hash": "bb08940645424d99",
+  "hash": "187477a58731ba11",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -209,7 +210,7 @@
   "checked": "2026-12-12"
  },
  "us-deepfake-ceo-2026-11": {
-  "hash": "7fb647f7eec97d13",
+  "hash": "b7c819879af4f719",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -221,7 +222,7 @@
   "checked": "2026-12-12"
  },
  "us-huggingface-2026-07": {
-  "hash": "af229725edb0aba0",
+  "hash": "fe437a82fd57d931",
   "status": "pass",
   "reasons": [],
   "warnings": [],
@@ -231,7 +232,34 @@
    "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/": "https://web.archive.org/web/20261206224323/https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
    "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing": "https://web.archive.org/web/20261119223945/https://www.bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing/",
    "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780",
-   "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/": "https://web.archive.org/web/20261208000353/https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/"
+   "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/": "https://web.archive.org/web/20261212151348/https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/?sidebar=b"
+  },
+  "checked": "2026-12-12"
+ },
+ "us-barracuda-2026-11": {
+  "hash": "2b0184e75856cba1",
+  "status": "fail",
+  "reasons": [
+   "statement bar-1: quote not matched at https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion (HTTP 200)"
+  ],
+  "warnings": [],
+  "summary": "quotes matched 0 of 1 · sources archived 2 of 2",
+  "archives": {
+   "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion": "https://web.archive.org/web/20261212151420/https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
+   "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/": "https://web.archive.org/web/20261212151910/https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
+  },
+  "checked": "2026-12-12"
+ },
+ "us-connectwise-2026-10": {
+  "hash": "1ec26053df8ed633",
+  "status": "pass",
+  "reasons": [],
+  "warnings": [],
+  "summary": "quotes matched 1 of 1 · sources archived 3 of 3",
+  "archives": {
+   "https://www.itpro.com/security/connectwise-breach-cloud-services-disruption-continues-three-days-after-initial-intrusion-detected": "https://web.archive.org/web/20261212152155/https://www.itpro.com/security/connectwise-breach-cloud-services-disruption-continues-three-days-after-initial-intrusion-detected",
+   "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/": "https://web.archive.org/web/20261204124220/https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+   "https://www.cyberscoop.com/microsoft-attributes-connectwise-supply-chain-attack-china-storm-0940/": "https://web.archive.org/web/20261201002931/https://cyberscoop.com/microsoft-attributes-connectwise-supply-chain-attack-china-storm-0940/"
   },
   "checked": "2026-12-12"
  },
