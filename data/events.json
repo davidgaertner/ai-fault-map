@@ -580,6 +580,13 @@
    "disruption": "Unauthorized access, detected 23 Nov and contained within 24 hours, to non-critical administrative reporting tools used by some financial institutions. Contact details of fewer than 3,600 customers and fewer than 4,300 employees exposed, plus a limited number of payment card numbers that Interac says were not linked to names. Debit and e-Transfer services were not affected.",
    "sources": [
     {
+     "outlet": "Interac",
+     "title": "Interac statement on data security incident: payment and verification services not affected",
+     "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
+     "date": "2026-12-05",
+     "type": "victim"
+    },
+    {
      "outlet": "Insurance Business",
      "title": "Staples Canada hit twice in weeks as cyberattacks pile up across Canada",
      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx",
@@ -1007,16 +1014,16 @@
      "claimant": "Interac Corp.",
      "claimant_role": "affected_org",
      "claimant_disclosure": "named",
-     "publication": "Insurance Business (quoting Interac)",
+     "publication": "Interac (statement)",
      "pub_type": "statement",
-     "wording": "using AI-assisted methods",
+     "wording": "An unauthorized party, using AI-assisted methods, gained access to non-critical administrative reporting tools.",
      "lang": "en",
      "relation_to_prior": "first",
      "prior": null,
      "strength_change": "same",
      "basis_disclosed": "none disclosed",
      "hedged": false,
-     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/staples-canada-hit-twice-in-weeks-as-cyberattacks-pile-up-across-canada-600475.aspx",
+     "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
      "level": "confirmed"
     },
     {
