@@ -196,7 +196,7 @@ def check_entry(e):
         a = wayback_latest(u) or wayback_save(u)
         if a: arch[u] = a
         else:
-            unavailable.append(u); reasons.append(f"source unavailable for archiving: {u}")
+            unavailable.append(u); warnings.append(f"source unavailable for archiving: {u}")
         time.sleep(3)
     e["archives"] = arch
     summary = f"quotes matched {matched} of {len(cl)} · sources archived {sum(1 for u in urls if u in arch)} of {len(urls)}" + (f" · {len(unavailable)} source unavailable" if unavailable else "")
