@@ -8,7 +8,7 @@
   var PROV = {AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
   var STATES = {AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
   var SECTORS = {health:'Hospitals and health',government:'Cities and governments',schools:'Schools',banks:'Banks and payments',telecom:'Telecom',retail:'Retail',other:'Other'};
-  var KIND_LABEL = {tool:'AI as the tool',actor:'AI as the actor',unspecified:'AI named, role not explained'};
+  var KIND_LABEL = {tool:'AI as the tool',actor:'AI as the actor',target:'AI as the target',unspecified:'AI named, role not explained'};
   var STATE_LABEL = {'new':'New','ongoing':'Ongoing','resolved':'Resolved','quiet':'No public update in 90 days'};
   var REACH_LABEL = {local:'Local',regional:'Province or state',national:'Nationwide'};
   var ROLE_LABEL = {government:'Government statement',affected_org:'Affected organization',ai_developer:'AI developer',security_vendor:'Security source',investigator:'Investigator',news_outlet:'News outlet',wire:'Wire service',court:'Court filing',unknown:'Unattributed'};
@@ -103,7 +103,7 @@
   var mk=function(k,s){return '<span class="fm mini '+k+' s-'+s+'"><i></i></span>';};
   var keyCtl=L.control({position:'bottomright'});
   keyCtl.onAdd=function(){var d=L.DomUtil.create('details','mapkey');d.open=!window.matchMedia('(max-width:820px)').matches;
-    d.innerHTML='<summary>Key</summary><div class="kg"><span>'+mk('tool c-confirmed','ongoing')+'Confirmed</span><span>'+mk('tool c-reported','ongoing')+'Reported</span><span>'+mk('tool c-suspected','ongoing')+'Suspected</span></div><div class="kg"><span>'+mk('tool','ongoing')+'AI as the tool</span><span>'+mk('actor','ongoing')+'AI as the actor</span><span>'+mk('unspecified','ongoing')+'AI named, role not explained</span></div>'+
+    d.innerHTML='<summary>Key</summary><div class="kg"><span>'+mk('tool c-confirmed','ongoing')+'Confirmed</span><span>'+mk('tool c-reported','ongoing')+'Reported</span><span>'+mk('tool c-suspected','ongoing')+'Suspected</span></div><div class="kg"><span>'+mk('tool','ongoing')+'AI as the tool</span><span>'+mk('actor','ongoing')+'AI as the actor</span><span>'+mk('target','ongoing')+'AI as the target</span><span>'+mk('unspecified','ongoing')+'AI named, role not explained</span></div>'+
       '<div class="kg"><span>'+mk('tool','new')+'New (7 days)</span><span>'+mk('tool','ongoing')+'Ongoing</span><span>'+mk('tool','resolved')+'Resolved</span><span>'+mk('tool','quiet')+'No public update in 90 days</span></div>';
     L.DomEvent.disableClickPropagation(d); return d;};
   keyCtl.addTo(map);

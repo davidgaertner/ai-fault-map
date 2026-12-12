@@ -23,7 +23,7 @@ US_REGIONS = {"AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","
 BOUNDS = {"CA": (41.6, 83.2, -141.1, -52.5), "US": (17.8, 71.5, -179.2, -65.0)}
 LEVELS = {"confirmed","reported","suspected"}
 TRAIL_LEVELS = LEVELS | {"withdrawn"}
-KINDS = {"tool","actor","unspecified"}
+KINDS = {"tool","actor","target","unspecified"}
 SECTORS = {"health","government","schools","banks","telecom","retail","other"}
 REACH = {"local","regional","national"}
 REQUIRED = ["id","title","victim","country","region","place","lat","lng","kind","first_reported","sectors","reach","disruption","attribution_id","sources"]
@@ -124,7 +124,7 @@ def check_fields(e):
             if not (a <= lat <= b and c <= lng <= d): r.append("coordinates fall outside the country")
         except Exception:
             r.append("coordinates are not numbers")
-    if e.get("kind") not in KINDS: r.append("kind is not tool/actor/unspecified")
+    if e.get("kind") not in KINDS: r.append("kind is not tool/actor/target/unspecified")
     if e.get("reach") not in REACH: r.append("reach is not local/regional/national")
     if "level" in e and e["level"] not in LEVELS: r.append("entry level must be confirmed, reported or suspected")
     if e.get("ai_role") not in AI_ROLES: r.append("ai_role must be prepare, content, execution or not_stated")
