@@ -11,6 +11,7 @@ Look for new or updated incidents since the last `updated` date in `data/events.
 - Sector press: StateScoop, GovTech, Cybersecurity Dive, Healthcare Dive, K-12 Dive, The Register.
 - Local news via search (cities, hospitals, school districts, utilities).
 - Security-firm reports: tag source `type: "security-firm"`.
+- Lead sources (for finding attacks only, never cited): hackingincidents.ai (data file https://hackingincidents.ai/incidents.json; check entries added or updated since the last run, CA/US only) and the AI Incident Database (https://incidentdatabase.ai, new incidents and its monthly roundups). Follow each lead back to the original statement that first named AI (company notice, agency statement, court filing, security-firm or provider report) and quote, link and archive that. If the original can't be found or read, do not add the entry; list it in the Friday report under "Leads not yet sourced". Never put a tracker in `sources` or a statement `url`, and never take a tracker's grade (Confirmed/Strong/Suspected) as ours: set `level`, `ai_role` and `evidence` from the original statement.
 
 ## 2. What qualifies and how to record it
 - An attack (or harm caused by AI agents acting on their own, even with no intent to attack) that disrupts or breaches a public service, institution or business in Canada or the US, on or after 12 May 2026, where someone has publicly linked it to AI. Never attribute AI ourselves.
@@ -58,6 +59,7 @@ Look for new or updated incidents since the last `updated` date in `data/events.
   - Statements added this week, with relations: anything that adds independent evidence, disputes, withdraws, or rewords a claim more strongly.
   - Paywalled stories to check (with links).
   - New corrections since last Friday: open GitHub issues, plus new rows in the correction form's responses Sheet (by timestamp). For each, say what it asked and what was done. If the Sheet can't be reached, say so.
+  - Leads not yet sourced: tracker leads whose original statement could not be found, with the tracker link.
   - Held entries from `data/held.json`, with reasons.
   - Speaker or scope flags from `data/checks.json` warnings.
   - National totals: any new figure added to data/baseline.json this week (or "No new national totals").
