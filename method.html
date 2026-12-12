@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How this record is kept · AI Fault Map</title>
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=19">
 </head>
 <body class="doc">
 <header class="top">
@@ -30,6 +30,12 @@
   <li><b>Suspected</b>: AI has been floated, not established.</li>
 </ul>
 <p>The level describes who made the link, not how much they showed. A government can confirm with a hedge: the Government of Canada said the intrusions "appear to be the result of malicious cyber threat actors using AI-enabled tools", and the entry is confirmed with those words quoted as said. Each entry takes the strongest level reached by any statement so far, and the timeline shows the level as it stood on each date.</p>
+<p>Each attack also records two things about the AI itself, each set to the narrowest description the sources support:</p>
+<ul>
+  <li><b>AI's role</b>: used to prepare the attack, used to make what was sent (phishing messages, fake voices or video), used while the attack ran, or not stated.</li>
+  <li><b>Evidence shown</b>: the AI provider's own records, attack logs or recovered tools, the victim's records matched to AI output, inference from speed or style, or not disclosed.</li>
+</ul>
+<p>These describe what has been made public, not what investigators may privately know. Most entries read "not stated" and "not disclosed", because most organizations that link an attack to AI have not said what the AI did or how they know. Neither field changes the level.</p>
 <p>Behind each level, every public statement about AI's involvement is recorded on its own, with:</p>
 <ul>
   <li><b>Who made it</b>: a government, the affected organization, an AI developer, a security source, an investigator, a news outlet or a wire service, and whether they are named, described by role only, or unattributed.</li>
@@ -41,6 +47,8 @@
 <h2 id="terms">Terms used in the claim trail</h2>
 <dl class="terms">
 <dt>Confirmed, reported, suspected</dt><dd>How firmly AI has been linked to the attack: by an official or the victim, by a credible outlet citing investigators or security firms, or only floated.</dd>
+<dt>AI's role</dt><dd>What the AI did in the attack, as far as the sources say: helped prepare it, made what was sent, or ran during the attack. "Not stated" when no source says.</dd>
+<dt>Evidence shown</dt><dd>What kind of evidence has been made public for the AI link. Inference from speed or style is a lead, not proof. "Not disclosed" when none has been shown.</dd>
 <dt>Original AI claim</dt><dd>The first time someone said AI was involved, plus everyone who repeated it. The map counts these, not articles. In the data this is called an attribution.</dd>
 <dt>On the record</dt><dd>The speaker is named.</dd>
 <dt>Unnamed source</dt><dd>The speaker is described only by their role, such as "a security source briefed on the cases".</dd>

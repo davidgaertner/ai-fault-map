@@ -31,11 +31,21 @@
     status_page:'The words come from a service status page.',
     court_filing:'The words come from a court filing.',
     basis:'What the speaker said about how they know AI was involved. "Not said" means they gave no evidence.',
+    ai_role:'What the AI did in the attack, as far as the sources say: helped prepare it, made what was sent (phishing, fake voices or video), or ran during the attack. "Not stated" when no source says.',
+    evidence:'What kind of evidence has been shown for the AI link: the AI provider\'s own records, logs or tools recovered from the attack, the victim\'s records matched to AI output, or inference from speed or style. "Not disclosed" when none has been shown.',
     claim:'An original AI claim is the first time someone said AI was involved, plus everyone who repeated it.'
   };
   function term(label,key){ return '<a class="term" href="method.html#terms" target="_blank" rel="noopener" title="'+esc(TERMS[key]||'')+'">'+esc(label)+'</a>'; }
   var REL_LABEL = {first:'First public claim',quotes:'Quotes',paraphrases:'Paraphrases',translates:'Translates',republishes:'Republishes',adds_independent_evidence:'Adds independent evidence',revises:'Revises',disputes:'Disputes',withdraws:'Withdraws',unclear:'Relation unclear'};
   var PTYPE_LABEL = {statement:'statement',article_body:'article body',headline:'headline',report:'report',status_page:'status page',court_filing:'court filing'};
+  var AIROLE_LABEL = {prepare:'Used to prepare the attack',content:'Used to make what was sent',execution:'Used while the attack ran',not_stated:'Not stated'};
+  var EVID_LABEL = {provider_records:'The AI provider\'s own records',attack_records:'Attack logs or recovered tools',victim_matched:'Victim\'s records matched to AI output',inferred:'Inferred from speed or style',not_disclosed:'Not disclosed'};
+  function howHTML(e,past){
+    if(!e.ai_role&&!e.evidence) return '';
+    return '<dl class="how">'+(past?'<p class="pastnote">As known today.</p>':'')+
+      '<dt>'+term('AI\'s role','ai_role')+'</dt><dd><b>'+esc(AIROLE_LABEL[e.ai_role]||'Not stated')+'.</b>'+(e.role_note?' '+esc(e.role_note):'')+'</dd>'+
+      '<dt>'+term('Evidence shown','evidence')+'</dt><dd><b>'+esc(EVID_LABEL[e.evidence]||'Not disclosed')+'.</b>'+(e.evidence_note?' '+esc(e.evidence_note):'')+'</dd></dl>';
+  }
   var STATUS_LABEL = {open:'No independent evidence published',corroborated:'Independently corroborated',disputed:'Disputed',narrowed:'Narrowed',withdrawn:'Withdrawn'};
 
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -228,6 +238,7 @@
     if(w.length>1) h+='<p class="cnt">'+w.length+' affected systems · 1 original AI claim. <a href="#wave-'+esc(e.group)+'" class="towave">See the whole wave</a></p>';
     h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
              : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(statusNote(a))+'</p></div>';
+    h+=howHTML(e,past);
     h+='<h3>Who said what, in order</h3>'+trailHTML(e,false);
     h+='<h3>What was disrupted</h3>'+(past?'<p class="pastnote">As described today, including details made public after '+fmtD(ref)+'.</p>':'')+'<p'+(past?' class="greyed"':'')+'><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>';
     if(e.note) h+='<div class="note"><b>Our note.</b> '+esc(e.note)+'</div>';
@@ -273,6 +284,7 @@
     h+='<div class="lead"><span class="ll2">'+badge(levelOf(e))+' '+esc(leadLabel(e))+'</span><p>'+leadLine(e)+'</p>'+(e.level_note?'<p class="method">'+esc(e.level_note)+'</p>':'');
     h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
              : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(statusNote(a))+'</p></div>';
+    h+=howHTML(e,past);
     h+='<h3>Who said what, in order</h3><p class="method">The same statements cover every system in this wave, so they are shown once.</p>'+trailHTML(e,false);
     h+='<h3>The '+ms.length+' affected systems</h3><ul class="list wavelist">'+ms.map(function(x){
       return '<li><a href="#'+esc(x.id)+'" data-id="'+esc(x.id)+'"><span class="lt">'+esc(x.victim)+'</span><span class="lm">'+esc(STATES[x.region]||x.region)+' · '+STATE_LABEL[x._state]+' · first reported '+fmt(x.first_reported)+'</span></a></li>';

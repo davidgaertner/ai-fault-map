@@ -32,6 +32,8 @@ DISCLOSURE = {"named","role_described","unattributed"}
 RELATIONS = {"first","quotes","paraphrases","translates","republishes","adds_independent_evidence","revises","disputes","withdraws","unclear"}
 PTYPES = {"statement","article_body","headline","report","status_page","court_filing"}
 STRENGTH = {"stronger","same","weaker","n/a"}
+AI_ROLES = {"prepare","content","execution","not_stated"}
+EVIDENCE = {"provider_records","attack_records","victim_matched","inferred","not_disclosed"}
 STATUS = {"open","corroborated","disputed","narrowed","withdrawn"}
 LEVELS = {"confirmed","reported","suspected"}
 ATTR = {}
@@ -125,6 +127,8 @@ def check_fields(e):
     if e.get("kind") not in KINDS: r.append("kind is not tool/actor/unspecified")
     if e.get("reach") not in REACH: r.append("reach is not local/regional/national")
     if "level" in e and e["level"] not in LEVELS: r.append("entry level must be confirmed, reported or suspected")
+    if e.get("ai_role") not in AI_ROLES: r.append("ai_role must be prepare, content, execution or not_stated")
+    if e.get("evidence") not in EVIDENCE: r.append("evidence must be provider_records, attack_records, victim_matched, inferred or not_disclosed")
     if any(s not in SECTORS for s in e.get("sectors", [])): r.append("unknown sector")
     for k in ("first_reported", "last_update"):
         if e.get(k) and not DATE.match(e[k]): r.append(f"{k} is not a date")

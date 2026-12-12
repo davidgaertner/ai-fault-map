@@ -54,7 +54,9 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-ui-md-2026-12",
@@ -108,7 +110,9 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-ui-mo-2026-12",
@@ -155,7 +159,9 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-ui-nj-2026-12",
@@ -202,7 +208,9 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-ui-pa-2026-12",
@@ -249,7 +257,9 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-ui-sd-2026-12",
@@ -296,7 +306,9 @@
     "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-ui-ut-2026-12",
@@ -343,7 +355,9 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-ui-wi-2026-12",
@@ -390,7 +404,9 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-ui-tx-2026-12",
@@ -445,7 +461,9 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems"
    },
    "attribution_id": "us-unemployment-2026-12",
-   "group_title": "US state unemployment systems hit in one wave"
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-ui-sc-2026-12",
@@ -491,7 +509,9 @@
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
    "level": "suspected",
-   "level_note": "No source has named South Carolina's system among those where AI was involved; it is grouped with the wave by timing."
+   "level_note": "No source has named South Carolina's system among those where AI was involved; it is grouped with the wave by timing.",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "ca-gc-2026-11",
@@ -578,7 +598,10 @@
     "https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/": "https://web.archive.org/web/20261209052037/https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/",
     "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia"
    },
-   "attribution_id": "gc-ocio-2026-11"
+   "attribution_id": "gc-ocio-2026-11",
+   "ai_role": "execution",
+   "evidence": "not_disclosed",
+   "role_note": "The government says the intruders used AI-enabled tools that \"link, automate and repeat multiple stages of an attack\"; it has not said which stages."
   },
   {
    "id": "ca-interac-2026-11",
@@ -638,7 +661,10 @@
    "archives": {
     "https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/": "https://web.archive.org/web/20261211183626/https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/"
    },
-   "attribution_id": "interac-2026-11"
+   "attribution_id": "interac-2026-11",
+   "ai_role": "execution",
+   "evidence": "not_disclosed",
+   "role_note": "Interac says the intruder gained access \"using AI-assisted methods\"."
   },
   {
    "id": "ca-bell-2026-11",
@@ -683,7 +709,10 @@
     "https://bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data": "https://web.archive.org/web/20261207094722/https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
     "https://www.bnnbloomberg.ca/business/technology/2026/11/24/things-are-going-to-get-worse-before-they-get-better-ai-researcher-warns-as-hacks-pile-up/": "https://web.archive.org/web/20261202110327/https://www.bnnbloomberg.ca/business/technology/2026/11/24/things-are-going-to-get-worse-before-they-get-better-ai-researcher-warns-as-hacks-pile-up/"
    },
-   "attribution_id": "bell-2026-11"
+   "attribution_id": "bell-2026-11",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed",
+   "role_note": "Bell's phrase \"agentic threat actor\" usually means an attacker using AI agents, but Bell has not said so."
   },
   {
    "id": "us-aba-2026-11",
@@ -720,7 +749,10 @@
    "archives": {
     "https://therecord.media/american-bar-extended-website-outage-ai-attacks": "https://web.archive.org/web/20261204213649/https://therecord.media/american-bar-extended-website-outage-ai-attacks"
    },
-   "attribution_id": "aba-2026-11"
+   "attribution_id": "aba-2026-11",
+   "ai_role": "execution",
+   "evidence": "not_disclosed",
+   "role_note": "The ABA describes \"AI-powered malicious activity\" against its systems."
   },
   {
    "id": "us-texasbar-2026-11",
@@ -757,7 +789,9 @@
    "archives": {
     "https://therecord.media/american-bar-extended-website-outage-ai-attacks": "https://web.archive.org/web/20261204213649/https://therecord.media/american-bar-extended-website-outage-ai-attacks"
    },
-   "attribution_id": "texasbar-2026-11"
+   "attribution_id": "texasbar-2026-11",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-fortra-2026-11",
@@ -802,7 +836,9 @@
     "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident": "https://web.archive.org/web/20261209193517/https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
     "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance": "https://web.archive.org/web/20261208191227/https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance"
    },
-   "attribution_id": "fortra-2026-11"
+   "attribution_id": "fortra-2026-11",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed"
   },
   {
    "id": "us-deepfake-ceo-2026-11",
@@ -850,7 +886,11 @@
     "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/": "https://web.archive.org/web/20261110011701/https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
     "https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme": "https://web.archive.org/web/20261107221914/https://www.itpro.com/security/cyber-crime/three-charged-after-impersonating-ceos-and-attorneys-in-usd129-million-deepfake-fraud-scheme"
    },
-   "attribution_id": "deepfake-ceo-2026-11"
+   "attribution_id": "deepfake-ceo-2026-11",
+   "ai_role": "content",
+   "evidence": "not_disclosed",
+   "role_note": "Prosecutors allege AI was used to mimic executives' voices or images on calls.",
+   "evidence_note": "Described in an indictment; the evidence itself is not public."
   },
   {
    "id": "us-huggingface-2026-07",
@@ -918,7 +958,11 @@
     "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing": "https://web.archive.org/web/20261119223945/https://www.bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing/",
     "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780"
    },
-   "attribution_id": "huggingface-2026-07"
+   "attribution_id": "huggingface-2026-07",
+   "ai_role": "execution",
+   "evidence": "provider_records",
+   "role_note": "OpenAI says its own models carried out the intrusion.",
+   "evidence_note": "OpenAI cites its own logs and investigation; it has published a summary, not the logs."
   },
   {
    "id": "us-barracuda-2026-11",
@@ -959,7 +1003,10 @@
     "other"
    ],
    "reach": "national",
-   "attribution_id": "barracuda-2026-11"
+   "attribution_id": "barracuda-2026-11",
+   "ai_role": "execution",
+   "evidence": "attack_records",
+   "evidence_note": "Probe names, resource labels, order of work and hunting routines found in Barracuda's logs matched ARTEX."
   },
   {
    "id": "us-connectwise-2026-10",
@@ -1008,7 +1055,11 @@
     "other"
    ],
    "reach": "national",
-   "attribution_id": "connectwise-2026-10"
+   "attribution_id": "connectwise-2026-10",
+   "ai_role": "execution",
+   "evidence": "not_disclosed",
+   "role_note": "Microsoft says ARTEX was used for scanning, reconnaissance, password spraying and abuse of app permissions.",
+   "evidence_note": "Microsoft publishes sign-in logs, password-spray telemetry and indicators for the attack, but not the traces that show ARTEX was used."
   }
  ],
  "excluded": [

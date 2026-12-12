@@ -23,6 +23,8 @@ Look for new or updated incidents since the last `updated` date in `data/events.
   - Keep hedges in `wording`. Mark headlines as headlines. Mark `stronger` when the wording goes beyond its source without new evidence.
   - An AI developer naming its own models is `revises`, not `adds_independent_evidence`.
   - Never delete statements. A retraction is a new statement with `withdraws`.
+- `ai_role` (required): the narrowest stage the sources support: `prepare` (recon, writing tools or lures beforehand), `content` (AI-made phishing, fake voices or video delivered to victims), `execution` (AI used while the attack ran), `not_stated` (default when no source says). Optional `role_note`: one sentence, sources' words in quotes.
+- `evidence` (required): what has been made public: `provider_records` (the AI provider's own records), `attack_records` (attack logs or recovered tools showing AI use), `victim_matched` (victim's records matched to AI output), `inferred` (speed or style only), `not_disclosed` (default). Optional `evidence_note`: what exactly was shown. Never infer either field ourselves; update them when a new statement adds detail. Neither changes `level`.
 - `kind`: `tool`, `actor`, or `unspecified` (AI named, role not explained).
 - `reach`: `local`, `regional`, or `national`. National entries go in the tray; `lat`/`lng` still give headquarters. Optional `short` label.
 - `sectors`: one or more of `health`, `government`, `schools`, `banks`, `telecom`, `retail`, `other`.
