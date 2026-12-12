@@ -4,7 +4,7 @@ Runs each morning before 6:30 AM Eastern. Everything publishes without approval.
 
 ## 1. Search
 Search in this order:
-1. **Attack first.** Look for new breaches and outages without AI terms: victim, service and sector names with "unauthorized access", "incident update", "breach notice", "cyberattack", "outage", "systems offline" (French: "accès non autorisé", "cyberattaque", "incident de sécurité", "panne").
+1. **Attack first.** Look for new breaches and outages without AI terms: victim, service and sector names with "unauthorized access", "incident update", "breach notice", "cyberattack", "outage", "systems offline" (French: "accès non autorisé", "cyberattaque", "incident de sécurité", "panne"). Also check new SEC Form 8-K filings under Item 1.05 (Material Cybersecurity Incidents), and 8-K/A updates to them, via EDGAR full-text search (https://efts.sec.gov/LATEST/search-index?q=%221.05%22&forms=8-K or https://www.sec.gov/edgar/search/ with "Item 1.05"). Cite a filing as the company's formal account (source `type: "victim"`); if the filing itself mentions AI, quote it as a statement with `pub_type: "report"` and `claimant_role: "affected_org"`.
 2. **Then AI.** For each attack found, and each attack already on the map, search the same name with AI terms ("AI-assisted", "AI-enabled", "artificial intelligence", "agentic", "deepfake", "voice cloning", "prompt injection"; French: "intelligence artificielle", "IA"). Add an entry only when someone has publicly linked that attack to AI.
 3. **Then broad AI searches** across the sources below, to catch claims the first two steps missed.
 Keep the victim's own disclosure of what happened as a source, and record the AI claim as its own statement, even when they come from different speakers.
