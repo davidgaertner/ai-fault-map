@@ -20,6 +20,7 @@ async function settle(page) { try { await page.waitForLoadState('networkidle', {
   await page.screenshot({ path: `${OUT}/04-unemployment-wave.png` });
   // timeline set to 20 July 2026, Hugging Face entry
   await go('#us-huggingface-2026-07');
+  await page.getByRole('button', { name: 'United States' }).click(); await wait(1000);
   await page.evaluate(() => {
     const s = document.getElementById('slider');
     const START = Date.UTC(2026, 4, 12), D = Date.UTC(2026, 6, 20);
@@ -31,6 +32,8 @@ async function settle(page) { try { await page.waitForLoadState('networkidle', {
   const phone = await browser.newContext({ ...devices['iPhone 13'] });
   const p2 = await phone.newPage(); await p2.goto(BASE + '?shot=' + Date.now()); await settle(p2);
   await p2.screenshot({ path: `${OUT}/06-phone-view.png` });
+  await p2.getByRole('button', { name: 'Map', exact: true }).click(); await settle(p2);
+  await p2.screenshot({ path: `${OUT}/06b-phone-map.png` });
   // report what the hash names resolve to, for checking
   console.log(await p2.evaluate(() => document.title));
   await browser.close();
