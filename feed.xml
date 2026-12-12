@@ -3,20 +3,20 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Fri, 11 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 11:00:00 +0000</lastBuildDate>
 <item>
 <title>Kansas unemployment system knocked offline</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ks-2026-12</link>
 <guid isPermaLink="false">us-ui-ks-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Topeka, KS. Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Topeka, KS. Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. As of 11 December Kansas said it could not process new claims until its IT issues were fixed. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Maryland unemployment system knocked offline</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-md-2026-12</link>
 <guid isPermaLink="false">us-ui-md-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Baltimore, MD. BEACON unemployment system offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Baltimore, MD. BEACON unemployment system offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal was still down. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Missouri unemployment system knocked offline</title>
@@ -65,7 +65,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-sc-2026-12</link>
 <guid isPermaLink="false">us-ui-sc-2026-12</guid>
 <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
-<description>Columbia, SC. Unemployment insurance tax system taken offline (separate from benefits). About 2,400 workers had documents downloaded, including partial Social Security numbers. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Columbia, SC. Unemployment insurance tax system taken offline (separate from benefits). About 2,400 workers had documents downloaded, including partial Social Security numbers. The system was restored on 7 December after a vendor fixed a vulnerability, according to the AP. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Texas Workforce Commission portal down for days</title>

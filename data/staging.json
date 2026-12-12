@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -15,9 +15,9 @@
    "lng": -95.6752,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-10",
+   "last_update": "2026-12-11",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "Unemployment benefits portal taken offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. As of 11 December Kansas said it could not process new claims until its IT issues were fixed.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -31,6 +31,13 @@
      "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
      "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
      "date": "2026-12-10",
+     "type": "news"
+    },
+    {
+     "outlet": "Associated Press (via The Philadelphia Inquirer)",
+     "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+     "url": "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
+     "date": "2026-12-11",
      "type": "news"
     }
    ],
@@ -62,9 +69,9 @@
    "lng": -76.6122,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-10",
+   "last_update": "2026-12-11",
    "resolved": false,
-   "disruption": "BEACON unemployment system offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "BEACON unemployment system offline. Attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal was still down.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -78,6 +85,13 @@
      "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
      "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
      "date": "2026-12-10",
+     "type": "news"
+    },
+    {
+     "outlet": "Associated Press (via The Philadelphia Inquirer)",
+     "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+     "url": "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
+     "date": "2026-12-11",
      "type": "news"
     }
    ],
@@ -446,15 +460,22 @@
    "lng": -81.0348,
    "kind": "tool",
    "first_reported": "2026-12-09",
-   "last_update": "2026-12-10",
-   "resolved": false,
-   "disruption": "Unemployment insurance tax system taken offline (separate from benefits). About 2,400 workers had documents downloaded, including partial Social Security numbers.",
+   "last_update": "2026-12-11",
+   "resolved": true,
+   "disruption": "Unemployment insurance tax system taken offline (separate from benefits). About 2,400 workers had documents downloaded, including partial Social Security numbers. The system was restored on 7 December after a vendor fixed a vulnerability, according to the AP.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
      "title": "Apparent AI-involved attack shuts down several state unemployment systems",
      "url": "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
      "date": "2026-12-10",
+     "type": "news"
+    },
+    {
+     "outlet": "Associated Press (via The Philadelphia Inquirer)",
+     "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+     "url": "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
+     "date": "2026-12-11",
      "type": "news"
     }
    ],
@@ -1363,6 +1384,25 @@
      "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
      "note": "Does not say where the claim comes from; may rest on the same source.",
      "level": "reported"
+    },
+    {
+     "statement_id": "ui-3",
+     "date": "2026-12-11",
+     "claimant": "Associated Press",
+     "claimant_role": "wire",
+     "claimant_disclosure": "unattributed",
+     "publication": "Associated Press (via The Philadelphia Inquirer)",
+     "pub_type": "article_body",
+     "wording": "are believed to have been assisted by artificial intelligence tools",
+     "lang": "en",
+     "relation_to_prior": "unclear",
+     "prior": "ui-1",
+     "strength_change": "same",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
+     "level": "suspected",
+     "note": "The wire's own wording, with no source named; no state official is quoted naming AI."
     }
    ]
   }
