@@ -46,7 +46,9 @@ def norm(s):
     s = html.unescape(s)
     s = s.replace("’","'").replace("‘","'").replace("“",'"').replace("”",'"')
     s = s.replace("—","-").replace("–","-").replace(" "," ")
-    s = re.sub(r"\s+", " ", s).strip().lower()
+    s = s.replace("\u2011","-").replace("\u2010","-").replace("\u00ad","")
+    s = re.sub(r"\s+", " ", s)
+    s = re.sub(r" ([,.;:!?])", r"\1", s).strip().lower()
     return s
 
 def page_text(raw):
