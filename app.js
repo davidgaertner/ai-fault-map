@@ -57,6 +57,24 @@
   map.fitBounds(VIEWS.CA);
   var cluster = L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40,spiderfyOnMaxZoom:true});
   map.addLayer(cluster);
+  var NAT_CENTER={CA:[58,-100],US:[39.5,-98.5]};
+  var natLayer=null, natCounts={CA:0,US:0};
+  fetch('data/countries.json').then(function(r){return r.json();}).then(function(g){
+    natLayer=L.geoJSON(g,{interactive:true,style:natStyle,onEachFeature:function(f,l){l.on('click',function(){var el=document.getElementById('tray');if(el&&!el.hidden){el.classList.add('pulse');setTimeout(function(){el.classList.remove('pulse');},900);}});}}).addTo(map);
+    natLayer.bringToBack(); paintNat();
+  }).catch(function(){});
+  var natLabels={};
+  function natStyle(f){var n=natCounts[f.properties.cc]; return n?{color:'#1b1f24',weight:1,dashArray:'4 3',opacity:.55,fillColor:'#1b1f24',fillOpacity:.1}:{stroke:false,fillOpacity:0};}
+  function paintNat(){
+    if(!natLayer) return;
+    natLayer.setStyle(natStyle);
+    ['CA','US'].forEach(function(cc){
+      if(natLabels[cc]){map.removeLayer(natLabels[cc]);natLabels[cc]=null;}
+      var n=natCounts[cc]; if(!n) return;
+      natLabels[cc]=L.tooltip({permanent:true,direction:'center',className:'natlab',interactive:false})
+        .setLatLng(NAT_CENTER[cc]).setContent((cc==='CA'?'Canada':'United States')+'<br><b>'+n+' nationwide '+(n===1?'entry':'entries')+'</b>').addTo(map);
+    });
+  }
   function icon(e){ return L.divIcon({className:'',iconSize:[18,18],iconAnchor:[9,9],html:'<div class="fm '+e.kind+' s-'+e._state+'"><i></i></div>'}); }
 
   function shown(){
@@ -84,10 +102,18 @@
     ['CA','US'].forEach(function(cc){
       if(!tray[cc].length) return;
       h+='<div class="trayrow"><span class="traylab">Nationwide in '+(cc==='CA'?'Canada':'the US')+'</span>'+tray[cc].map(function(e){
-        return '<button type="button" class="chip" data-id="'+esc(e.id)+'" title="'+esc(e.title)+'"><span class="fm mini '+e.kind+' s-'+e._state+'"><i></i></span>'+esc(e.short||e.victim.split(' (')[0])+'</button>';
+        return '<button type="button" class="chip" data-id="'+esc(e.id)+'" title="'+esc(e.title)+'"><span class="fm mini '+e.kind+' s-'+e._state+'"><i></i></span><span class="ct"><b>'+esc(e.short||e.victim.split(' (')[0])+'</b><span class="cs">'+STATE_LABEL[e._state]+' · '+esc(leadLabel(e))+'</span></span></button>';
       }).join('')+'</div>';
     });
     t.innerHTML=h; t.hidden=!h;
+    natCounts={CA:(view==='US'?0:tray.CA.length),US:(view==='CA'?0:tray.US.length)}; paintNat();
+    var pinned=list.length-tray.CA.length-tray.US.length, nat=natCounts.CA+natCounts.US, note=document.getElementById('mapnote');
+    if(!list.length){ note.textContent='No entries were public by this date.'; note.hidden=false; }
+    else if(!pinned && nat){
+      var where=view==='CA'?'Canadian ':view==='US'?'US ':'';
+      note.textContent=(nat===1?'The one '+where+'entry here is nationwide':'All '+nat+' '+where+'entries here are nationwide')+', so nothing is pinned to one place. '+(nat===1?'It is':'They are')+' in the cards above, and the shading marks the whole country.';
+      note.hidden=false;
+    } else note.hidden=true;
     t.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){open(byId(b.getAttribute('data-id')));};});
     renderList(list);
     counts(list);

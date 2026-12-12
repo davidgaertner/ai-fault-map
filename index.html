@@ -8,7 +8,7 @@
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <header class="top">
@@ -79,6 +79,7 @@
   <div class="mapwrap">
     <div id="map" aria-label="Map of affected places"></div>
     <div id="tray" class="tray" hidden></div>
+    <p id="mapnote" class="mapnote" role="status" hidden></p>
     <div class="timeline">
       <button id="play" type="button">Play</button>
       <input id="slider" type="range" min="0" step="1" aria-label="Show what was public by this date">
@@ -89,6 +90,6 @@
 
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=10"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>
