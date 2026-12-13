@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -493,9 +493,9 @@
    "lng": -97.7431,
    "kind": "tool",
    "first_reported": "2026-12-08",
-   "last_update": "2026-12-10",
+   "last_update": "2026-12-12",
    "resolved": false,
-   "disruption": "Unemployment portal shut for days after users reported account takeovers. Texas called it emergency maintenance and is working with the Texas Cyber Command.",
+   "disruption": "Unemployment benefits, tax registration and other online services shut for about a week after users reported account takeovers. Texas says it took public-facing systems offline \"out of an abundance of caution so cybersecurity partners could investigate\"; it had earlier called it emergency maintenance and is working with the Texas Cyber Command. Still down on 12 December.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -523,6 +523,13 @@
      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
      "date": "2026-12-11",
+     "type": "news"
+    },
+    {
+     "outlet": "ABC13 Houston",
+     "title": "Texas unemployment website remains down after cyber incident",
+     "url": "https://abc13.com/story/texas-unemployment-website-remains-down-cyber-incident/20154081/",
+     "date": "2026-12-12",
      "type": "news"
     }
    ],
