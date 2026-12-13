@@ -3,7 +3,7 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Sat, 12 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 11:00:00 +0000</lastBuildDate>
 <item>
 <title>Kansas unemployment system knocked offline</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ks-2026-12</link>
@@ -72,7 +72,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-tx-2026-12</link>
 <guid isPermaLink="false">us-ui-tx-2026-12</guid>
 <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
-<description>Austin, TX. Unemployment portal shut for days after users reported account takeovers. Texas called it emergency maintenance and is working with the Texas Cyber Command. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Austin, TX. Unemployment benefits, tax registration and other online services shut for about a week after users reported account takeovers. Texas says it took public-facing systems offline "out of an abundance of caution so cybersecurity partners could investigate"; it had earlier called it emergency maintenance and is working with the Texas Cyber Command. Still down on 12 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Interac admin tools accessed "using AI-assisted methods"</title>
@@ -87,13 +87,6 @@
 <guid isPermaLink="false">ca-gc-2026-11</guid>
 <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
 <description>Ottawa, ON. Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached and shut down, later restored; about 4,600 people and organizations and some 125,000 documents were affected, per Foreign Affairs Minister Anita Anand. The Canadian Armed Forces' online recruitment portal was taken offline as a precaution; no breach was found there. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed "some data compromise." First AI claim: Office of the Chief Information Officer of Canada — "appears to be the result of malicious cyber threat actors using AI-enabled tools"</description>
-</item>
-<item>
-<title>USDA farm-program systems cut off after breach</title>
-<link>https://davidgaertner.github.io/ai-fault-map/#us-usda-2026-11</link>
-<guid isPermaLink="false">us-usda-2026-11</guid>
-<pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
-<description>Washington, DC. A cybersecurity incident between 13 and 16 November cut local Farm Service Agency and Natural Resources Conservation Service offices off from key computer systems for more than a week, including financial tools used for payments to farmers. USDA says the attackers were not able to do harm. First AI claim: Unnamed US officials, as reported by The New York Times — "and the Agriculture Department, some officials and experts said ... Officials said AI most likely let the hackers carry out several intrusions in quick succession."</description>
 </item>
 <item>
 <title>USDA farm-program systems cut off after breach</title>
