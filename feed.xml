@@ -3,7 +3,7 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Mon, 14 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
 <item>
 <title>Kansas unemployment system knocked offline</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ks-2026-12</link>
@@ -23,7 +23,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-mo-2026-12</link>
 <guid isPermaLink="false">us-ui-mo-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Jefferson City, MO. Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Jefferson City, MO. Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Missouri's system was reported operational again by 11 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>New Jersey unemployment system knocked offline</title>
