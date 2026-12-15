@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -145,9 +145,9 @@
    "lng": -92.1735,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-10",
-   "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "last_update": "2026-12-11",
+   "resolved": true,
+   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Missouri's system was reported operational again by 11 December.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -167,6 +167,13 @@
      "outlet": "The Record",
      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+     "date": "2026-12-11",
+     "type": "news"
+    },
+    {
+     "outlet": "KCTV5",
+     "title": "Missouri unemployment system restored after suspicious activity prompted shutdown",
+     "url": "https://www.kctv5.com/2026/12/11/missouri-unemployment-system-restored-after-suspicious-activity-prompted-shutdown/",
      "date": "2026-12-11",
      "type": "news"
     }
