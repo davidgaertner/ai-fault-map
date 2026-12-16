@@ -298,5 +298,41 @@
    "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt": "https://web.archive.org/web/20261212155813/https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
   },
   "checked": "2026-12-12"
+ },
+ "us-kentucky-2026-12": {
+  "hash": "681c3e568d480f05",
+  "status": "pass",
+  "reasons": [],
+  "warnings": [],
+  "summary": "quotes matched 1 of 1 · sources archived 2 of 2",
+  "archives": {
+   "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/": "https://web.archive.org/web/20261216112633/https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
+   "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/": "https://web.archive.org/web/20261215174527/https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/"
+  },
+  "checked": "2026-12-16"
+ },
+ "us-doe-2026-12": {
+  "hash": "73680670aadd53dd",
+  "status": "pass",
+  "reasons": [],
+  "warnings": [],
+  "summary": "quotes matched 1 of 1 · sources archived 2 of 2",
+  "archives": {
+   "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/": "https://web.archive.org/web/20261216112633/https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
+   "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/": "https://web.archive.org/web/20261215174527/https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/"
+  },
+  "checked": "2026-12-16"
+ },
+ "us-nasa-2026-12": {
+  "hash": "fdd0a9d8bf4c5148",
+  "status": "pass",
+  "reasons": [],
+  "warnings": [],
+  "summary": "quotes matched 1 of 1 · sources archived 2 of 2",
+  "archives": {
+   "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/": "https://web.archive.org/web/20261216112633/https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
+   "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/": "https://web.archive.org/web/20261215174527/https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/"
+  },
+  "checked": "2026-12-16"
  }
 }
