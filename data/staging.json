@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -1238,6 +1238,156 @@
    "role_note": "Officials say AI \"most likely let the hackers carry out several intrusions in quick succession\".",
    "evidence": "not_disclosed",
    "evidence_note": "SpyCloud's research, from a server the hackers appeared to rent, identifies USDA as a victim; nothing published shows the AI use itself."
+  },
+  {
+   "group": "us-gov-ai-hacks-2026-12",
+   "group_title": "US government agencies hit in an AI-assisted hacking wave",
+   "country": "US",
+   "kind": "tool",
+   "first_reported": "2026-12-14",
+   "last_update": "2026-12-14",
+   "resolved": false,
+   "sectors": [
+    "government"
+   ],
+   "attribution_id": "us-gov-ai-hacks-2026-12",
+   "ai_role": "execution",
+   "evidence": "not_disclosed",
+   "role_note": "Reuters says the hackers' data showed \"how the intruders' AI tools helped them compromise their targets\".",
+   "evidence_note": "Hackers' own logs, exposed online and reviewed by Reuters and security firms; the logs themselves are not published.",
+   "wave_link": "claimant",
+   "unchecked": [
+    "Whether this is the same activity as Infrawatch's 81-server ARTEX finding (9 to 10 December); no source says so."
+   ],
+   "id": "us-kentucky-2026-12",
+   "title": "Kentucky state server isolated after AI-assisted hacking wave",
+   "victim": "Commonwealth of Kentucky (state government)",
+   "short": "Kentucky",
+   "sector": "Government: state",
+   "region": "KY",
+   "place": "Frankfort, KY",
+   "lat": 38.2009,
+   "lng": -84.8733,
+   "reach": "regional",
+   "disruption": "Kentucky said its team detected malicious activity and placed the affected server in isolation.",
+   "wave_link_note": "Named by Reuters among the victims in the hackers' data; Kentucky confirmed detecting malicious activity.",
+   "sources": [
+    {
+     "outlet": "Reuters (via Virginia Business)",
+     "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+     "url": "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
+     "date": "2026-12-14",
+     "type": "news"
+    },
+    {
+     "outlet": "Reuters (via Honolulu Star-Advertiser)",
+     "title": "NASA, energy, patent agencies hit by new AI hacking wave",
+     "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
+     "date": "2026-12-14",
+     "type": "news"
+    }
+   ],
+   "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were."
+  },
+  {
+   "group": "us-gov-ai-hacks-2026-12",
+   "group_title": "US government agencies hit in an AI-assisted hacking wave",
+   "country": "US",
+   "kind": "tool",
+   "first_reported": "2026-12-14",
+   "last_update": "2026-12-14",
+   "resolved": false,
+   "sectors": [
+    "government"
+   ],
+   "attribution_id": "us-gov-ai-hacks-2026-12",
+   "ai_role": "execution",
+   "evidence": "not_disclosed",
+   "role_note": "Reuters says the hackers' data showed \"how the intruders' AI tools helped them compromise their targets\".",
+   "evidence_note": "Hackers' own logs, exposed online and reviewed by Reuters and security firms; the logs themselves are not published.",
+   "wave_link": "claimant",
+   "unchecked": [
+    "Whether this is the same activity as Infrawatch's 81-server ARTEX finding (9 to 10 December); no source says so."
+   ],
+   "id": "us-doe-2026-12",
+   "title": "Energy Department among victims of AI-assisted hacking wave",
+   "victim": "US Department of Energy",
+   "short": "Energy Dept.",
+   "sector": "Government: energy",
+   "region": "DC",
+   "place": "Washington, DC",
+   "lat": 38.8868,
+   "lng": -77.0261,
+   "reach": "national",
+   "disruption": "Named in the hackers' data. The department said it was aware of the reports, was assessing the activity and had secured its systems.",
+   "wave_link_note": "Named by Reuters among the victims in the hackers' data; the department said it was assessing the reported activity.",
+   "sources": [
+    {
+     "outlet": "Reuters (via Virginia Business)",
+     "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+     "url": "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
+     "date": "2026-12-14",
+     "type": "news"
+    },
+    {
+     "outlet": "Reuters (via Honolulu Star-Advertiser)",
+     "title": "NASA, energy, patent agencies hit by new AI hacking wave",
+     "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
+     "date": "2026-12-14",
+     "type": "news"
+    }
+   ],
+   "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were."
+  },
+  {
+   "group": "us-gov-ai-hacks-2026-12",
+   "group_title": "US government agencies hit in an AI-assisted hacking wave",
+   "country": "US",
+   "kind": "tool",
+   "first_reported": "2026-12-14",
+   "last_update": "2026-12-14",
+   "resolved": false,
+   "sectors": [
+    "government"
+   ],
+   "attribution_id": "us-gov-ai-hacks-2026-12",
+   "ai_role": "execution",
+   "evidence": "not_disclosed",
+   "role_note": "Reuters says the hackers' data showed \"how the intruders' AI tools helped them compromise their targets\".",
+   "evidence_note": "Hackers' own logs, exposed online and reviewed by Reuters and security firms; the logs themselves are not published.",
+   "wave_link": "claimant",
+   "unchecked": [
+    "Whether this is the same activity as Infrawatch's 81-server ARTEX finding (9 to 10 December); no source says so."
+   ],
+   "id": "us-nasa-2026-12",
+   "title": "NASA credentials and mailbox files taken in AI-assisted hacking wave",
+   "victim": "NASA",
+   "short": "NASA",
+   "sector": "Government: space agency",
+   "region": "DC",
+   "place": "Washington, DC",
+   "lat": 38.883,
+   "lng": -77.0163,
+   "reach": "national",
+   "disruption": "According to the hackers' data, they stole NASA credentials and mailbox files. NASA said it does not comment on specific reports of potential vulnerabilities.",
+   "wave_link_note": "Named by Reuters among the victims in the hackers' data; NASA declined to comment.",
+   "sources": [
+    {
+     "outlet": "Reuters (via Virginia Business)",
+     "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+     "url": "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
+     "date": "2026-12-14",
+     "type": "news"
+    },
+    {
+     "outlet": "Reuters (via Honolulu Star-Advertiser)",
+     "title": "NASA, energy, patent agencies hit by new AI hacking wave",
+     "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
+     "date": "2026-12-14",
+     "type": "news"
+    }
+   ],
+   "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were."
   }
  ],
  "excluded": [
@@ -1889,6 +2039,31 @@
      "hedged": false,
      "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
      "note": "Ties USDA to this hacking activity; does not itself speak to AI."
+    }
+   ]
+  },
+  "us-gov-ai-hacks-2026-12": {
+   "status": "open",
+   "status_note": "Reuters, from the hackers' exposed data. No victim agency has named AI.",
+   "statements": [
+    {
+     "statement_id": "govhack-1",
+     "date": "2026-12-14",
+     "claimant": "Reuters",
+     "claimant_role": "wire",
+     "claimant_disclosure": "named",
+     "publication": "Reuters (via Virginia Business)",
+     "pub_type": "article_body",
+     "wording": "A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "Data the hackers exposed online, including their logs, reviewed by Reuters and checked against security firms' data",
+     "hedged": false,
+     "url": "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
+     "level": "reported",
+     "note": "Graded reported: a credible outlet, describing data it reviewed. Also names Kentucky, Mississippi and New Mexico agencies, the National Park Service, federal courts and national labs among about 80 victims; only those with a victim-side fact are on the map."
     }
    ]
   }
