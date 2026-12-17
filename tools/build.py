@@ -7,7 +7,7 @@ SITE = "https://davidgaertner.github.io/ai-fault-map/"
 d = json.load(open("data/events.json"))
 inc = d["incidents"]
 A = d.get("attributions", {})
-def stl(e): return (A.get(e.get("attribution_id")) or {}).get("statements", [])
+def stl(e): return [s for s in (A.get(e.get("attribution_id")) or {}).get("statements", []) if not s.get("only_for") or e["id"] in s["only_for"]]
 RANK = {"suspected": 1, "reported": 2, "confirmed": 3}
 def level(e):
     best = None

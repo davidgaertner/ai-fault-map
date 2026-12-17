@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -48,7 +48,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -80,9 +80,9 @@
    "lng": -76.6122,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-11",
+   "last_update": "2026-12-14",
    "resolved": false,
-   "disruption": "BEACON unemployment system offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal was still down.",
+   "disruption": "BEACON unemployment system offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal, taken offline on 9 December, was still down on 14 December.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -111,9 +111,23 @@
      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
      "date": "2026-12-11",
      "type": "news"
+    },
+    {
+     "outlet": "Maryland Matters",
+     "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+     "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+     "date": "2026-12-11",
+     "type": "news"
+    },
+    {
+     "outlet": "Stateline",
+     "title": "Cyberattacks hit more states, disrupting key services",
+     "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
+     "date": "2026-12-14",
+     "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
+   "note": "One of 10 systems in this wave. The wave's AI link began with an unnamed source telling CNN there was AI tool involvement in \"some, if not all\" of the attacks. On 11 December Governor Wes Moore called Maryland's incident \"AI-driven\"; he did not say what showed AI was used.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -129,8 +143,8 @@
    "group_title": "US state unemployment systems hit in one wave",
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
-   "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN; Maryland confirmed a cybersecurity incident and declared a state of emergency, but has not named AI."
+   "wave_link": "claimant",
+   "wave_link_note": "Maryland's own governor named AI for Maryland's system when declaring a state of emergency."
   },
   {
    "id": "us-ui-mo-2026-12",
@@ -178,7 +192,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -236,7 +250,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -294,7 +308,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -352,7 +366,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -410,7 +424,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -468,7 +482,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -540,7 +554,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. No state agency has named AI itself. Texas called its outage emergency maintenance.",
+   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has. Texas called its outage emergency maintenance.",
    "unchecked": [
     "First report date (approximate)."
    ],
@@ -1852,7 +1866,7 @@
   },
   "us-unemployment-2026-12": {
    "status": "open",
-   "status_note": "One unnamed source; scope is \"some, if not all\". No state agency has named AI, AP says it is not clear whether the attacks are connected, and Texas called its outage emergency maintenance.",
+   "status_note": "One unnamed source; scope is \"some, if not all\". Only Maryland's governor has named AI, and only for Maryland's own system. AP says it is not clear whether the attacks are connected, and Texas called its outage emergency maintenance.",
    "statements": [
     {
      "statement_id": "ui-1",
@@ -1946,6 +1960,29 @@
      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
      "note": "Federal confirmation that the incidents happened. Says nothing about AI, so it carries no grade.",
      "by_victim": false
+    },
+    {
+     "statement_id": "ui-6",
+     "date": "2026-12-11",
+     "claimant": "Wes Moore, Governor of Maryland",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "Maryland Matters",
+     "pub_type": "article_body",
+     "wording": "coordinated AI-driven cybersecurity incident targeting our unemployment insurance systems",
+     "lang": "en",
+     "relation_to_prior": "adds_independent_evidence",
+     "prior": "ui-1",
+     "strength_change": "stronger",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+     "level": "confirmed",
+     "by_victim": true,
+     "only_for": [
+      "us-ui-md-2026-12"
+     ],
+     "note": "About Maryland's own system only, said when declaring a state of emergency. The first official of an affected state to name AI. Counts only for the Maryland entry; the other states rest on the news reports."
     }
    ]
   },

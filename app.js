@@ -77,9 +77,9 @@
     if(n-Math.min(lastU,n)>90*DAY) return 'quiet';
     return 'ongoing';
   }
-  function stmts(e){
+  function stmts(e,all){
     var a=ATTR[e.attribution_id]||{statements:[]};
-    return a.statements.filter(function(s){return ref==null || day(s.date)<=ref;});
+    return a.statements.filter(function(s){return (ref==null || day(s.date)<=ref) && (all || !s.only_for || s.only_for.indexOf(e.id)>=0);});
   }
   function levelOf(e){
     var best=null; stmts(e).forEach(function(s){ if(s.level&&(!best||RANK[s.level]>RANK[best])) best=s.level; });
@@ -211,8 +211,8 @@
     document.querySelectorAll('#list a').forEach(function(a){a.onclick=function(ev){ev.preventDefault();var g=a.getAttribute('data-wave');if(g){openWave(g);return;}var id=a.getAttribute('data-id');open(byId(id),true);};});
   }
 
-  function trailHTML(e, compact){
-    var ss=stmts(e);
+  function trailHTML(e, compact, all){
+    var ss=stmts(e,all);
     if(!ss.length) return '<p class="method">No AI claim had been made public by this date.</p>';
     return '<ol class="stmts'+(compact?' compact':'')+'">'+ss.map(function(s){
       var flags=[];
@@ -297,7 +297,7 @@
     h+= past ? '<p class="st past">What happened to the claim is hidden while you look at '+fmtD(ref)+'. Go back to today to see it.</p></div>'
              : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(statusNote(a))+'</p></div>';
     h+=howHTML(e,past,true);
-    h+='<h3>Who said what, in order</h3><p class="method">The same statements cover every system in this wave, so they are shown once.</p>'+trailHTML(e,false);
+    h+='<h3>Who said what, in order</h3><p class="method">The same statements cover every system in this wave, so they are shown once. A statement about one state only counts for that state.</p>'+trailHTML(e,false,true);
     h+='<h3>The '+ms.length+' affected systems</h3><ul class="list wavelist">'+ms.map(function(x){
       return '<li><a href="#'+esc(x.id)+'" data-id="'+esc(x.id)+'"><span class="lt">'+esc(x.victim)+'</span><span class="lm">'+esc(STATES[x.region]||x.region)+' · '+STATE_LABEL[x._state]+(x.wave_link?' · '+esc(WLINK_LABEL[x.wave_link]).toLowerCase():'')+' · first reported '+fmt(x.first_reported)+'</span></a></li>';
     }).join('')+'</ul>';
