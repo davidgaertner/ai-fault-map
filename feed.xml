@@ -3,7 +3,7 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Wed, 16 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 11:00:00 +0000</lastBuildDate>
 <item>
 <title>Kentucky state server isolated after AI-assisted hacking wave</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-kentucky-2026-12</link>
@@ -37,7 +37,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-md-2026-12</link>
 <guid isPermaLink="false">us-ui-md-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Baltimore, MD. BEACON unemployment system offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal was still down. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Baltimore, MD. BEACON unemployment system offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal, taken offline on 9 December, was still down on 14 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Missouri unemployment system knocked offline</title>
