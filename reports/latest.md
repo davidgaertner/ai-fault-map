@@ -60,4 +60,4 @@ No new national totals.
 - Affected places: 24 (Canada 3, US 21).
 - Distinct AI attributions: 13 (confirmed 8, reported 4, suspected 1). Each wave counts once. The unemployment wave counts as reported even though Maryland's own entry is confirmed.
 - Public statements: 32.
-- Who first made each claim: the victim or its government in 8 cases (Hugging Face, Bell, Interac, the Office of the CIO, ABA, Fortra, Barracuda's CISO, SDNY prosecutors); a security firm or provider in 1 (Microsoft); news or unnamed sources in 4 (The Record, Reuters, the NYT's unnamed officials, CNN's unnamed security source).
+- Who first made each claim: the victim in 7 cases (Hugging Face, Bell, Interac, the Office of the CIO for Canada's own networks, ABA, Fortra, Barracuda's CISO); prosecutors in 1 (SDNY); a security firm or provider in 1 (Microsoft); news or unnamed sources in 4 (The Record, Reuters, the NYT's unnamed officials, CNN's unnamed security source).
