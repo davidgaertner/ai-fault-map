@@ -3,7 +3,7 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Fri, 18 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:00:00 +0000</lastBuildDate>
 <item>
 <title>Kentucky state server isolated after AI-assisted hacking wave</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-kentucky-2026-12</link>
@@ -24,6 +24,20 @@
 <guid isPermaLink="false">us-nasa-2026-12</guid>
 <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
 <description>Washington, DC. According to the hackers' data, they stole NASA credentials and mailbox files. NASA said it does not comment on specific reports of potential vulnerabilities. First AI claim: Reuters — "A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office"</description>
+</item>
+<item>
+<title>Connecticut unemployment system shut down</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ct-2026-12</link>
+<guid isPermaLink="false">us-ui-ct-2026-12</guid>
+<pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+<description>Wethersfield, CT. ReEmployCT was shut down on 13 December "to prevent the theft of funds"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A preliminary relaunch is planned for 22 December. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
+<title>Mississippi unemployment network taken down</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ms-2026-12</link>
+<guid isPermaLink="false">us-ui-ms-2026-12</guid>
+<pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+<description>Jackson, MS. The department took its network down on 13 December after identifying a "coordinated cyberattack"; no data breach had been found and no reopening date was set as of 15 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Kansas unemployment system knocked offline</title>
@@ -51,7 +65,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-nj-2026-12</link>
 <guid isPermaLink="false">us-ui-nj-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Trenton, NJ. Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Trenton, NJ. Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Service was reported restored by 15 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Pennsylvania unemployment system knocked offline</title>
@@ -79,7 +93,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-wi-2026-12</link>
 <guid isPermaLink="false">us-ui-wi-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Madison, WI. Unemployment portal taken offline as a precaution after attacks on other states. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people; Wisconsin says it has found no fraudulent payments. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Madison, WI. Unemployment portal taken offline as a precaution after attacks on other states. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people; Wisconsin says it has found no fraudulent payments. Service was reported restored by 15 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>South Carolina unemployment tax system taken offline</title>

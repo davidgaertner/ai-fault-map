@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -48,7 +48,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -61,7 +61,8 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -130,7 +131,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The wave's AI link began with an unnamed source telling CNN there was AI tool involvement in \"some, if not all\" of the attacks. On 11 December Governor Wes Moore called Maryland's incident \"AI-driven\"; he did not say what showed AI was used.",
+   "note": "One of 12 systems in this wave. The wave's AI link began with an unnamed source telling CNN there was AI tool involvement in \"some, if not all\" of the attacks. On 11 December Governor Wes Moore called Maryland's incident \"AI-driven\"; he did not say what showed AI was used.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -144,7 +145,8 @@
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
     "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
-    "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/": "https://web.archive.org/web/20261216063215/https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/"
+    "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/": "https://web.archive.org/web/20261217185410/https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -199,7 +201,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -213,7 +215,8 @@
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
     "https://www.kctv5.com/2026/12/11/missouri-unemployment-system-restored-after-suspicious-activity-prompted-shutdown/": "https://web.archive.org/web/20261212063917/https://www.kctv5.com/2026/12/11/missouri-unemployment-system-restored-after-suspicious-activity-prompted-shutdown/",
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
-    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -235,9 +238,9 @@
    "lng": -74.7597,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-10",
-   "resolved": false,
-   "disruption": "Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "last_update": "2026-12-15",
+   "resolved": true,
+   "disruption": "Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Service was reported restored by 15 December.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -259,9 +262,16 @@
      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
      "date": "2026-12-11",
      "type": "news"
+    },
+    {
+     "outlet": "Latin Times (citing USA Today)",
+     "title": "Connecticut and Mississippi unemployment portals hit by cyberattacks",
+     "url": "https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799",
+     "date": "2026-12-15",
+     "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -273,8 +283,10 @@
     "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+    "https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799": "https://web.archive.org/web/20261219112721/https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799",
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
-    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -322,7 +334,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -335,7 +347,8 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
-    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -383,7 +396,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -396,7 +409,8 @@
     "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
-    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -444,7 +458,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -457,7 +471,8 @@
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
-    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -479,9 +494,9 @@
    "lng": -89.4012,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-10",
-   "resolved": false,
-   "disruption": "Unemployment portal taken offline as a precaution after attacks on other states. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people; Wisconsin says it has found no fraudulent payments.",
+   "last_update": "2026-12-15",
+   "resolved": true,
+   "disruption": "Unemployment portal taken offline as a precaution after attacks on other states. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people; Wisconsin says it has found no fraudulent payments. Service was reported restored by 15 December.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -503,9 +518,16 @@
      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
      "date": "2026-12-11",
      "type": "news"
+    },
+    {
+     "outlet": "Latin Times (citing USA Today)",
+     "title": "Connecticut and Mississippi unemployment portals hit by cyberattacks",
+     "url": "https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799",
+     "date": "2026-12-15",
+     "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -517,8 +539,10 @@
     "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261210220628/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
     "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+    "https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799": "https://web.archive.org/web/20261219112721/https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799",
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
-    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -580,7 +604,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 10 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has. Texas called its outage emergency maintenance.",
+   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has. Texas called its outage emergency maintenance.",
    "unchecked": [
     "First report date (approximate)."
    ],
@@ -595,7 +619,8 @@
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
     "https://abc13.com/story/texas-unemployment-website-remains-down-cyber-incident/20154081/": "https://web.archive.org/web/20261213211856/https://abc13.com/story/texas-unemployment-website-remains-down-cyber-incident/20154081/",
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
-    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -654,7 +679,8 @@
     "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
     "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261217112809/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    },
    "attribution_id": "us-unemployment-2026-12",
    "group_title": "US state unemployment systems hit in one wave",
@@ -1470,6 +1496,121 @@
     "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/": "https://web.archive.org/web/20261216112633/https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
     "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/": "https://web.archive.org/web/20261215174527/https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/"
    }
+  },
+  {
+   "id": "us-ui-ct-2026-12",
+   "group": "us-unemployment-2026-12",
+   "title": "Connecticut unemployment system shut down",
+   "victim": "Connecticut Department of Labor (ReEmployCT)",
+   "sector": "Government: social services",
+   "country": "US",
+   "region": "CT",
+   "place": "Wethersfield, CT",
+   "lat": 41.7143,
+   "lng": -72.6526,
+   "kind": "tool",
+   "first_reported": "2026-12-14",
+   "last_update": "2026-12-18",
+   "resolved": false,
+   "disruption": "ReEmployCT was shut down on 13 December \"to prevent the theft of funds\"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A preliminary relaunch is planned for 22 December. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "sources": [
+    {
+     "outlet": "Connecticut Department of Labor",
+     "title": "ReEmployCT Cyberattack Recovery",
+     "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+     "date": "2026-12-18",
+     "type": "victim"
+    },
+    {
+     "outlet": "CT Mirror",
+     "title": "ReEmployCT cyberattack: what to know",
+     "url": "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/",
+     "date": "2026-12-17",
+     "type": "news"
+    },
+    {
+     "outlet": "Connecticut Public",
+     "title": "Cyberattack disrupts CT unemployment system for days",
+     "url": "https://ctpublic.org/2026-12-16/cyberattack-disrupts-ct-unemployment-system-for-days",
+     "date": "2026-12-16",
+     "type": "news"
+    }
+   ],
+   "note": "Added after the first ten. CT Mirror calls it \"the AI-assisted cyber attack\" in its own words; the state's chief information officer spoke about AI-assisted attacks in general, and the Labor Department's own notice does not mention AI.",
+   "unchecked": [
+    "Whether the 66,000 estimate and the AI wording come from a state document; CT Mirror links them but the linked source was not read."
+   ],
+   "sectors": [
+    "government"
+   ],
+   "reach": "regional",
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed",
+   "wave_link": "claimant",
+   "wave_link_note": "CT Mirror, the source of Connecticut's AI wording, names Connecticut; the Labor Commissioner put it among \"these cyberattacks that have disrupted unemployment services across the U.S.\"",
+   "archives": {
+    "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery": "https://web.archive.org/web/20261217144519/https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/",
+    "https://ctpublic.org/2026-12-16/cyberattack-disrupts-ct-unemployment-system-for-days": "https://web.archive.org/web/20261218025518/https://www.ctpublic.org/2026-12-16/cyberattack-disrupts-ct-unemployment-system-for-days",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261217112809/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
+    "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+   }
+  },
+  {
+   "id": "us-ui-ms-2026-12",
+   "group": "us-unemployment-2026-12",
+   "title": "Mississippi unemployment network taken down",
+   "victim": "Mississippi Department of Employment Security",
+   "sector": "Government: social services",
+   "country": "US",
+   "region": "MS",
+   "place": "Jackson, MS",
+   "lat": 32.2988,
+   "lng": -90.1848,
+   "kind": "tool",
+   "first_reported": "2026-12-14",
+   "last_update": "2026-12-15",
+   "resolved": false,
+   "disruption": "The department took its network down on 13 December after identifying a \"coordinated cyberattack\"; no data breach had been found and no reopening date was set as of 15 December.",
+   "sources": [
+    {
+     "outlet": "Latin Times (citing USA Today)",
+     "title": "Connecticut and Mississippi unemployment portals hit by cyberattacks",
+     "url": "https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799",
+     "date": "2026-12-15",
+     "type": "news"
+    }
+   ],
+   "note": "Added after the first ten. The AI link for the wave comes from news reports that do not name Mississippi.",
+   "unchecked": [
+    "USA Today's original report was not read."
+   ],
+   "sectors": [
+    "government"
+   ],
+   "reach": "regional",
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed",
+   "wave_link": "timing",
+   "wave_link_note": "Shut down the same weekend as Connecticut amid the wave; no source ties Mississippi to the AI claim.",
+   "level": "suspected",
+   "level_note": "No source has named Mississippi's system among those where AI was involved; it is grouped with the wave by timing.",
+   "archives": {
+    "https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799": "https://web.archive.org/web/20261219112721/https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799",
+    "https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems": "https://web.archive.org/web/20261211182200/https://www.koaa.com/us-news/crime/apparent-ai-involved-attack-shuts-down-several-state-unemployment-systems",
+    "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/": "https://web.archive.org/web/20261217112809/https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+    "https://inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html": "https://web.archive.org/web/20261212233602/https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
+    "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "https://web.archive.org/web/20261212001053/https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+    "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
+   }
   }
  ],
  "excluded": [
@@ -2051,6 +2192,28 @@
       "us-ui-md-2026-12"
      ],
      "note": "About Maryland's own system only, said when declaring a state of emergency. The first official of an affected state to name AI. Counts only for the Maryland entry; the other states rest on the news reports."
+    },
+    {
+     "statement_id": "ui-7",
+     "date": "2026-12-17",
+     "claimant": "CT Mirror",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "named",
+     "publication": "CT Mirror",
+     "pub_type": "article_body",
+     "wording": "were compromised by the AI-assisted cyber attack",
+     "lang": "en",
+     "relation_to_prior": "unclear",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/",
+     "level": "reported",
+     "only_for": [
+      "us-ui-ct-2026-12"
+     ],
+     "note": "About Connecticut only, in the outlet's own words beside a state estimate of 66,000 compromised accounts. Connecticut's chief information officer spoke about AI in attacks generally, not this one."
     }
    ]
   },
