@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -1512,6 +1512,60 @@
    "wave_link_note": "Shut down the same weekend as Connecticut amid the wave; no source ties Mississippi to the AI claim.",
    "level": "suspected",
    "level_note": "No source has named Mississippi's system among those where AI was involved; it is grouped with the wave by timing."
+  },
+  {
+   "id": "us-allstate-2026-11",
+   "title": "Allstate takes systems offline after AI-driven attacks",
+   "victim": "The Allstate Corporation",
+   "short": "Allstate",
+   "sector": "Insurance",
+   "country": "US",
+   "region": "IL",
+   "place": "Northbrook, IL (headquarters)",
+   "lat": 42.1275,
+   "lng": -87.829,
+   "kind": "tool",
+   "first_reported": "2026-12-15",
+   "last_update": "2026-12-16",
+   "resolved": false,
+   "disruption": "Suspicious activity found from 18 November led Allstate to take applications offline and suspend access to some systems, disrupting customer service, agent support and new business sales; claims and roadside assistance ran on backup plans. Most customer support was back by 1 December, but rolling outages continued into mid-December. Allstate says it does not yet know whether customer data was exposed.",
+   "sources": [
+    {
+     "outlet": "The Allstate Corporation (SEC Form 8-K, Item 8.01)",
+     "title": "Form 8-K, 15 December 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+     "date": "2026-12-15",
+     "type": "victim"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+     "url": "https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
+     "date": "2026-12-16",
+     "type": "news"
+    },
+    {
+     "outlet": "FOX 5 Atlanta",
+     "title": "Allstate says 'almost continuous' AI cyberattacks caused recent outages",
+     "url": "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages",
+     "date": "2026-12-16",
+     "type": "news"
+    }
+   ],
+   "note": "Allstate filed this under Item 8.01 (other events), not Item 1.05 (material cybersecurity incidents), and says it does not expect a material financial impact. Neither the filing nor the CEO's letter says what showed AI was used.",
+   "unchecked": [
+    "The CEO's customer letter itself was not read; its wording is taken from FOX 5's report.",
+    "Headquarters location used for the marker; customers were affected nationwide."
+   ],
+   "sectors": [
+    "other"
+   ],
+   "reach": "national",
+   "attribution_id": "allstate-2026-11",
+   "ai_role": "execution",
+   "role_note": "The CEO wrote that Allstate \"has been attacked almost continuously by artificial intelligence tools\".",
+   "evidence": "not_disclosed",
+   "evidence_note": "Allstate says it \"now believes\" the attacks were AI-driven; it has not said why."
   }
  ],
  "excluded": [
@@ -2233,6 +2287,50 @@
      "url": "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
      "level": "reported",
      "note": "Graded reported: a credible outlet, describing data it reviewed. Also names Kentucky, Mississippi and New Mexico agencies, the National Park Service, federal courts and national labs among about 80 victims; only those with a victim-side fact are on the map."
+    }
+   ]
+  },
+  "allstate-2026-11": {
+   "status": "open",
+   "status_note": "Allstate's own filing and its CEO's letter; no basis given.",
+   "statements": [
+    {
+     "statement_id": "al-1",
+     "date": "2026-12-15",
+     "claimant": "The Allstate Corporation",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "SEC Form 8-K",
+     "pub_type": "report",
+     "wording": "which the Company now believes were artificial intelligence-driven cyberattacks",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+     "level": "confirmed",
+     "note": "Graded confirmed: the victim's own formal filing names AI. \"Now believes\" marks it as the company's current view."
+    },
+    {
+     "statement_id": "al-2",
+     "date": "2026-12-16",
+     "claimant": "Tom Wilson, Allstate CEO",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "Customer letter, as reported by FOX 5 Atlanta",
+     "pub_type": "article_body",
+     "wording": "Over the last several weeks, Allstate has been attacked almost continuously by artificial intelligence tools",
+     "lang": "en",
+     "relation_to_prior": "revises",
+     "prior": "al-1",
+     "strength_change": "stronger",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages",
+     "level": "confirmed",
+     "note": "Drops the filing's \"now believes\"; no new evidence given."
     }
    ]
   }
