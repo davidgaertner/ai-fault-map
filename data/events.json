@@ -1611,6 +1611,65 @@
     "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/": "https://web.archive.org/web/20261216153232/https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
     "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/": "https://web.archive.org/web/20261219064308/https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/"
    }
+  },
+  {
+   "id": "us-allstate-2026-11",
+   "title": "Allstate takes systems offline after AI-driven attacks",
+   "victim": "The Allstate Corporation",
+   "short": "Allstate",
+   "sector": "Insurance",
+   "country": "US",
+   "region": "IL",
+   "place": "Northbrook, IL (headquarters)",
+   "lat": 42.1275,
+   "lng": -87.829,
+   "kind": "tool",
+   "first_reported": "2026-12-15",
+   "last_update": "2026-12-16",
+   "resolved": false,
+   "disruption": "Suspicious activity found from 18 November led Allstate to take applications offline and suspend access to some systems, disrupting customer service, agent support and new business sales; claims and roadside assistance ran on backup plans. Most customer support was back by 1 December, but rolling outages continued into mid-December. Allstate says it does not yet know whether customer data was exposed.",
+   "sources": [
+    {
+     "outlet": "The Allstate Corporation (SEC Form 8-K, Item 8.01)",
+     "title": "Form 8-K, 15 December 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+     "date": "2026-12-15",
+     "type": "victim"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+     "url": "https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
+     "date": "2026-12-16",
+     "type": "news"
+    },
+    {
+     "outlet": "FOX 5 Atlanta",
+     "title": "Allstate says 'almost continuous' AI cyberattacks caused recent outages",
+     "url": "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages",
+     "date": "2026-12-16",
+     "type": "news"
+    }
+   ],
+   "note": "Allstate filed this under Item 8.01 (other events), not Item 1.05 (material cybersecurity incidents), and says it does not expect a material financial impact. Neither the filing nor the CEO's letter says what showed AI was used.",
+   "unchecked": [
+    "The CEO's customer letter itself was not read; its wording is taken from FOX 5's report.",
+    "Headquarters location used for the marker; customers were affected nationwide."
+   ],
+   "sectors": [
+    "other"
+   ],
+   "reach": "national",
+   "attribution_id": "allstate-2026-11",
+   "ai_role": "execution",
+   "role_note": "The CEO wrote that Allstate \"has been attacked almost continuously by artificial intelligence tools\".",
+   "evidence": "not_disclosed",
+   "evidence_note": "Allstate says it \"now believes\" the attacks were AI-driven; it has not said why.",
+   "archives": {
+    "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm": "https://web.archive.org/web/20261221032123/https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+    "https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks": "https://web.archive.org/web/20261221032516/https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages": "https://web.archive.org/web/20261218213842/https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages"
+   }
   }
  ],
  "excluded": [
@@ -2345,7 +2404,7 @@
      "claimant": "The Allstate Corporation",
      "claimant_role": "affected_org",
      "claimant_disclosure": "named",
-     "publication": "SEC Form 8-K",
+     "publication": "SEC Form 8-K, as quoted by BleepingComputer",
      "pub_type": "report",
      "wording": "which the Company now believes were artificial intelligence-driven cyberattacks",
      "lang": "en",
@@ -2354,9 +2413,9 @@
      "strength_change": "n/a",
      "basis_disclosed": "none disclosed",
      "hedged": true,
-     "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+     "url": "https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
      "level": "confirmed",
-     "note": "Graded confirmed: the victim's own formal filing names AI. \"Now believes\" marks it as the company's current view."
+     "note": "Graded confirmed: the victim's own formal filing names AI. \"Now believes\" marks it as the company's current view. The quote is checked against BleepingComputer's copy because sec.gov refuses automated reads; the filing is listed as a source."
     },
     {
      "statement_id": "al-2",

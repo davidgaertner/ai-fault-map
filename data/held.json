@@ -1,14 +1,4 @@
 {
  "updated": "2026-12-21",
- "held": [
-  {
-   "id": "us-allstate-2026-11",
-   "title": "Allstate takes systems offline after AI-driven attacks",
-   "date": "2026-12-21",
-   "action": "new entry held",
-   "reasons": [
-    "statement al-1: quote not matched at https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm (HTTP 403)"
-   ]
-  }
- ]
+ "held": []
 }

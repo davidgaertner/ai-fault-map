@@ -5,6 +5,13 @@
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
 <lastBuildDate>Mon, 21 Dec 2026 11:00:00 +0000</lastBuildDate>
 <item>
+<title>Allstate takes systems offline after AI-driven attacks</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-allstate-2026-11</link>
+<guid isPermaLink="false">us-allstate-2026-11</guid>
+<pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+<description>Northbrook, IL (headquarters). Suspicious activity found from 18 November led Allstate to take applications offline and suspend access to some systems, disrupting customer service, agent support and new business sales; claims and roadside assistance ran on backup plans. Most customer support was back by 1 December, but rolling outages continued into mid-December. Allstate says it does not yet know whether customer data was exposed. First AI claim: The Allstate Corporation — "which the Company now believes were artificial intelligence-driven cyberattacks"</description>
+</item>
+<item>
 <title>Kentucky state server isolated after AI-assisted hacking wave</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-kentucky-2026-12</link>
 <guid isPermaLink="false">us-kentucky-2026-12</guid>
