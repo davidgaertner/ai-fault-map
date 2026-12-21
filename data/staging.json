@@ -2300,7 +2300,7 @@
      "claimant": "The Allstate Corporation",
      "claimant_role": "affected_org",
      "claimant_disclosure": "named",
-     "publication": "SEC Form 8-K",
+     "publication": "SEC Form 8-K, as quoted by BleepingComputer",
      "pub_type": "report",
      "wording": "which the Company now believes were artificial intelligence-driven cyberattacks",
      "lang": "en",
@@ -2309,9 +2309,9 @@
      "strength_change": "n/a",
      "basis_disclosed": "none disclosed",
      "hedged": true,
-     "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+     "url": "https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
      "level": "confirmed",
-     "note": "Graded confirmed: the victim's own formal filing names AI. \"Now believes\" marks it as the company's current view."
+     "note": "Graded confirmed: the victim's own formal filing names AI. \"Now believes\" marks it as the company's current view. The quote is checked against BleepingComputer's copy because sec.gov refuses automated reads; the filing is listed as a source."
     },
     {
      "statement_id": "al-2",
