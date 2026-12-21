@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -2332,6 +2332,50 @@
      "url": "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
      "level": "reported",
      "note": "Graded reported: a credible outlet, describing data it reviewed. Also names Kentucky, Mississippi and New Mexico agencies, the National Park Service, federal courts and national labs among about 80 victims; only those with a victim-side fact are on the map."
+    }
+   ]
+  },
+  "allstate-2026-11": {
+   "status": "open",
+   "status_note": "Allstate's own filing and its CEO's letter; no basis given.",
+   "statements": [
+    {
+     "statement_id": "al-1",
+     "date": "2026-12-15",
+     "claimant": "The Allstate Corporation",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "SEC Form 8-K",
+     "pub_type": "report",
+     "wording": "which the Company now believes were artificial intelligence-driven cyberattacks",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+     "level": "confirmed",
+     "note": "Graded confirmed: the victim's own formal filing names AI. \"Now believes\" marks it as the company's current view."
+    },
+    {
+     "statement_id": "al-2",
+     "date": "2026-12-16",
+     "claimant": "Tom Wilson, Allstate CEO",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "Customer letter, as reported by FOX 5 Atlanta",
+     "pub_type": "article_body",
+     "wording": "Over the last several weeks, Allstate has been attacked almost continuously by artificial intelligence tools",
+     "lang": "en",
+     "relation_to_prior": "revises",
+     "prior": "al-1",
+     "strength_change": "stronger",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages",
+     "level": "confirmed",
+     "note": "Drops the filing's \"now believes\"; no new evidence given."
     }
    ]
   }
