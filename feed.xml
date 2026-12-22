@@ -3,7 +3,14 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Mon, 21 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:00:00 +0000</lastBuildDate>
+<item>
+<title>Justice Department emergency-alert system taken offline after breach</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-doj-2026-12</link>
+<guid isPermaLink="false">us-doj-2026-12</guid>
+<pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+<description>Washington, DC. A legacy system used to notify Justice Department staff in emergencies, already being decommissioned, was taken offline. The department says there are no significant service disruptions; attacker logs suggest access to databases of staff phone numbers and text messages. First AI claim: BleepingComputer, reporting Gambit Security's finding — "compromised its emergency communications system in an AI-powered cyberattack"</description>
+</item>
 <item>
 <title>Allstate takes systems offline after AI-driven attacks</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-allstate-2026-11</link>
