@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -1566,6 +1566,52 @@
    "role_note": "The CEO wrote that Allstate \"has been attacked almost continuously by artificial intelligence tools\".",
    "evidence": "not_disclosed",
    "evidence_note": "Allstate says it \"now believes\" the attacks were AI-driven; it has not said why."
+  },
+  {
+   "id": "us-doj-2026-12",
+   "title": "Justice Department emergency-alert system taken offline after breach",
+   "victim": "US Department of Justice",
+   "short": "Justice Dept.",
+   "sector": "Government: justice",
+   "country": "US",
+   "region": "DC",
+   "place": "Washington, DC",
+   "lat": 38.8932,
+   "lng": -77.0249,
+   "kind": "tool",
+   "first_reported": "2026-12-16",
+   "last_update": "2026-12-16",
+   "resolved": false,
+   "disruption": "A legacy system used to notify Justice Department staff in emergencies, already being decommissioned, was taken offline. The department says there are no significant service disruptions; attacker logs suggest access to databases of staff phone numbers and text messages.",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+     "url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+     "date": "2026-12-16",
+     "type": "news"
+    },
+    {
+     "outlet": "eSecurity Planet",
+     "title": "DOJ Cyberattack: Emergency Alert System Reportedly Breached",
+     "url": "https://www.esecurityplanet.com/news/news-doj-cyberattack-emergency-alert-system/",
+     "date": "2026-12-17",
+     "type": "news"
+    }
+   ],
+   "note": "The department confirmed the breach to Reuters but did not mention AI. The AI link rests on Gambit Security's finding of exposed ARTEX logs, as reported; Forbes first reported it (paywalled). No source puts it in the same activity as the Reuters-reported wave on other agencies.",
+   "unchecked": [
+    "Forbes' original report and Gambit Security's own findings were not read."
+   ],
+   "sectors": [
+    "government"
+   ],
+   "reach": "national",
+   "attribution_id": "doj-2026-12",
+   "ai_role": "execution",
+   "role_note": "Reported as carried out with ARTEX, an AI-powered penetration-testing framework.",
+   "evidence": "not_disclosed",
+   "evidence_note": "Gambit Security found the attackers' ARTEX logs, exposed by mistake; the logs are not published."
   }
  ],
  "excluded": [
@@ -2331,6 +2377,31 @@
      "url": "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages",
      "level": "confirmed",
      "note": "Drops the filing's \"now believes\"; no new evidence given."
+    }
+   ]
+  },
+  "doj-2026-12": {
+   "status": "open",
+   "status_note": "A security firm's finding, as reported. The department has not named AI.",
+   "statements": [
+    {
+     "statement_id": "doj-1",
+     "date": "2026-12-16",
+     "claimant": "BleepingComputer, reporting Gambit Security's finding",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "named",
+     "publication": "BleepingComputer",
+     "pub_type": "article_body",
+     "wording": "compromised its emergency communications system in an AI-powered cyberattack",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "logs from ARTEX that the attackers exposed by mistake, found by Gambit Security",
+     "hedged": false,
+     "url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+     "level": "reported",
+     "note": "Graded reported: a credible outlet relaying a security firm's finding."
     }
    ]
   }
