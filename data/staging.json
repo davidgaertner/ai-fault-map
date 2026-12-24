@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -1430,9 +1430,9 @@
    "lng": -72.6526,
    "kind": "tool",
    "first_reported": "2026-12-14",
-   "last_update": "2026-12-18",
+   "last_update": "2026-12-22",
    "resolved": false,
-   "disruption": "ReEmployCT was shut down on 13 December \"to prevent the theft of funds\"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A preliminary relaunch is planned for 22 December. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "ReEmployCT was shut down on 13 December \"to prevent the theft of funds\"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A relaunch planned for 22 December was postponed after final tests found critical security issues; no new date was set. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
    "sources": [
     {
      "outlet": "Connecticut Department of Labor",
@@ -1453,6 +1453,13 @@
      "title": "Cyberattack disrupts CT unemployment system for days",
      "url": "https://ctpublic.org/2026-12-16/cyberattack-disrupts-ct-unemployment-system-for-days",
      "date": "2026-12-16",
+     "type": "news"
+    },
+    {
+     "outlet": "WFSB",
+     "title": "Connecticut unemployment system relaunch delayed",
+     "url": "https://wfsb.com/2026/12/22/connecticut-unemployment-system-expected-relaunch-after-cyberattack",
+     "date": "2026-12-22",
      "type": "news"
     }
    ],
