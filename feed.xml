@@ -3,7 +3,7 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Wed, 23 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 11:00:00 +0000</lastBuildDate>
 <item>
 <title>Justice Department emergency-alert system taken offline after breach</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-doj-2026-12</link>
@@ -44,7 +44,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ct-2026-12</link>
 <guid isPermaLink="false">us-ui-ct-2026-12</guid>
 <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
-<description>Wethersfield, CT. ReEmployCT was shut down on 13 December "to prevent the theft of funds"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A preliminary relaunch is planned for 22 December. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Wethersfield, CT. ReEmployCT was shut down on 13 December "to prevent the theft of funds"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A relaunch planned for 22 December was postponed after final tests found critical security issues; no new date was set. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Mississippi unemployment network taken down</title>
