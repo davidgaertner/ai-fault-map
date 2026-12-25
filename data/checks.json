@@ -430,5 +430,18 @@
    "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack": "https://web.archive.org/web/20261221024409/https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
   },
   "checked": "2026-12-23"
+ },
+ "us-collegeboard-2026-11": {
+  "hash": "e29bd4e8a79ed14f",
+  "status": "pass",
+  "reasons": [],
+  "warnings": [],
+  "summary": "quotes matched 1 of 1 · sources archived 3 of 3",
+  "archives": {
+   "https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/": "https://web.archive.org/web/20261214173850/https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
+   "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/": "https://web.archive.org/web/20261225112701/https://cyberscoop.com/college-board-data-breach-ai-tool-artex/",
+   "https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/": "https://web.archive.org/web/20261209053050/https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/"
+  },
+  "checked": "2026-12-25"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -1779,6 +1779,65 @@
     "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident": "https://web.archive.org/web/20261223112612/https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident",
     "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack": "https://web.archive.org/web/20261221024409/https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
    }
+  },
+  {
+   "id": "us-collegeboard-2026-11",
+   "title": "College Board suspends accounts and financial-aid form after AI-linked breach",
+   "victim": "College Board",
+   "short": "College Board",
+   "sector": "Education: testing",
+   "country": "US",
+   "region": "NY",
+   "place": "New York, NY (headquarters)",
+   "lat": 40.7143,
+   "lng": -74.0154,
+   "kind": "tool",
+   "first_reported": "2026-11-29",
+   "last_update": "2026-12-04",
+   "resolved": false,
+   "disruption": "Attackers reached names and email addresses and in some cases triggered password resets on a small share of accounts. College Board stopped new account creation, took the CSS Profile financial-aid application offline, signed users out and disabled affected accounts. It says there is no evidence of access to test scores; the 5 December SAT went ahead with reduced account features.",
+   "sources": [
+    {
+     "outlet": "ABC News (via ABC30)",
+     "title": "College Board investigating possible AI cyberattack that exposed user data",
+     "url": "https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
+     "date": "2026-11-30",
+     "type": "news"
+    },
+    {
+     "outlet": "CyberScoop",
+     "title": "College Board data breach tied to AI tool",
+     "url": "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/",
+     "date": "2026-11-30",
+     "type": "news"
+    },
+    {
+     "outlet": "CPO Magazine",
+     "title": "Sophisticated AI-enabled security breach hits SAT administrator College Board, exposing user data",
+     "url": "https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/",
+     "date": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "note": "Found late: first reported on 29 November and missed by the daily runs until 25 December. College Board's own notice was not found; its wording is taken from ABC News.",
+   "unchecked": [
+    "College Board's own published notice.",
+    "When services were fully restored."
+   ],
+   "sectors": [
+    "schools"
+   ],
+   "reach": "national",
+   "attribution_id": "collegeboard-2026-11",
+   "ai_role": "execution",
+   "role_note": "A spokesperson said the attack had the \"markings of being facilitated by ARTEX or some other agentic AI attack framework\".",
+   "evidence": "not_disclosed",
+   "evidence_note": "College Board calls it a preliminary assessment and has not said what it rests on.",
+   "archives": {
+    "https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/": "https://web.archive.org/web/20261214173850/https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
+    "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/": "https://web.archive.org/web/20261225112701/https://cyberscoop.com/college-board-data-breach-ai-tool-artex/",
+    "https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/": "https://web.archive.org/web/20261209053050/https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/"
+   }
   }
  ],
  "excluded": [
@@ -2594,6 +2653,31 @@
      "url": "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident",
      "level": "confirmed",
      "note": "Graded confirmed: the victim's own notice names AI."
+    }
+   ]
+  },
+  "collegeboard-2026-11": {
+   "status": "open",
+   "status_note": "The victim's preliminary assessment; no basis given.",
+   "statements": [
+    {
+     "statement_id": "cb-1",
+     "date": "2026-11-29",
+     "claimant": "College Board",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "Statement, as reported by ABC News",
+     "pub_type": "article_body",
+     "wording": "preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": true,
+     "url": "https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
+     "level": "confirmed",
+     "note": "Graded confirmed: the victim itself names AI, as a preliminary assessment."
     }
    ]
   }

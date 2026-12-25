@@ -3,7 +3,7 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Thu, 24 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:00:00 +0000</lastBuildDate>
 <item>
 <title>Justice Department emergency-alert system taken offline after breach</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-doj-2026-12</link>
@@ -157,6 +157,13 @@
 <guid isPermaLink="false">us-fortra-2026-11</guid>
 <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
 <description>Eden Prairie, MN. Email protection services shut down 29 Nov; Cobalt Strike download server taken offline 30 Nov; every license key revoked 7 Dec. First AI claim: Fortra — "AI-driven cybersecurity event"</description>
+</item>
+<item>
+<title>College Board suspends accounts and financial-aid form after AI-linked breach</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-collegeboard-2026-11</link>
+<guid isPermaLink="false">us-collegeboard-2026-11</guid>
+<pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+<description>New York, NY (headquarters). Attackers reached names and email addresses and in some cases triggered password resets on a small share of accounts. College Board stopped new account creation, took the CSS Profile financial-aid application offline, signed users out and disabled affected accounts. It says there is no evidence of access to test scores; the 5 December SAT went ahead with reduced account features. First AI claim: College Board — "preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged"</description>
 </item>
 <item>
 <title>American Bar Association website down under "AI-powered malicious activity"</title>
