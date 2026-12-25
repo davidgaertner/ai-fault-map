@@ -306,21 +306,22 @@
   "checked": "2026-12-12"
  },
  "us-usda-2026-11": {
-  "hash": "cdbbfa2c07fbe822",
+  "hash": "7b3256749ff5d8fd",
   "status": "pass",
   "reasons": [],
   "warnings": [
-   "statement usda-1: possible speaker mismatch ('Unnamed US officials, as reported by The New York Times' not named on the page)",
+   "statement usda-1: possible speaker mismatch ('Unnamed US officials and cybersecurity experts, as reported by The New York Times' not named on the page)",
    "statement usda-1: possible scope mismatch ('USDA' not named on the page)",
    "statement usda-2: possible scope mismatch ('USDA' not named on the page)",
-   "source unavailable for archiving: https://www.agweb.com/news/cyberattack-hits-usda-agency-expects-fsa-programs-be-and-running-soon"
+   "source unavailable for archiving: https://www.agweb.com/news/cyberattack-hits-usda-agency-expects-fsa-programs-be-and-running-soon",
+   "source unavailable for archiving: https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
   ],
-  "summary": "quotes matched 2 of 2 · sources archived 2 of 3 · 1 source unavailable",
+  "summary": "quotes matched 2 of 2 · sources archived 2 of 4 · 2 source unavailable",
   "archives": {
-   "https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks": "https://web.archive.org/web/20261211063021/https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks",
+   "https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks": "https://web.archive.org/web/20261222112715/https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks",
    "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt": "https://web.archive.org/web/20261212155813/https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
   },
-  "checked": "2026-12-12"
+  "checked": "2026-12-25"
  },
  "us-kentucky-2026-12": {
   "hash": "681c3e568d480f05",
