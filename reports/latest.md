@@ -1,63 +1,59 @@
-# AI Fault Map: weekly report, 18 Dec 2026
+# AI Fault Map: weekly report, 25 Dec 2026
 
 Map: https://davidgaertner.github.io/ai-fault-map/
 
 ## Biggest stories
-- **Maryland's governor named AI for Maryland's unemployment attack (confirmed, Maryland only).** Declaring a state of emergency on 11 Dec, Wes Moore called it a "coordinated AI-driven cybersecurity incident targeting our unemployment insurance systems" (Maryland Matters). He is the first official of an affected state to name AI. The other nine states in the wave still rest on news reports (reported), and South Carolina is still on timing only (suspected).
-- **AI-assisted hacking wave hit US government agencies (reported).** Reuters (14 Dec) reviewed data the hackers exposed online, about 80 victims in all, and wrote that "a fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office". On the map: Kentucky (isolated a server), the Energy Department (says it secured its systems) and NASA (credentials and mailbox files taken, per the hackers' data). No agency has named AI.
-- **USDA farm-program systems were cut off for more than a week (reported).** Unnamed officials told the NYT AI "most likely" let the hackers carry out several intrusions in quick succession.
-- **Barracuda (confirmed) and ConnectWise (reported) added from October and November.** Barracuda's own CISO named AI; for ConnectWise the claim is Microsoft's.
-- **Government of Canada claim narrowed.** On 3 Dec the Cyber Centre said "there have been no other incidents where data have been compromised"; Global Affairs put the toll at about 4,600 people and organizations and 125,000 documents.
+- **Allstate named AI in a formal SEC filing (confirmed).** Its 15 Dec 8-K says the outages that began 18 Nov came from attacks "which the Company now believes were artificial intelligence-driven cyberattacks". The CEO's customer letter dropped the hedge: "Allstate has been attacked almost continuously by artificial intelligence tools". Customer service, agent support and new sales were disrupted.
+- **Connecticut and Mississippi joined the unemployment wave.** Connecticut's ReEmployCT has been down since 13 Dec, with about 66,000 accounts compromised in what CT Mirror calls "the AI-assisted cyber attack" (reported, Connecticut only). Its 22 Dec relaunch was postponed after final tests found critical security issues. Mississippi took its network down the same weekend after a "coordinated cyberattack"; it is on the map by timing only (suspected).
+- **Justice Department emergency-alert system breached (reported).** DOJ confirmed that a legacy notification system was taken offline. Gambit Security found the attackers' exposed ARTEX logs, and BleepingComputer reports the system was "compromised ... in an AI-powered cyberattack". DOJ has not named AI.
+- **Two November breaches the daily runs missed, both named by the victims (confirmed).** DoorDash: "unauthorized actors used AI tools to gain access to information about our users" (3 Dec). College Board: "this activity involved sophisticated AI tools" (29 Nov, preliminary); it took its CSS Profile financial-aid form offline.
 
 ## Added or updated this week
-- Added: Barracuda (Nov), ConnectWise (Oct), USDA (Nov), Kentucky, Energy Department and NASA (Dec, one wave).
-- Updated: Maryland (governor's statement, now confirmed for Maryland; still down 14 Dec), Missouri (restored by 11 Dec, marked resolved), Texas (still down 12 Dec), deepfake CEO fraud (SDNY release added), Government of Canada (Cyber Centre 3 Dec, GAC counts).
-- Every entry now shows "AI's role", "Evidence shown" and "Victim named AI?"; wave entries show how each one is tied to the AI claim. Attacks *on* AI systems now have their own marker (none yet).
+- Added: Connecticut and Mississippi (unemployment wave), Allstate, Justice Department, DoorDash, College Board.
+- Updated: New Jersey and Wisconsin (restored by 15 Dec, marked resolved), Connecticut (relaunch postponed 22 Dec).
 
 ## Statements added, with relations
-- ui-6, Wes Moore (11 Dec): adds independent evidence, stronger wording; applies to Maryland only.
-- ui-4, AP: revises, weaker ("it's not clear ... whether the attacks are connected").
-- ui-5, Labor Department Inspector General: "is aware of cybersecurity incidents affecting state workforce agencies"; no AI.
-- gc-5, Cyber Centre (3 Dec): revises gc-1, weaker.
-- df-doj, SDNY release: the defendants "would use SI to mimic the CEO's voice and/or image".
-- govhack-1, Reuters (14 Dec): first claim for the US agencies wave.
-- bar-1 (Barracuda), cw-1 (Microsoft on ConnectWise), usda-1 and usda-2 (NYT officials, SpyCloud): first claims for new entries.
+- ui-7, CT Mirror (17 Dec): first AI wording for Connecticut, reported; counts for Connecticut only.
+- al-1, Allstate 8-K (15 Dec): first; hedged ("now believes").
+- al-2, Allstate CEO letter (16 Dec): revises al-1 with stronger wording and no new evidence.
+- doj-1, BleepingComputer reporting Gambit Security (16 Dec): first.
+- dd-1, DoorDash notice (3 Dec): first.
+- cb-1, College Board statement (29 Nov): first; preliminary.
 
 ## Paywalled stories to check (UBC)
-- New York Times, 4 Dec, on ARTEX and the CIA, FBI and USDA breaches (the USDA wording is taken from The Next Web's summary).
-- Forbes, about 16 Dec: "a wave of AI-powered cyberattacks hit the US Department of Justice" (seen only through Crypto Briefing; DOJ has not commented).
-- Reuters original, 14 Dec, "US space, energy and patent agencies hit by new AI hacking wave" (read through syndicated copies).
-- The Logic, "An AI hacking wildfire is burning through Canada's old tech": https://thelogic.co/news/ai-cyberattacks-overrun-canada-tech/
+- Forbes, about 16 Dec, on the Justice Department breach (first report; Gambit Security's findings).
+- New York Times, 4 Dec, on ARTEX and the CIA, FBI and USDA (still read only through The Next Web).
+- NPR, 29 Nov, College Board statement on ARTEX (not paywalled; College Board's own notice still not found).
 
 ## Corrections
 No new GitHub issues and no rows in the correction form's responses Sheet.
 
 ## Leads not yet sourced or not yet on the map
-- Infrawatch's ARTEX finding on 81 US government servers (9 to 10 Dec): no victims named in accessible coverage, and no source says it is the same activity Reuters reported.
-- Department of Justice (Forbes via Crypto Briefing): no DOJ confirmation, no disruption reported.
-- USPTO, Mississippi and New Mexico agencies, the National Park Service, federal courts and national labs: named in the hackers' data, but none has confirmed or reported a disruption.
-- Alaska's payment system, Colorado's CORE, payment outages in Arizona, Illinois, Iowa and Maine, and nine state health-insurance marketplaces (Stateline, 14 Dec): no AI claim is tied to any of them.
-- Connecticut assistant attorney general on AI in healthcare breaches (GovTech, 8 Dec): a general warning, with no specific attack named.
+- Maine, Michigan, Ohio, Virginia and Wyoming: listed among the 17 unemployment systems hit (Stateline, 16 Dec), with no per-state disruption or AI tie found.
+- USPTO, Mississippi and New Mexico agencies, the National Park Service, federal courts and labs: named in the hackers' data (Reuters, 14 Dec); none has confirmed a disruption.
+- Infrawatch's 81-server ARTEX finding: still no named victims.
+- State Department embassy payments, Principal, HashiCorp, AGCO, LG Energy Solution (The Next Web, 18 Dec): no AI claim.
 
 ## Friday checks
 - Alberta privacy commissioner: no new published breach decisions.
-- Hansard: on 9 Dec the defence minister answered a question on the Global Affairs attack without naming AI.
+- Hansard and committees: the House rose for the holidays; no new ministerial statements naming AI.
 - Wider context: no new editions.
 
 ## Held entries
-None.
+None. Allstate was held for an hour on 21 Dec because sec.gov blocks automated reads; its quote is now checked against BleepingComputer's copy of the filing.
 
 ## Speaker and scope flags (from the checks)
-- Interac: two quotes matched only in the archived copy; Le Devoir still can't be archived.
-- Deepfake CEO fraud: the df-doj quote matched only in the archived copy; the entry's short name doesn't appear on the page (expected, since it is our label).
-- Barracuda: bar-1 matched only in the archived copy.
-- USDA: The Next Web's summary names neither the unnamed officials nor USDA in the quoted sentence (the scope rests on SpyCloud's finding); AgWeb can't be archived.
+No new flags this week. Last week's still stand: Interac, the deepfake CEO case and Barracuda have quotes matched only in archived copies, and the USDA quote names neither the officials nor USDA.
 
 ## National totals
 No new national totals.
 
 ## Tally
-- Affected places: 24 (Canada 3, US 21).
-- Distinct AI attributions: 13 (confirmed 8, reported 4, suspected 1). Each wave counts once. The unemployment wave counts as reported even though Maryland's own entry is confirmed.
-- Public statements: 32.
-- Who first made each claim: the victim in 7 cases (Hugging Face, Bell, Interac, the Office of the CIO for Canada's own networks, ABA, Fortra, Barracuda's CISO); prosecutors in 1 (SDNY); a security firm or provider in 1 (Microsoft); news or unnamed sources in 4 (The Record, Reuters, the NYT's unnamed officials, CNN's unnamed security source).
+- Affected places: 30 (Canada 3, US 27).
+- Distinct AI attributions: 17 (confirmed 11, reported 5, suspected 1). Each wave counts once; the unemployment wave counts as reported, though Maryland's own entry is confirmed.
+- Public statements: 38.
+- Who first made each claim:
+  - The victim in 10 cases: Hugging Face, Bell, Interac, the Office of the CIO, ABA, Fortra, Barracuda, Allstate, DoorDash, College Board.
+  - Prosecutors in 1: SDNY.
+  - A security firm in 1: Microsoft.
+  - News or unnamed sources in 5: The Record, Reuters, the NYT's unnamed officials, CNN's unnamed security source, BleepingComputer on Gambit's finding.
