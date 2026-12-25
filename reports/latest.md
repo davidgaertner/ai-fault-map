@@ -36,7 +36,7 @@ No new GitHub issues and no rows in the correction form's responses Sheet.
 
 ## Friday checks
 - Alberta privacy commissioner: no new published breach decisions.
-- Hansard and committees: the House rose for the holidays; no new ministerial statements naming AI.
+- Hansard and committees: searches found no new ministerial statements naming AI.
 - Wider context: no new editions.
 
 ## Held entries
