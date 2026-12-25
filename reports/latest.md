@@ -22,7 +22,7 @@ Map: https://davidgaertner.github.io/ai-fault-map/
 
 ## Paywalled stories to check (UBC)
 - Forbes, about 16 Dec, on the Justice Department breach (first report; Gambit Security's findings).
-- New York Times, 4 Dec, on ARTEX and the CIA, FBI and USDA (still read only through The Next Web).
+- Done: New York Times, 4 Dec, "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies". Read from Dave's copy on 25 Dec. The USDA entry now follows the Times' softer wording ("more likely", not "most likely").
 - NPR, 29 Nov, College Board statement on ARTEX (not paywalled; College Board's own notice still not found).
 
 ## Corrections
