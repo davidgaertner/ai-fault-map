@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -1727,6 +1727,98 @@
    "role_note": "A spokesperson said the attack had the \"markings of being facilitated by ARTEX or some other agentic AI attack framework\".",
    "evidence": "not_disclosed",
    "evidence_note": "College Board calls it a preliminary assessment and has not said what it rests on."
+  },
+  {
+   "id": "us-workos-2026-10",
+   "title": "WorkOS sales app breached with AI-assisted framework",
+   "victim": "WorkOS",
+   "short": "WorkOS",
+   "sector": "Technology: identity software",
+   "country": "US",
+   "region": "CA",
+   "place": "San Francisco, CA (headquarters)",
+   "lat": 37.7897,
+   "lng": -122.3972,
+   "kind": "tool",
+   "first_reported": "2026-11-01",
+   "last_update": "2026-11-06",
+   "resolved": false,
+   "disruption": "Unauthorized access, found on 30 October, to an internal app used by the sales team exposed customers' business contact details, account histories and excerpts of sales calls, support discussions and Slack conversations. WorkOS says its production services were not affected; it shut external access to the app.",
+   "sources": [
+    {
+     "outlet": "WorkOS",
+     "title": "October 30th, 2026 data security incident",
+     "url": "https://workos.com/security/bulletins/october-30th-2026-data-security-incident",
+     "date": "2026-11-01",
+     "type": "victim"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "WorkOS says attacker used ARTEX AI to breach internal sales app",
+     "url": "https://bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app",
+     "date": "2026-11-03",
+     "type": "news"
+    }
+   ],
+   "note": "Found late: first reported at the end of October and missed by the daily runs until 26 December. WorkOS's founder named ARTEX in posts on X; the company's notice describes the framework without naming it.",
+   "unchecked": [
+    "The founder's posts naming ARTEX were not read."
+   ],
+   "sectors": [
+    "other"
+   ],
+   "reach": "national",
+   "attribution_id": "workos-2026-10",
+   "ai_role": "execution",
+   "role_note": "WorkOS says the attacker used the framework \"to automate reconnaissance and exploitation attempts\".",
+   "evidence": "not_disclosed",
+   "evidence_note": "Based on WorkOS's investigation with an outside forensics firm; findings not published."
+  },
+  {
+   "id": "us-chainalysis-2026-10",
+   "title": "Chainalysis systems breached with agentic techniques",
+   "victim": "Chainalysis",
+   "short": "Chainalysis",
+   "sector": "Technology: blockchain analysis",
+   "country": "US",
+   "region": "NY",
+   "place": "New York, NY (headquarters)",
+   "lat": 40.7411,
+   "lng": -73.9897,
+   "kind": "tool",
+   "first_reported": "2026-10-30",
+   "last_update": "2026-11-04",
+   "resolved": false,
+   "disruption": "An attacker reached internal systems and tools in October. Chainalysis first said user IDs, names, emails and role labels were exposed; on 4 November it said names, usernames, password hashes and live tokens for all its users had been exposed.",
+   "sources": [
+    {
+     "outlet": "Chainalysis",
+     "title": "Security incident, October 30",
+     "url": "https://www.chainalysis.com/blog/security-incident-october-30/",
+     "date": "2026-10-30",
+     "type": "victim"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "Chainalysis discloses data breach from offensive agentic techniques",
+     "url": "https://bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques",
+     "date": "2026-10-31",
+     "type": "news"
+    }
+   ],
+   "note": "Found late: first reported at the end of October and missed by the daily runs until 26 December. Chainalysis says \"agentic\", not \"AI\"; agentic techniques are AI agents acting with some autonomy.",
+   "unchecked": [
+    "How Chainalysis knew the techniques were agentic."
+   ],
+   "sectors": [
+    "other"
+   ],
+   "reach": "national",
+   "attribution_id": "chainalysis-2026-10",
+   "ai_role": "execution",
+   "role_note": "Chainalysis says the attacker used \"offensive agentic techniques to gain unauthorized access\".",
+   "evidence": "not_disclosed",
+   "evidence_note": "Chainalysis has not published what showed the techniques were agentic."
   }
  ],
  "excluded": [
@@ -2567,6 +2659,56 @@
      "url": "https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
      "level": "confirmed",
      "note": "Graded confirmed: the victim itself names AI, as a preliminary assessment."
+    }
+   ]
+  },
+  "workos-2026-10": {
+   "status": "open",
+   "status_note": "The company's own notice; no detail on how it knew.",
+   "statements": [
+    {
+     "statement_id": "wo-1",
+     "date": "2026-11-01",
+     "claimant": "WorkOS",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "WorkOS security bulletin",
+     "pub_type": "statement",
+     "wording": "AI-assisted offensive security framework to automate reconnaissance and exploitation attempts",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "the company's investigation",
+     "hedged": false,
+     "url": "https://workos.com/security/bulletins/october-30th-2026-data-security-incident",
+     "level": "confirmed",
+     "note": "Graded confirmed: the victim's own notice names AI."
+    }
+   ]
+  },
+  "chainalysis-2026-10": {
+   "status": "open",
+   "status_note": "The company's own notice; it says \"agentic\" and gives no basis.",
+   "statements": [
+    {
+     "statement_id": "ch-1",
+     "date": "2026-10-30",
+     "claimant": "Chainalysis",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "Chainalysis blog",
+     "pub_type": "statement",
+     "wording": "Chainalysis detected an external actor using offensive agentic techniques to gain unauthorized access to Chainalysis systems",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.chainalysis.com/blog/security-incident-october-30/",
+     "level": "confirmed",
+     "note": "Graded confirmed: the victim's own notice names agentic (AI agent) techniques."
     }
    ]
   }
