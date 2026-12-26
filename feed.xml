@@ -3,7 +3,7 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Fri, 25 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 11:00:00 +0000</lastBuildDate>
 <item>
 <title>Justice Department emergency-alert system taken offline after breach</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-doj-2026-12</link>
@@ -199,6 +199,20 @@
 <guid isPermaLink="false">us-deepfake-ceo-2026-11</guid>
 <pubDate>Fri, 06 Nov 2026 11:00:00 +0000</pubDate>
 <description>New York, NY (where charged). Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined. First AI claim: US Attorney's Office, Southern District of New York (describing the indictment) — "would use SI to mimic the CEO's voice and/or image in calls with the employee"</description>
+</item>
+<item>
+<title>WorkOS sales app breached with AI-assisted framework</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-workos-2026-10</link>
+<guid isPermaLink="false">us-workos-2026-10</guid>
+<pubDate>Sun, 01 Nov 2026 11:00:00 +0000</pubDate>
+<description>San Francisco, CA (headquarters). Unauthorized access, found on 30 October, to an internal app used by the sales team exposed customers' business contact details, account histories and excerpts of sales calls, support discussions and Slack conversations. WorkOS says its production services were not affected; it shut external access to the app. First AI claim: WorkOS — "AI-assisted offensive security framework to automate reconnaissance and exploitation attempts"</description>
+</item>
+<item>
+<title>Chainalysis systems breached with agentic techniques</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-chainalysis-2026-10</link>
+<guid isPermaLink="false">us-chainalysis-2026-10</guid>
+<pubDate>Fri, 30 Oct 2026 11:00:00 +0000</pubDate>
+<description>New York, NY (headquarters). An attacker reached internal systems and tools in October. Chainalysis first said user IDs, names, emails and role labels were exposed; on 4 November it said names, usernames, password hashes and live tokens for all its users had been exposed. First AI claim: Chainalysis — "Chainalysis detected an external actor using offensive agentic techniques to gain unauthorized access to Chainalysis systems"</description>
 </item>
 <item>
 <title>ConnectWise shuts cloud backup after state-linked AI-driven attack</title>

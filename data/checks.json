@@ -444,5 +444,29 @@
    "https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/": "https://web.archive.org/web/20261209053050/https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/"
   },
   "checked": "2026-12-25"
+ },
+ "us-workos-2026-10": {
+  "hash": "ace7becedfa55062",
+  "status": "pass",
+  "reasons": [],
+  "warnings": [],
+  "summary": "quotes matched 1 of 1 · sources archived 2 of 2",
+  "archives": {
+   "https://workos.com/security/bulletins/october-30th-2026-data-security-incident": "https://web.archive.org/web/20261219032522/https://workos.com/security/bulletins/october-30th-2026-data-security-incident",
+   "https://bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app": "https://web.archive.org/web/20261219033152/https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/"
+  },
+  "checked": "2026-12-26"
+ },
+ "us-chainalysis-2026-10": {
+  "hash": "45bcb63fd4916101",
+  "status": "pass",
+  "reasons": [],
+  "warnings": [],
+  "summary": "quotes matched 1 of 1 · sources archived 2 of 2",
+  "archives": {
+   "https://www.chainalysis.com/blog/security-incident-october-30/": "https://web.archive.org/web/20261221024833/https://www.chainalysis.com/blog/security-incident-october-30/",
+   "https://bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques": "https://web.archive.org/web/20261223142926/https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/"
+  },
+  "checked": "2026-12-26"
  }
 }
