@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -1437,9 +1437,9 @@
    "lng": -72.6526,
    "kind": "tool",
    "first_reported": "2026-12-14",
-   "last_update": "2026-12-22",
+   "last_update": "2026-12-24",
    "resolved": false,
-   "disruption": "ReEmployCT was shut down on 13 December \"to prevent the theft of funds\"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A relaunch planned for 22 December was postponed after final tests found critical security issues; no new date was set. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "ReEmployCT was shut down on 13 December \"to prevent the theft of funds\"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A relaunch planned for 22 December was postponed after final tests found critical security issues; no new date was set. From 28 December some claimants could file weekly certifications by phone and receive payments. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
    "sources": [
     {
      "outlet": "Connecticut Department of Labor",
@@ -1467,6 +1467,13 @@
      "title": "Connecticut unemployment system relaunch delayed",
      "url": "https://wfsb.com/2026/12/22/connecticut-unemployment-system-expected-relaunch-after-cyberattack",
      "date": "2026-12-22",
+     "type": "news"
+    },
+    {
+     "outlet": "WFSB",
+     "title": "Connecticut unemployment payments to begin arriving Monday for some phone filers",
+     "url": "https://www.wfsb.com/2026/12/24/connecticut-unemployment-payments-begin-arriving-monday-some-phone-filers/",
+     "date": "2026-12-24",
      "type": "news"
     }
    ],
@@ -2422,6 +2429,29 @@
       "us-ui-ct-2026-12"
      ],
      "note": "About Connecticut only, in the outlet's own words beside a state estimate of 66,000 compromised accounts. Connecticut's chief information officer spoke about AI in attacks generally, not this one."
+    },
+    {
+     "statement_id": "ui-8",
+     "date": "2026-12-24",
+     "claimant": "Connecticut Department of Labor, as paraphrased by WFSB",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "WFSB",
+     "pub_type": "article_body",
+     "wording": "following an AI cyberattack, according to the department",
+     "lang": "en",
+     "relation_to_prior": "unclear",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.wfsb.com/2026/12/24/connecticut-unemployment-payments-begin-arriving-monday-some-phone-filers/",
+     "level": "reported",
+     "by_victim": false,
+     "only_for": [
+      "us-ui-ct-2026-12"
+     ],
+     "note": "The station attributes the AI wording to the department, but no departmental statement using it was found; the department's own recovery page does not mention AI. Graded reported and not counted as the victim naming AI until the department's own words are found."
     }
    ]
   },
