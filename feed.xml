@@ -3,7 +3,14 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Sun, 27 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:00:00 +0000</lastBuildDate>
+<item>
+<title>Orlando Health hospitals on paper after Artex attack</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-orlandohealth-2026-12</link>
+<guid isPermaLink="false">us-orlandohealth-2026-12</guid>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>Orlando, FL. From the evening of 20 December Orlando Health took IT systems offline. Staff moved to pen and paper and watermarked paper prescriptions; scheduling, bill payment and refill requests were unavailable; imaging patients needed paper orders. Emergency rooms stayed open. By 26 December MyChart was partly back and the attack was believed contained; the Epic health record was to return after the investigation. First AI claim: Orlando Health — "Orlando Health is actively defending against a cyberattack by Artex, an AI-enabled hacking tool"</description>
+</item>
 <item>
 <title>Justice Department emergency-alert system taken offline after breach</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-doj-2026-12</link>
@@ -44,7 +51,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ct-2026-12</link>
 <guid isPermaLink="false">us-ui-ct-2026-12</guid>
 <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
-<description>Wethersfield, CT. ReEmployCT was shut down on 13 December "to prevent the theft of funds"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A relaunch planned for 22 December was postponed after final tests found critical security issues; no new date was set. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Wethersfield, CT. ReEmployCT was shut down on 13 December "to prevent the theft of funds"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A relaunch planned for 22 December was postponed after final tests found critical security issues; no new date was set. From 28 December some claimants could file weekly certifications by phone and receive payments. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Mississippi unemployment network taken down</title>

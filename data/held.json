@@ -1,4 +1,14 @@
 {
- "updated": "2026-12-27",
- "held": []
+ "updated": "2026-12-29",
+ "held": [
+  {
+   "id": "us-cameron-2026-06",
+   "title": "Missouri hospital's data mined with an AI agent, NYT reports",
+   "date": "2026-12-29",
+   "action": "new entry held",
+   "reasons": [
+    "statement cr-1: quote not matched at https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/ (HTTP 403)"
+   ]
+  }
+ ]
 }
