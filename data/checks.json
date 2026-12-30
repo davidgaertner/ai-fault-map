@@ -483,29 +483,32 @@
   "checked": "2026-12-26"
  },
  "us-orlandohealth-2026-12": {
-  "hash": "e7f2a99fa90d3766",
+  "hash": "3586cd77c80438d7",
   "status": "pass",
   "reasons": [],
   "warnings": [
    "source unavailable for archiving: http://www.orlandohealth.com/updates"
   ],
-  "summary": "quotes matched 1 of 1 · sources archived 1 of 2 · 1 source unavailable",
+  "summary": "quotes matched 1 of 1 · sources archived 2 of 3 · 1 source unavailable",
   "archives": {
-   "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack": "https://web.archive.org/web/20261228141627/https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+   "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack": "https://web.archive.org/web/20261228141627/https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-completes-1st-step-in-epic-restoration-at-5-hospitals/": "https://web.archive.org/web/20261230113040/https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-completes-1st-step-in-epic-restoration-at-5-hospitals/"
   },
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  "us-cameron-2026-06": {
-  "hash": "e7c5f817f5f43878",
+  "hash": "370b29600b728773",
   "status": "fail",
   "reasons": [
-   "statement cr-1: quote not matched at https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/ (HTTP 403)"
+   "statement cr-1: unknown pub_type"
   ],
-  "warnings": [],
-  "summary": "quotes matched 0 of 1 · sources archived 1 of 1",
+  "warnings": [
+   "source unavailable for archiving: https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/"
+  ],
+  "summary": "quotes matched 1 of 1 · sources archived 1 of 2 · 1 source unavailable",
   "archives": {
-   "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/": "https://web.archive.org/web/20261229114030/https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/"
+   "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records": "https://web.archive.org/web/20261219151344/https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records"
   },
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  }
 }
