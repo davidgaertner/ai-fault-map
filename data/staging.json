@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -1840,9 +1840,9 @@
    "lng": -81.3786,
    "kind": "tool",
    "first_reported": "2026-12-21",
-   "last_update": "2026-12-26",
+   "last_update": "2026-12-28",
    "resolved": false,
-   "disruption": "From the evening of 20 December Orlando Health took IT systems offline. Staff moved to pen and paper and watermarked paper prescriptions; scheduling, bill payment and refill requests were unavailable; imaging patients needed paper orders. Emergency rooms stayed open. By 26 December MyChart was partly back and the attack was believed contained; the Epic health record was to return after the investigation.",
+   "disruption": "From the evening of 20 December Orlando Health took IT systems offline. Staff moved to pen and paper and watermarked paper prescriptions; scheduling, bill payment and refill requests were unavailable; imaging patients needed paper orders. Emergency rooms stayed open. By 26 December MyChart was partly back and the attack was believed contained; the Epic health record was to return after the investigation. On 28 December five hospitals finished census reconciliation, the first step toward bringing Epic back in a limited capacity; no date was given for its return.",
    "sources": [
     {
      "outlet": "Orlando Health",
@@ -1856,6 +1856,13 @@
      "title": "Orlando Health confirms AI-powered Artex cyberattack",
      "url": "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
      "date": "2026-12-26",
+     "type": "news"
+    },
+    {
+     "outlet": "Becker's Hospital Review",
+     "title": "Orlando Health completes 1st step in Epic restoration at 5 hospitals",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-completes-1st-step-in-epic-restoration-at-5-hospitals/",
+     "date": "2026-12-28",
      "type": "news"
     }
    ],
@@ -1897,9 +1904,16 @@
      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/",
      "date": "2026-12-23",
      "type": "news"
+    },
+    {
+     "outlet": "Magica (summarizing The New York Times)",
+     "title": "Hackers used AI to sift Missouri hospital records before leak, report says",
+     "url": "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records",
+     "date": "2026-12-16",
+     "type": "news"
     }
    ],
-   "note": "The AI link comes from The New York Times (16 December, paywalled), here through Becker's summary; a member of the Anubis ransomware group told the Times it uses AI tools including Claude, ChatGPT and DeepSeek. That is the attacker's own account. The hospital declined to comment to the Times; its August notice does not mention AI.",
+   "note": "The AI link comes from The New York Times (16 December, paywalled), here through Becker's and Magica's summaries; a member of the Anubis ransomware group told the Times it uses AI tools including Claude, ChatGPT and DeepSeek. That is the attacker's own account. The hospital declined to comment to the Times; its August notice does not mention AI.",
    "unchecked": [
     "The New York Times article itself was not read (paywalled)."
    ],
@@ -2860,21 +2874,21 @@
     {
      "statement_id": "cr-1",
      "date": "2026-12-16",
-     "claimant": "The New York Times, as summarized by Becker's Hospital Review",
+     "claimant": "The New York Times, as summarized by Magica",
      "claimant_role": "news_outlet",
      "claimant_disclosure": "named",
-     "publication": "Becker's Hospital Review",
-     "pub_type": "headline",
-     "wording": "Hackers used AI to mine Missouri hospital data",
+     "publication": "Magica (summarizing The New York Times)",
+     "pub_type": "article",
+     "wording": "Hackers used an artificial intelligence agent to find sensitive files at Cameron Regional Medical Center",
      "lang": "en",
      "relation_to_prior": "first",
      "prior": null,
      "strength_change": "n/a",
      "basis_disclosed": "interview with a member of the ransomware group",
      "hedged": false,
-     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/",
+     "url": "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records",
      "level": "reported",
-     "note": "Graded reported: a credible outlet; part of its basis is the attackers' own claim."
+     "note": "Graded reported: a credible outlet; part of its basis is the attackers' own claim. Becker's blocks automated checks, so the quote is checked against Magica's summary."
     }
    ]
   }
