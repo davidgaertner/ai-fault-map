@@ -19,6 +19,13 @@
 <description>Washington, DC. A legacy system used to notify Justice Department staff in emergencies, already being decommissioned, was taken offline. The department says there are no significant service disruptions; attacker logs suggest access to databases of staff phone numbers and text messages. First AI claim: BleepingComputer, reporting Gambit Security's finding — "compromised its emergency communications system in an AI-powered cyberattack"</description>
 </item>
 <item>
+<title>Missouri hospital's data mined with an AI agent, NYT reports</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-cameron-2026-06</link>
+<guid isPermaLink="false">us-cameron-2026-06</guid>
+<pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+<description>Cameron, MO. A ransomware attack found on 18 June. The group stole financial records, employee files and thousands of medical records and published them after an $800,000 ransom went unpaid. First AI claim: The New York Times, as summarized by Magica — "Hackers used an artificial intelligence agent to find sensitive files at Cameron Regional Medical Center"</description>
+</item>
+<item>
 <title>Allstate takes systems offline after AI-driven attacks</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-allstate-2026-11</link>
 <guid isPermaLink="false">us-allstate-2026-11</guid>

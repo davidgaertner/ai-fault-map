@@ -2021,6 +2021,56 @@
     "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack": "https://web.archive.org/web/20261228141627/https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
     "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-completes-1st-step-in-epic-restoration-at-5-hospitals/": "https://web.archive.org/web/20261230113040/https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-completes-1st-step-in-epic-restoration-at-5-hospitals/"
    }
+  },
+  {
+   "id": "us-cameron-2026-06",
+   "title": "Missouri hospital's data mined with an AI agent, NYT reports",
+   "victim": "Cameron Regional Medical Center",
+   "short": "Cameron Regional",
+   "sector": "Health: hospital",
+   "country": "US",
+   "region": "MO",
+   "place": "Cameron, MO",
+   "lat": 39.7403,
+   "lng": -94.2411,
+   "kind": "tool",
+   "first_reported": "2026-12-16",
+   "last_update": "2026-12-23",
+   "resolved": false,
+   "disruption": "A ransomware attack found on 18 June. The group stole financial records, employee files and thousands of medical records and published them after an $800,000 ransom went unpaid.",
+   "sources": [
+    {
+     "outlet": "Becker's Hospital Review (summarizing The New York Times)",
+     "title": "Hackers used AI to mine Missouri hospital data, urged patients to sue: NYT",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/",
+     "date": "2026-12-23",
+     "type": "news"
+    },
+    {
+     "outlet": "Magica (summarizing The New York Times)",
+     "title": "Hackers used AI to sift Missouri hospital records before leak, report says",
+     "url": "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records",
+     "date": "2026-12-16",
+     "type": "news"
+    }
+   ],
+   "note": "The AI link comes from The New York Times (16 December, paywalled), here through Becker's and Magica's summaries; a member of the Anubis ransomware group told the Times it uses AI tools including Claude, ChatGPT and DeepSeek. That is the attacker's own account. The hospital declined to comment to the Times; its August notice does not mention AI.",
+   "unchecked": [
+    "The New York Times article itself was not read (paywalled)."
+   ],
+   "sectors": [
+    "health"
+   ],
+   "reach": "local",
+   "attribution_id": "cameron-2026-06",
+   "ai_role": "execution",
+   "role_note": "The Times reports the group used an AI agent to mine the stolen data.",
+   "evidence": "not_disclosed",
+   "evidence_note": "Rests on the Times' reporting and the attackers' own statements.",
+   "archives": {
+    "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/": "https://web.archive.org/web/20261230113109/https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/",
+    "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records": "https://web.archive.org/web/20261219151344/https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records"
+   }
   }
  ],
  "excluded": [
@@ -2973,7 +3023,7 @@
      "claimant_role": "news_outlet",
      "claimant_disclosure": "named",
      "publication": "Magica (summarizing The New York Times)",
-     "pub_type": "article",
+     "pub_type": "article_body",
      "wording": "Hackers used an artificial intelligence agent to find sensitive files at Cameron Regional Medical Center",
      "lang": "en",
      "relation_to_prior": "first",

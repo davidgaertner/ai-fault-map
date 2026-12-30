@@ -1,14 +1,4 @@
 {
  "updated": "2026-12-30",
- "held": [
-  {
-   "id": "us-cameron-2026-06",
-   "title": "Missouri hospital's data mined with an AI agent, NYT reports",
-   "date": "2026-12-30",
-   "action": "new entry held",
-   "reasons": [
-    "statement cr-1: unknown pub_type"
-   ]
-  }
- ]
+ "held": []
 }
