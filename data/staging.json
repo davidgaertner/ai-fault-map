@@ -2878,7 +2878,7 @@
      "claimant_role": "news_outlet",
      "claimant_disclosure": "named",
      "publication": "Magica (summarizing The New York Times)",
-     "pub_type": "article",
+     "pub_type": "article_body",
      "wording": "Hackers used an artificial intelligence agent to find sensitive files at Cameron Regional Medical Center",
      "lang": "en",
      "relation_to_prior": "first",
