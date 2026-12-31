@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -48,7 +48,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -127,7 +127,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 12 systems in this wave. The wave's AI link began with an unnamed source telling CNN there was AI tool involvement in \"some, if not all\" of the attacks. On 11 December Governor Wes Moore called Maryland's incident \"AI-driven\"; he did not say what showed AI was used.",
+   "note": "One of 13 systems in this wave. The wave's AI link began with an unnamed source telling CNN there was AI tool involvement in \"some, if not all\" of the attacks. On 11 December Governor Wes Moore called Maryland's incident \"AI-driven\"; he did not say what showed AI was used.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -192,7 +192,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -257,7 +257,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -315,7 +315,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -373,7 +373,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -431,7 +431,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -496,7 +496,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
+   "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
    "unchecked": [
     "Exact date each state's portal went down."
    ],
@@ -568,7 +568,7 @@
      "type": "news"
     }
    ],
-   "note": "One of 12 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has. Texas called its outage emergency maintenance.",
+   "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has. Texas called its outage emergency maintenance.",
    "unchecked": [
     "First report date (approximate)."
    ],
@@ -1926,6 +1926,46 @@
    "role_note": "The Times reports the group used an AI agent to mine the stolen data.",
    "evidence": "not_disclosed",
    "evidence_note": "Rests on the Times' reporting and the attackers' own statements."
+  },
+  {
+   "id": "us-ui-me-2026-12",
+   "group": "us-unemployment-2026-12",
+   "title": "Maine unemployment website offline; payments by phone",
+   "victim": "Maine Department of Labor",
+   "sector": "Government: social services",
+   "country": "US",
+   "region": "ME",
+   "place": "Augusta, ME",
+   "lat": 44.3106,
+   "lng": -69.7795,
+   "kind": "tool",
+   "first_reported": "2026-12-14",
+   "last_update": "2026-12-28",
+   "resolved": false,
+   "disruption": "The department took ReEmployME offline on 14 December after a surge in suspicious activity. Claims could be filed only by phone; on 24 December staff manually reviewed claims and paid about 32% of those filed by phone from 14 to 23 December. Payments resumed by 28 December, but the website stayed down until the department is confident it is secure.",
+   "sources": [
+    {
+     "outlet": "Bangor Daily News",
+     "title": "Maine restarts unemployment payments after cyberattack",
+     "url": "https://www.bangordailynews.com/2026/12/28/politics/state-politics/maine-restarts-unemployment-payments-after-cyberattack",
+     "date": "2026-12-28",
+     "type": "news"
+    }
+   ],
+   "note": "The department said the incident \"was part of a widespread and sustained effort targeting unemployment programs across the country\" and that it is cooperating with the U.S. Labor Department's Inspector General, CISA and the FBI. It did not mention AI.",
+   "unchecked": [],
+   "sectors": [
+    "government"
+   ],
+   "reach": "regional",
+   "attribution_id": "us-unemployment-2026-12",
+   "group_title": "US state unemployment systems hit in one wave",
+   "ai_role": "not_stated",
+   "evidence": "not_disclosed",
+   "wave_link": "timing",
+   "wave_link_note": "The Maine department itself places the incident in the nationwide effort against unemployment systems; no source of the AI claim names Maine.",
+   "level": "suspected",
+   "level_note": "Maine says it was part of the national campaign, but no one has said AI was used against Maine's system."
   }
  ],
  "excluded": [
