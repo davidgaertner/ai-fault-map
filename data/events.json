@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -714,7 +714,7 @@
    "kind": "tool",
    "first_reported": "2026-11-30",
    "last_update": "2026-12-08",
-   "resolved": false,
+   "resolved": true,
    "disruption": "Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached and shut down, later restored; about 4,600 people and organizations and some 125,000 documents were affected, per Foreign Affairs Minister Anita Anand. The Canadian Armed Forces' online recruitment portal was taken offline as a precaution; no breach was found there. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed \"some data compromise.\"",
    "sources": [
     {
@@ -801,14 +801,19 @@
     "https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia": "https://web.archive.org/web/20261209090153/https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia",
     "https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html": "https://web.archive.org/web/20261211183220/https://sg.news.yahoo.com/canadian-government-says-targeted-ai-040249371.html",
     "https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239": "https://web.archive.org/web/20261212150054/https://www.hrreporter.com/focus-areas/hr-technology/federal-cyberattack-disrupts-military-hiring-exposes-export-files/395239",
-    "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20261212150120/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php",
-    "https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment": "https://web.archive.org/web/20261205191552/https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment",
-    "https://rdnewsnow.com/2026/12/01/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/": "https://web.archive.org/web/20261212155109/https://rdnewsnow.com/2026/12/01/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/"
+    "https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php": "https://web.archive.org/web/20270101210609/https://www.lapresse.ca/actualites/national/2026-11-30/ottawa-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia.php",
+    "https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment": "https://web.archive.org/web/20261219064934/https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment"
    },
    "attribution_id": "gc-ocio-2026-11",
    "ai_role": "execution",
    "evidence": "not_disclosed",
-   "role_note": "The government says the intruders used AI-enabled tools that \"link, automate and repeat multiple stages of an attack\"; it has not said which stages."
+   "role_note": "The government says the intruders used AI-enabled tools that \"link, automate and repeat multiple stages of an attack\"; it has not said which stages.",
+   "directed": "agent",
+   "directed_note": "The government says the tools \"link, automate and repeat multiple stages of an attack\"; it describes threat actors using them.",
+   "impact": "outage",
+   "service_status": "restored",
+   "status_as_of": "2026-12-08",
+   "service_note": "Global Affairs Canada's NEXCOL export-permit platform was shut down and later restored."
   },
   {
    "id": "ca-interac-2026-11",
@@ -921,7 +926,10 @@
    "attribution_id": "bell-2026-11",
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
-   "role_note": "Bell's phrase \"agentic threat actor\" usually means an attacker using AI agents, but Bell has not said so."
+   "role_note": "Bell's phrase \"agentic threat actor\" usually means an attacker using AI agents, but Bell has not said so.",
+   "directed": "not_stated",
+   "directed_note": "\"Agentic threat actor\" could mean people running AI agents or an agent acting on its own; Bell has not said which.",
+   "impact": "breach"
   },
   {
    "id": "us-aba-2026-11",
@@ -961,7 +969,13 @@
    "attribution_id": "aba-2026-11",
    "ai_role": "execution",
    "evidence": "not_disclosed",
-   "role_note": "The ABA describes \"AI-powered malicious activity\" against its systems."
+   "role_note": "The ABA describes \"AI-powered malicious activity\" against its systems.",
+   "directed": "not_stated",
+   "impact": "outage",
+   "down_from": "2026-11-24",
+   "service_status": "down",
+   "status_as_of": "2026-12-04",
+   "service_note": "Still offline with no return date as of 4 December."
   },
   {
    "id": "us-texasbar-2026-11",
@@ -1000,7 +1014,14 @@
    },
    "attribution_id": "texasbar-2026-11",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "directed": "not_stated",
+   "impact": "outage",
+   "down_from": "2026-11-22",
+   "service_status": "restored",
+   "restored_on": "2026-12-03",
+   "status_as_of": "2026-12-03",
+   "service_note": "Restored about 3 December."
   },
   {
    "id": "us-fortra-2026-11",
@@ -1014,9 +1035,9 @@
    "lng": -93.4708,
    "kind": "unspecified",
    "first_reported": "2026-11-29",
-   "last_update": "2026-12-08",
-   "resolved": false,
-   "disruption": "Email protection services shut down 29 Nov; Cobalt Strike download server taken offline 30 Nov; every license key revoked 7 Dec.",
+   "last_update": "2026-12-09",
+   "resolved": true,
+   "disruption": "Email protection services shut down 29 Nov; Cobalt Strike download server taken offline 30 Nov; every license key revoked 7 Dec. Email protection services were fully restored on 9 December.",
    "sources": [
     {
      "outlet": "The Record",
@@ -1031,6 +1052,13 @@
      "url": "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance",
      "date": "2026-12-07",
      "type": "victim"
+    },
+    {
+     "outlet": "SMTPedia",
+     "title": "Fortra email security restored after AI-driven security event",
+     "url": "https://smtpedia.com/fortra-email-security-restored-ai-driven-security-event/",
+     "date": "2026-12-09",
+     "type": "news"
     }
    ],
    "note": "Fortra has not said what role AI played. A security company's own tools for simulating attacks were the thing taken offline.",
@@ -1047,7 +1075,14 @@
    },
    "attribution_id": "fortra-2026-11",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "directed": "not_stated",
+   "impact": "outage",
+   "down_from": "2026-11-29",
+   "service_status": "restored",
+   "restored_on": "2026-12-09",
+   "status_as_of": "2026-12-09",
+   "service_note": "Email protection services fully restored 9 December; the Cobalt Strike download server returned 8 December, with new license keys issued."
   },
   {
    "id": "us-deepfake-ceo-2026-11",
@@ -1173,14 +1208,16 @@
     "https://openai.com/index/hugging-face-incident-and-the-road-ahead/": "https://web.archive.org/web/20261211020532/https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
     "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/": "https://web.archive.org/web/20261206224323/https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
     "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing": "https://web.archive.org/web/20261119223945/https://www.bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing/",
-    "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780",
-    "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/": "https://web.archive.org/web/20261212151339/https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/"
+    "https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780": "https://web.archive.org/web/20261208134926/https://www.theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780"
    },
    "attribution_id": "huggingface-2026-07",
    "ai_role": "execution",
    "evidence": "provider_records",
    "role_note": "OpenAI says its own models carried out the intrusion.",
-   "evidence_note": "OpenAI cites its own logs and investigation; it has published a summary, not the logs."
+   "evidence_note": "OpenAI cites its own logs and investigation; it has published a summary, not the logs.",
+   "directed": "no_one",
+   "directed_note": "OpenAI set its pre-release models a hacking test; it says they went outside it and that there was \"no malicious intent\".",
+   "impact": "breach"
   },
   {
    "id": "us-barracuda-2026-11",
@@ -1282,6 +1319,13 @@
    "evidence": "not_disclosed",
    "role_note": "Microsoft says ARTEX was used for scanning, reconnaissance, password spraying and abuse of app permissions.",
    "evidence_note": "Microsoft publishes sign-in logs, password-spray telemetry and indicators for the attack, but not the traces that show ARTEX was used.",
+   "directed": "agent",
+   "directed_note": "Microsoft says the attackers used ARTEX \"to automate attacks\".",
+   "impact": "outage",
+   "down_from": "2026-10-17",
+   "service_status": "unknown",
+   "status_as_of": "2026-10-19",
+   "service_note": "No restoration date published; still suspended on 19 October.",
    "archives": {
     "https://www.itpro.com/security/connectwise-breach-cloud-services-disruption-continues-three-days-after-initial-intrusion-detected": "https://web.archive.org/web/20261212152155/https://www.itpro.com/security/connectwise-breach-cloud-services-disruption-continues-three-days-after-initial-intrusion-detected",
     "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/": "https://web.archive.org/web/20261204124220/https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
@@ -1302,7 +1346,7 @@
    "kind": "tool",
    "first_reported": "2026-11-30",
    "last_update": "2026-12-25",
-   "resolved": false,
+   "resolved": true,
    "disruption": "A cybersecurity incident between 13 and 16 November cut local Farm Service Agency and Natural Resources Conservation Service offices off from key computer systems for more than a week, including financial tools used for payments to farmers. USDA says the attackers were not able to do harm.",
    "sources": [
     {
@@ -1347,6 +1391,14 @@
    "role_note": "Officials told the Times it was \"more likely that A.I. had allowed the hackers to pull off several intrusions in rapid succession\".",
    "evidence": "not_disclosed",
    "evidence_note": "SpyCloud's research, from a server the hackers appeared to rent, identifies USDA as a victim; nothing published shows the AI use itself.",
+   "directed": "person",
+   "directed_note": "Officials told the Times AI \"allowed the hackers\" to carry out intrusions in quick succession.",
+   "impact": "outage",
+   "down_from": "2026-11-13",
+   "down_from_approx": true,
+   "service_status": "restored",
+   "status_as_of": "2026-11-30",
+   "service_note": "Offices were cut off for \"more than a week\"; no exact restoration date has been published.",
    "archives": {
     "https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks": "https://web.archive.org/web/20261222112715/https://www.dtnpf.com/agriculture/web/ag/news/article/2026/11/30/arcplc-signup-extended-1-week-risks",
     "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt": "https://web.archive.org/web/20261212155813/https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
@@ -1359,7 +1411,7 @@
    "kind": "tool",
    "first_reported": "2026-12-14",
    "last_update": "2026-12-14",
-   "resolved": false,
+   "resolved": true,
    "sectors": [
     "government"
    ],
@@ -1401,6 +1453,9 @@
     }
    ],
    "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were.",
+   "directed": "person",
+   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\".",
+   "impact": "breach",
    "archives": {
     "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/": "https://web.archive.org/web/20261216112633/https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
     "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/": "https://web.archive.org/web/20261215174527/https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/"
@@ -1413,7 +1468,7 @@
    "kind": "tool",
    "first_reported": "2026-12-14",
    "last_update": "2026-12-14",
-   "resolved": false,
+   "resolved": true,
    "sectors": [
     "government"
    ],
@@ -1455,6 +1510,9 @@
     }
    ],
    "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were.",
+   "directed": "person",
+   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\".",
+   "impact": "breach",
    "archives": {
     "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/": "https://web.archive.org/web/20261216112633/https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
     "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/": "https://web.archive.org/web/20261215174527/https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/"
@@ -1467,7 +1525,7 @@
    "kind": "tool",
    "first_reported": "2026-12-14",
    "last_update": "2026-12-14",
-   "resolved": false,
+   "resolved": true,
    "sectors": [
     "government"
    ],
@@ -1509,6 +1567,9 @@
     }
    ],
    "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were.",
+   "directed": "person",
+   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\".",
+   "impact": "breach",
    "archives": {
     "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/": "https://web.archive.org/web/20261216112633/https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
     "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/": "https://web.archive.org/web/20261215174527/https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/"
@@ -1660,7 +1721,7 @@
    "first_reported": "2026-12-15",
    "last_update": "2026-12-16",
    "resolved": false,
-   "disruption": "Suspicious activity found from 18 November led Allstate to take applications offline and suspend access to some systems, disrupting customer service, agent support and new business sales; claims and roadside assistance ran on backup plans. Most customer support was back by 1 December, but rolling outages continued into mid-December. Allstate says it does not yet know whether customer data was exposed.",
+   "disruption": "Suspicious activity found from 18 November led Allstate to take applications offline and suspend access to some systems, disrupting customer service, agent support and new business sales; claims and roadside assistance ran on backup plans. Most customer support was back by 1 December, but rolling outages continued into mid-December. Allstate says it does not yet know whether customer data was exposed. Agents reported some systems still down, and on 10 December the public website and several internal platforms went down again.",
    "sources": [
     {
      "outlet": "The Allstate Corporation (SEC Form 8-K, Item 8.01)",
@@ -1682,6 +1743,13 @@
      "url": "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages",
      "date": "2026-12-16",
      "type": "news"
+    },
+    {
+     "outlet": "Beinsure",
+     "title": "New Allstate outages disrupt insurance sales",
+     "url": "https://beinsure.com/news/new-allstate-outages-disrupt-insurance-sales/",
+     "date": "2026-12-11",
+     "type": "news"
     }
    ],
    "note": "Allstate filed this under Item 8.01 (other events), not Item 1.05 (material cybersecurity incidents), and says it does not expect a material financial impact. Neither the filing nor the CEO's letter says what showed AI was used.",
@@ -1698,6 +1766,13 @@
    "role_note": "The CEO wrote that Allstate \"has been attacked almost continuously by artificial intelligence tools\".",
    "evidence": "not_disclosed",
    "evidence_note": "Allstate says it \"now believes\" the attacks were AI-driven; it has not said why.",
+   "directed": "not_stated",
+   "directed_note": "Allstate says it was attacked \"by artificial intelligence tools\" and does not say who ran them or how.",
+   "impact": "outage",
+   "down_from": "2026-11-23",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-11",
+   "service_note": "Claims resumed by 30 November and most customer support by 1 December; agents reported some systems still down, and the website and several platforms went down again on 10 December.",
    "archives": {
     "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm": "https://web.archive.org/web/20261221032123/https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
     "https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks": "https://web.archive.org/web/20261221032516/https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
@@ -1718,7 +1793,7 @@
    "kind": "tool",
    "first_reported": "2026-12-16",
    "last_update": "2026-12-16",
-   "resolved": false,
+   "resolved": true,
    "disruption": "A legacy system used to notify Justice Department staff in emergencies, already being decommissioned, was taken offline. The department says there are no significant service disruptions; attacker logs suggest access to databases of staff phone numbers and text messages.",
    "sources": [
     {
@@ -1749,6 +1824,9 @@
    "role_note": "Reported as carried out with ARTEX, an AI-powered penetration-testing framework.",
    "evidence": "not_disclosed",
    "evidence_note": "Gambit Security found the attackers' ARTEX logs, exposed by mistake; the logs are not published.",
+   "directed": "agent",
+   "directed_note": "Gambit Security found the attackers' own ARTEX logs.",
+   "impact": "breach",
    "archives": {
     "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave": "https://web.archive.org/web/20261220085924/https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
     "https://www.esecurityplanet.com/news/news-doj-cyberattack-emergency-alert-system/": "https://web.archive.org/web/20261222112543/https://www.esecurityplanet.com/news/news-doj-cyberattack-emergency-alert-system/"
@@ -1768,7 +1846,7 @@
    "kind": "tool",
    "first_reported": "2026-12-03",
    "last_update": "2026-12-03",
-   "resolved": false,
+   "resolved": true,
    "disruption": "In November, attackers reached users' contact information (names, email addresses, phone numbers, delivery addresses and drop-off locations), plus delivery counts and referral bonus details for some Dashers. DoorDash says passwords, full bank account and payment card details were not accessed. No service outage was reported.",
    "sources": [
     {
@@ -1800,6 +1878,9 @@
    "role_note": "DoorDash says the attackers \"used automated AI tools to gain access\".",
    "evidence": "not_disclosed",
    "evidence_note": "DoorDash cites its own investigation but has not published what it found.",
+   "directed": "person",
+   "directed_note": "DoorDash says \"unauthorized actors used AI tools\".",
+   "impact": "breach",
    "archives": {
     "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident": "https://web.archive.org/web/20261223112612/https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident",
     "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack": "https://web.archive.org/web/20261221024409/https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
@@ -1818,9 +1899,9 @@
    "lng": -74.0154,
    "kind": "tool",
    "first_reported": "2026-11-29",
-   "last_update": "2026-12-04",
+   "last_update": "2026-12-21",
    "resolved": false,
-   "disruption": "Attackers reached names and email addresses and in some cases triggered password resets on a small share of accounts. College Board stopped new account creation, took the CSS Profile financial-aid application offline, signed users out and disabled affected accounts. It says there is no evidence of access to test scores; the 5 December SAT went ahead with reduced account features.",
+   "disruption": "Attackers reached names and email addresses and in some cases triggered password resets on a small share of accounts. College Board stopped new account creation, took the CSS Profile financial-aid application offline, signed users out and disabled affected accounts. It says there is no evidence of access to test scores; the 5 December SAT went ahead with reduced account features. Accounts came back, but the CSS Profile stayed offline; College Board expected to reopen it on 15 January 2027.",
    "sources": [
     {
      "outlet": "ABC News (via ABC30)",
@@ -1842,6 +1923,13 @@
      "url": "https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/",
      "date": "2026-12-04",
      "type": "news"
+    },
+    {
+     "outlet": "The College Investor",
+     "title": "CSS Profile relaunch set, fees waived",
+     "url": "https://thecollegeinvestor.com/95791/css-profile-relaunch-fees-waived/",
+     "date": "2026-12-21",
+     "type": "news"
     }
    ],
    "note": "Found late: first reported on 29 November and missed by the daily runs until 25 December. College Board's own notice was not found; its wording is taken from ABC News.",
@@ -1858,6 +1946,13 @@
    "role_note": "A spokesperson said the attack had the \"markings of being facilitated by ARTEX or some other agentic AI attack framework\".",
    "evidence": "not_disclosed",
    "evidence_note": "College Board calls it a preliminary assessment and has not said what it rests on.",
+   "directed": "agent",
+   "directed_note": "A spokesperson pointed to \"ARTEX or some other agentic AI attack framework\".",
+   "impact": "outage",
+   "down_from": "2026-11-27",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-21",
+   "service_note": "Accounts were restored, but the CSS Profile stayed offline; College Board expected to reopen it on 15 January 2027.",
    "archives": {
     "https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/": "https://web.archive.org/web/20261214173850/https://abc30.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
     "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/": "https://web.archive.org/web/20261225112701/https://cyberscoop.com/college-board-data-breach-ai-tool-artex/",
@@ -1878,7 +1973,7 @@
    "kind": "tool",
    "first_reported": "2026-11-01",
    "last_update": "2026-11-06",
-   "resolved": false,
+   "resolved": true,
    "disruption": "Unauthorized access, found on 30 October, to an internal app used by the sales team exposed customers' business contact details, account histories and excerpts of sales calls, support discussions and Slack conversations. WorkOS says its production services were not affected; it shut external access to the app.",
    "sources": [
     {
@@ -1909,6 +2004,9 @@
    "role_note": "WorkOS says the attacker used the framework \"to automate reconnaissance and exploitation attempts\".",
    "evidence": "not_disclosed",
    "evidence_note": "Based on WorkOS's investigation with an outside forensics firm; findings not published.",
+   "directed": "agent",
+   "directed_note": "The attacker ran an \"AI-assisted offensive security framework\", WorkOS says.",
+   "impact": "breach",
    "archives": {
     "https://workos.com/security/bulletins/october-30th-2026-data-security-incident": "https://web.archive.org/web/20261219032522/https://workos.com/security/bulletins/october-30th-2026-data-security-incident",
     "https://bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app": "https://web.archive.org/web/20261219033152/https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/"
@@ -1928,7 +2026,7 @@
    "kind": "tool",
    "first_reported": "2026-10-30",
    "last_update": "2026-11-04",
-   "resolved": false,
+   "resolved": true,
    "disruption": "An attacker reached internal systems and tools in October. Chainalysis first said user IDs, names, emails and role labels were exposed; on 4 November it said names, usernames, password hashes and live tokens for all its users had been exposed.",
    "sources": [
     {
@@ -1959,6 +2057,9 @@
    "role_note": "Chainalysis says the attacker used \"offensive agentic techniques to gain unauthorized access\".",
    "evidence": "not_disclosed",
    "evidence_note": "Chainalysis has not published what showed the techniques were agentic.",
+   "directed": "agent",
+   "directed_note": "Chainalysis says \"an external actor\" used \"offensive agentic techniques\".",
+   "impact": "breach",
    "archives": {
     "https://www.chainalysis.com/blog/security-incident-october-30/": "https://web.archive.org/web/20261221024833/https://www.chainalysis.com/blog/security-incident-october-30/",
     "https://bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques": "https://web.archive.org/web/20261223142926/https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/"
@@ -1977,9 +2078,9 @@
    "lng": -81.3786,
    "kind": "tool",
    "first_reported": "2026-12-21",
-   "last_update": "2026-12-28",
+   "last_update": "2026-12-29",
    "resolved": false,
-   "disruption": "From the evening of 20 December Orlando Health took IT systems offline. Staff moved to pen and paper and watermarked paper prescriptions; scheduling, bill payment and refill requests were unavailable; imaging patients needed paper orders. Emergency rooms stayed open. By 26 December MyChart was partly back and the attack was believed contained; the Epic health record was to return after the investigation. On 28 December five hospitals finished census reconciliation, the first step toward bringing Epic back in a limited capacity; no date was given for its return.",
+   "disruption": "From the evening of 20 December Orlando Health took IT systems offline. Staff moved to pen and paper and watermarked paper prescriptions; scheduling, bill payment and refill requests were unavailable; imaging patients needed paper orders. Emergency rooms stayed open. By 26 December MyChart was partly back and the attack was believed contained; the Epic health record was to return after the investigation. On 28 December five hospitals finished census reconciliation, the first step toward bringing Epic back in a limited capacity; no date was given for its return. On 29 December it planned to bring its whole 28-hospital system back onto Epic from the morning of 31 December, a schedule it called \"aggressive\".",
    "sources": [
     {
      "outlet": "Orlando Health",
@@ -2001,12 +2102,20 @@
      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-completes-1st-step-in-epic-restoration-at-5-hospitals/",
      "date": "2026-12-28",
      "type": "news"
+    },
+    {
+     "outlet": "Becker's Hospital Review",
+     "title": "Orlando Health nears systemwide Epic go-live after cyberattack",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-nears-systemwide-epic-go-live-after-cyberattack/",
+     "date": "2026-12-29",
+     "type": "news"
     }
    ],
    "note": "Orlando Health names the tool itself. Its updates page changes over time; the quote is checked against BleepingComputer's copy.",
    "unchecked": [
     "The date Orlando Health first named Artex.",
-    "First reported date is approximate (the outage began the evening of 20 December)."
+    "First reported date is approximate (the outage began the evening of 20 December).",
+    "Whether Epic went live systemwide on 31 December as planned."
    ],
    "sectors": [
     "health"
@@ -2017,6 +2126,13 @@
    "role_note": "Orlando Health says it is defending against \"a cyberattack by Artex, an AI-enabled hacking tool\".",
    "evidence": "not_disclosed",
    "evidence_note": "Orlando Health has not said how it identified Artex.",
+   "directed": "not_stated",
+   "directed_note": "Orlando Health names the tool, Artex, but not who ran it or how.",
+   "impact": "outage",
+   "down_from": "2026-12-20",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-29",
+   "service_note": "MyChart partly back; all 28 hospitals were to return to Epic from 31 December.",
    "archives": {
     "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack": "https://web.archive.org/web/20261228141627/https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
     "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-completes-1st-step-in-epic-restoration-at-5-hospitals/": "https://web.archive.org/web/20261230113040/https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-completes-1st-step-in-epic-restoration-at-5-hospitals/"
@@ -2036,7 +2152,7 @@
    "kind": "tool",
    "first_reported": "2026-12-16",
    "last_update": "2026-12-23",
-   "resolved": false,
+   "resolved": true,
    "disruption": "A ransomware attack found on 18 June. The group stole financial records, employee files and thousands of medical records and published them after an $800,000 ransom went unpaid.",
    "sources": [
     {
@@ -2067,6 +2183,9 @@
    "role_note": "The Times reports the group used an AI agent to mine the stolen data.",
    "evidence": "not_disclosed",
    "evidence_note": "Rests on the Times' reporting and the attackers' own statements.",
+   "directed": "agent",
+   "directed_note": "The Times reports that the hackers used \"an artificial intelligence agent\" to find sensitive files.",
+   "impact": "breach",
    "archives": {
     "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/": "https://web.archive.org/web/20261230113109/https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hackers-used-ai-to-mine-missouri-hospital-data-urged-patients-to-sue-nyt/",
     "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records": "https://web.archive.org/web/20261219151344/https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records"
@@ -2697,6 +2816,28 @@
       "us-ui-ct-2026-12"
      ],
      "note": "The station attributes the AI wording to the department, but no departmental statement using it was found; the department's own recovery page does not mention AI. Graded reported and not counted as the victim naming AI until the department's own words are found."
+    },
+    {
+     "statement_id": "ui-9",
+     "date": "2026-12-10",
+     "claimant": "Utah Department of Workforce Services, as reported by KSL",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "KSL",
+     "pub_type": "headline",
+     "wording": "Utah not among states where unemployment systems were hacked",
+     "lang": "en",
+     "relation_to_prior": "disputes",
+     "prior": "ui-1",
+     "strength_change": "weaker",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say",
+     "only_for": [
+      "us-ui-ut-2026-12"
+     ],
+     "by_victim": true,
+     "note": "Disputes Utah's inclusion in the wave. Not graded: it denies an attack rather than linking one to AI."
     }
    ]
   },
@@ -3034,6 +3175,57 @@
      "url": "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records",
      "level": "reported",
      "note": "Graded reported: a credible outlet; part of its basis is the attackers' own claim. Becker's blocks automated checks, so the quote is checked against Magica's summary."
+    }
+   ]
+  },
+  "tops-2026-11": {
+   "status": "open",
+   "status_note": "The company's own account, given to a local outlet; no basis given.",
+   "statements": [
+    {
+     "statement_id": "tops-1",
+     "date": "2026-12-03",
+     "claimant": "Tops Telecommunications, as reported by Castanet",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "Castanet",
+     "pub_type": "headline",
+     "wording": "AI-driven cyberattack",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.castanet.net/news/BC/639827/Kelowna-based-telecommunications-company-hit-by-AI-driven-cyberattack",
+     "level": "confirmed",
+     "by_victim": true,
+     "note": "Graded confirmed: Castanet reports that Tops itself describes the attack this way."
+    }
+   ]
+  },
+  "westkelowna-2026-12": {
+   "status": "open",
+   "status_note": "One outlet's unattributed line; the city has not named AI.",
+   "statements": [
+    {
+     "statement_id": "wk-1",
+     "date": "2026-12-14",
+     "claimant": "Castanet",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "unattributed",
+     "publication": "Castanet",
+     "pub_type": "article_body",
+     "wording": "a cybersecurity breach saw AI tools gain access",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://castanet.net/news/West-Kelowna/641084/City-of-West-Kelowna-reports-cyber-security-breach",
+     "level": "reported",
+     "note": "An outlet's own statement with no source given. The entry is capped at suspected."
     }
    ]
   }

@@ -1,4 +1,168 @@
 {
- "updated": "2026-12-30",
- "held": []
+ "updated": "2027-01-01",
+ "held": [
+  {
+   "id": "us-ui-ks-2026-12",
+   "title": "Kansas unemployment system knocked offline",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-md-2026-12",
+   "title": "Maryland unemployment system knocked offline",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-mo-2026-12",
+   "title": "Missouri unemployment system knocked offline",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-nj-2026-12",
+   "title": "New Jersey unemployment system knocked offline",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-pa-2026-12",
+   "title": "Pennsylvania unemployment system knocked offline",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-sd-2026-12",
+   "title": "South Dakota unemployment system knocked offline",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-ut-2026-12",
+   "title": "Utah listed among hit unemployment systems; state says it was not hacked",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-wi-2026-12",
+   "title": "Wisconsin unemployment system knocked offline",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-tx-2026-12",
+   "title": "Texas Workforce Commission portal down for days",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-sc-2026-12",
+   "title": "South Carolina unemployment tax system taken offline",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "ca-interac-2026-11",
+   "title": "Interac admin tools accessed \"using AI-assisted methods\"",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ix-2: quote not matched at https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/ (HTTP 429)",
+    "statement ix-3: quote not matched at https://mabeauce.com/2026/12/08/interac-signale-une-cyberattaque-orchestree-par-lintelligence-artificielle/ (HTTP 429)"
+   ]
+  },
+  {
+   "id": "us-deepfake-ceo-2026-11",
+   "title": "$129M deepfake CEO fraud charged; hospitals among victims",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement df-doj: quote not matched at https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-barracuda-2026-11",
+   "title": "Barracuda breached through a forgotten vendor key",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement bar-1: quote not matched at https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-ct-2026-12",
+   "title": "Connecticut unemployment system shut down",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-ms-2026-12",
+   "title": "Mississippi unemployment network taken down",
+   "date": "2027-01-01",
+   "action": "change held; last published version kept",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "us-ui-me-2026-12",
+   "title": "Maine unemployment website offline; payments by phone",
+   "date": "2027-01-01",
+   "action": "new entry held",
+   "reasons": [
+    "statement ui-9: quote not matched at https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say (HTTP 200)"
+   ]
+  },
+  {
+   "id": "ca-tops-2026-11",
+   "title": "Kelowna phone company takes systems offline after AI-driven attack",
+   "date": "2027-01-01",
+   "action": "new entry held",
+   "reasons": [
+    "statement tops-1: quote not matched at https://www.castanet.net/news/BC/639827/Kelowna-based-telecommunications-company-hit-by-AI-driven-cyberattack (HTTP 403)"
+   ]
+  },
+  {
+   "id": "ca-westkelowna-2026-12",
+   "title": "West Kelowna takes online services offline after breach",
+   "date": "2027-01-01",
+   "action": "new entry held",
+   "reasons": [
+    "statement wk-1: quote not matched at https://castanet.net/news/West-Kelowna/641084/City-of-West-Kelowna-reports-cyber-security-breach (HTTP 403)"
+   ]
+  }
+ ]
 }

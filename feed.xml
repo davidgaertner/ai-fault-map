@@ -3,13 +3,13 @@
 <title>AI Fault Map</title>
 <link>https://davidgaertner.github.io/ai-fault-map/</link>
 <description>New entries: AI-linked attacks on public and private services in Canada and the United States, as reported.</description>
-<lastBuildDate>Wed, 30 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:00:00 +0000</lastBuildDate>
 <item>
 <title>Orlando Health hospitals on paper after Artex attack</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-orlandohealth-2026-12</link>
 <guid isPermaLink="false">us-orlandohealth-2026-12</guid>
 <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>Orlando, FL. From the evening of 20 December Orlando Health took IT systems offline. Staff moved to pen and paper and watermarked paper prescriptions; scheduling, bill payment and refill requests were unavailable; imaging patients needed paper orders. Emergency rooms stayed open. By 26 December MyChart was partly back and the attack was believed contained; the Epic health record was to return after the investigation. On 28 December five hospitals finished census reconciliation, the first step toward bringing Epic back in a limited capacity; no date was given for its return. First AI claim: Orlando Health — "Orlando Health is actively defending against a cyberattack by Artex, an AI-enabled hacking tool"</description>
+<description>Orlando, FL. From the evening of 20 December Orlando Health took IT systems offline. Staff moved to pen and paper and watermarked paper prescriptions; scheduling, bill payment and refill requests were unavailable; imaging patients needed paper orders. Emergency rooms stayed open. By 26 December MyChart was partly back and the attack was believed contained; the Epic health record was to return after the investigation. On 28 December five hospitals finished census reconciliation, the first step toward bringing Epic back in a limited capacity; no date was given for its return. On 29 December it planned to bring its whole 28-hospital system back onto Epic from the morning of 31 December, a schedule it called "aggressive". First AI claim: Orlando Health — "Orlando Health is actively defending against a cyberattack by Artex, an AI-enabled hacking tool"</description>
 </item>
 <item>
 <title>Justice Department emergency-alert system taken offline after breach</title>
@@ -30,7 +30,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-allstate-2026-11</link>
 <guid isPermaLink="false">us-allstate-2026-11</guid>
 <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-<description>Northbrook, IL (headquarters). Suspicious activity found from 18 November led Allstate to take applications offline and suspend access to some systems, disrupting customer service, agent support and new business sales; claims and roadside assistance ran on backup plans. Most customer support was back by 1 December, but rolling outages continued into mid-December. Allstate says it does not yet know whether customer data was exposed. First AI claim: The Allstate Corporation — "which the Company now believes were artificial intelligence-driven cyberattacks"</description>
+<description>Northbrook, IL (headquarters). Suspicious activity found from 18 November led Allstate to take applications offline and suspend access to some systems, disrupting customer service, agent support and new business sales; claims and roadside assistance ran on backup plans. Most customer support was back by 1 December, but rolling outages continued into mid-December. Allstate says it does not yet know whether customer data was exposed. Agents reported some systems still down, and on 10 December the public website and several internal platforms went down again. First AI claim: The Allstate Corporation — "which the Company now believes were artificial intelligence-driven cyberattacks"</description>
 </item>
 <item>
 <title>Kentucky state server isolated after AI-assisted hacking wave</title>
@@ -170,14 +170,14 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-fortra-2026-11</link>
 <guid isPermaLink="false">us-fortra-2026-11</guid>
 <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
-<description>Eden Prairie, MN. Email protection services shut down 29 Nov; Cobalt Strike download server taken offline 30 Nov; every license key revoked 7 Dec. First AI claim: Fortra — "AI-driven cybersecurity event"</description>
+<description>Eden Prairie, MN. Email protection services shut down 29 Nov; Cobalt Strike download server taken offline 30 Nov; every license key revoked 7 Dec. Email protection services were fully restored on 9 December. First AI claim: Fortra — "AI-driven cybersecurity event"</description>
 </item>
 <item>
 <title>College Board suspends accounts and financial-aid form after AI-linked breach</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-collegeboard-2026-11</link>
 <guid isPermaLink="false">us-collegeboard-2026-11</guid>
 <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
-<description>New York, NY (headquarters). Attackers reached names and email addresses and in some cases triggered password resets on a small share of accounts. College Board stopped new account creation, took the CSS Profile financial-aid application offline, signed users out and disabled affected accounts. It says there is no evidence of access to test scores; the 5 December SAT went ahead with reduced account features. First AI claim: College Board — "preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged"</description>
+<description>New York, NY (headquarters). Attackers reached names and email addresses and in some cases triggered password resets on a small share of accounts. College Board stopped new account creation, took the CSS Profile financial-aid application offline, signed users out and disabled affected accounts. It says there is no evidence of access to test scores; the 5 December SAT went ahead with reduced account features. Accounts came back, but the CSS Profile stayed offline; College Board expected to reopen it on 15 January 2027. First AI claim: College Board — "preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged"</description>
 </item>
 <item>
 <title>American Bar Association website down under "AI-powered malicious activity"</title>
