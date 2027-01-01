@@ -15,9 +15,9 @@
    "lng": -95.6752,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-11",
+   "last_update": "2026-12-28",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. As of 11 December Kansas said it could not process new claims until its IT issues were fixed.",
+   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. As of 11 December Kansas said it could not process new claims until its IT issues were fixed. The system went offline on 8 December. Payments resumed on 21 December and phone filing for new claims on 28 December; the website stayed down with no timeline.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -46,6 +46,13 @@
      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
      "date": "2026-12-11",
      "type": "news"
+    },
+    {
+     "outlet": "KCTV5",
+     "title": "Phone access returns for Kansas unemployment claims after cyberattack",
+     "url": "https://www.kctv5.com/2026/12/28/phone-access-returns-kansas-unemployment-claims-after-cyberattack/",
+     "date": "2026-12-28",
+     "type": "news"
     }
    ],
    "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
@@ -67,7 +74,12 @@
    "wave_link": "same_report",
    "wave_link_note": "Listed by CNN among the unemployment sites that went offline in apparent cyberattacks; no state statement on AI.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-08",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-28",
+   "service_note": "Payments resumed 21 December and phone filing for new claims on 28 December; the website was still down with no timeline."
   },
   {
    "id": "us-ui-md-2026-12",
@@ -82,9 +94,9 @@
    "lng": -76.6122,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-14",
+   "last_update": "2026-12-18",
    "resolved": false,
-   "disruption": "BEACON unemployment system offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal, taken offline on 9 December, was still down on 14 December.",
+   "disruption": "BEACON unemployment system offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal, taken offline on 9 December, was still down on 14 December. BEACON has been offline since 8 December. From 18 December approved claimants could certify weekly by an online form, phone or in person; new claims could not be filed.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -127,6 +139,13 @@
      "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
      "date": "2026-12-14",
      "type": "news"
+    },
+    {
+     "outlet": "Government Technology",
+     "title": "In Maryland, unemployment filings resume after cyber attack",
+     "url": "https://govtech.com/security/in-maryland-unemployment-filings-resume-after-cyber-attack",
+     "date": "2026-12-18",
+     "type": "news"
     }
    ],
    "note": "One of 13 systems in this wave. The wave's AI link began with an unnamed source telling CNN there was AI tool involvement in \"some, if not all\" of the attacks. On 11 December Governor Wes Moore called Maryland's incident \"AI-driven\"; he did not say what showed AI was used.",
@@ -148,7 +167,12 @@
    "wave_link": "claimant",
    "wave_link_note": "Maryland's own governor named AI for Maryland's system when declaring a state of emergency.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-08",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-18",
+   "service_note": "From 18 December approved claimants could certify weekly by an online form, phone or in person; BEACON stayed offline and new claims could not be filed."
   },
   {
    "id": "us-ui-mo-2026-12",
@@ -215,7 +239,14 @@
    "wave_link": "same_report",
    "wave_link_note": "Listed by CNN; Missouri's CIO said the state is \"experiencing the same attacks that are being experienced by other states\" (StateScoop).",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-10",
+   "down_from_approx": true,
+   "service_status": "restored",
+   "restored_on": "2026-12-11",
+   "status_as_of": "2026-12-11",
+   "service_note": "Reported operational again by 11 December."
   },
   {
    "id": "us-ui-nj-2026-12",
@@ -230,9 +261,9 @@
    "lng": -74.7597,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-15",
+   "last_update": "2026-12-18",
    "resolved": true,
-   "disruption": "Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Service was reported restored by 15 December.",
+   "disruption": "Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Service was reported restored by 15 December. The state took its benefits systems offline on the evening of 2 December and restored the unemployment platform in stages, fully on 17 December.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -261,6 +292,13 @@
      "url": "https://www.latintimes.com/connecticut-mississippi-unemployment-portals-cyberattacks-602799",
      "date": "2026-12-15",
      "type": "news"
+    },
+    {
+     "outlet": "New Jersey Department of Labor",
+     "title": "Unemployment insurance online platform fully restored",
+     "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261218_uirestored.shtml",
+     "date": "2026-12-18",
+     "type": "news"
     }
    ],
    "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
@@ -282,7 +320,13 @@
    "wave_link": "same_report",
    "wave_link_note": "Listed by CNN; New Jersey confirmed unusual activity on its single sign-on servers, without naming AI.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-02",
+   "service_status": "restored",
+   "restored_on": "2026-12-17",
+   "status_as_of": "2026-12-18",
+   "service_note": "Restored in stages: claimant questions on 9 December, existing users on 15 December, all users on 17 December. Temporary disability and family leave access was still being restored on 18 December."
   },
   {
    "id": "us-ui-pa-2026-12",
@@ -297,7 +341,7 @@
    "lng": -76.8867,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-10",
+   "last_update": "2026-12-11",
    "resolved": false,
    "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
    "sources": [
@@ -342,7 +386,13 @@
    "wave_link": "same_report",
    "wave_link_note": "Listed by CNN among the sites that went offline; no state statement on the cause.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-10",
+   "down_from_approx": true,
+   "service_status": "unknown",
+   "status_as_of": "2026-12-11",
+   "service_note": "No public update on whether the site is fully back since 11 December."
   },
   {
    "id": "us-ui-sd-2026-12",
@@ -402,7 +452,13 @@
    "wave_link": "same_report",
    "wave_link_note": "Listed by CNN; its site was briefly inaccessible. No state statement on the cause.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-10",
+   "down_from_approx": true,
+   "service_status": "unknown",
+   "status_as_of": "2026-12-10",
+   "service_note": "Reported as briefly inaccessible; no public update since."
   },
   {
    "id": "us-ui-ut-2026-12",
@@ -417,9 +473,9 @@
    "lng": -111.891,
    "kind": "tool",
    "first_reported": "2026-12-10",
-   "last_update": "2026-12-10",
+   "last_update": "2026-12-11",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
+   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Utah's Department of Workforce Services told KSL on 10 December that \"The nationwide outages will not stop Utah payments\"; KSL reports Utah's system was not among those hacked.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
@@ -441,6 +497,13 @@
      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
      "date": "2026-12-11",
      "type": "news"
+    },
+    {
+     "outlet": "KSL",
+     "title": "Utah not among states where unemployment systems were hacked, officials say",
+     "url": "https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say",
+     "date": "2026-12-11",
+     "type": "news"
     }
    ],
    "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has.",
@@ -460,9 +523,14 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN; Utah cited a \"system issue\" delaying payments.",
+   "wave_link_note": "Listed by CNN; Utah cited a \"system issue\" delaying payments, then told KSL its system was not among those hacked.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "unclear",
+   "status_as_of": "2026-12-11",
+   "service_note": "Utah says its unemployment system was not among those hacked and that payments continued.",
+   "level": "suspected",
+   "level_note": "Utah says its unemployment system was not among those hacked; CNN listed it, but no source shows an attack on Utah's system."
   },
   {
    "id": "us-ui-wi-2026-12",
@@ -529,7 +597,14 @@
    "wave_link": "same_report",
    "wave_link_note": "Listed by CNN; Wisconsin took its portal offline as a precaution after attacks elsewhere. No attack on its own system has been confirmed.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-10",
+   "down_from_approx": true,
+   "service_status": "restored",
+   "restored_on": "2026-12-15",
+   "status_as_of": "2026-12-15",
+   "service_note": "Reported restored by 15 December."
   },
   {
    "id": "us-ui-tx-2026-12",
@@ -544,7 +619,7 @@
    "lng": -97.7431,
    "kind": "tool",
    "first_reported": "2026-12-08",
-   "last_update": "2026-12-12",
+   "last_update": "2026-12-30",
    "resolved": false,
    "disruption": "Unemployment benefits, tax registration and other online services shut for about a week after users reported account takeovers. Texas says it took public-facing systems offline \"out of an abundance of caution so cybersecurity partners could investigate\"; it had earlier called it emergency maintenance and is working with the Texas Cyber Command. Still down on 12 December.",
    "sources": [
@@ -582,6 +657,13 @@
      "url": "https://abc13.com/story/texas-unemployment-website-remains-down-cyber-incident/20154081/",
      "date": "2026-12-12",
      "type": "news"
+    },
+    {
+     "outlet": "KSAT",
+     "title": "Texas Workforce Commission services offline amid cybersecurity incident",
+     "url": "https://www.ksat.com/video/news/2026/12/30/texas-workforce-commission-services-offline-amid-cybersecurity-incident/",
+     "date": "2026-12-30",
+     "type": "news"
     }
    ],
    "note": "One of 13 systems in this wave. The AI link for all of them is one attribution: an unnamed source told CNN there was AI tool involvement in \"some, if not all\" of the attacks. Maryland's governor has since named AI for Maryland's own system; no other state has. Texas called its outage emergency maintenance.",
@@ -604,7 +686,13 @@
    "wave_link": "same_report",
    "wave_link_note": "Listed by CNN as a \"cyber incident\"; Texas itself called it emergency maintenance.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-08",
+   "down_from_approx": true,
+   "service_status": "unknown",
+   "status_as_of": "2026-12-30",
+   "service_note": "Down for about a week from early December. On 30 December KSAT reported several TWC online services offline \"out of an abundance of caution\"; it is not clear whether that continues the earlier outage."
   },
   {
    "id": "us-ui-sc-2026-12",
@@ -663,7 +751,12 @@
    "wave_link": "timing",
    "wave_link_note": "Named in the same reports, but its system (unemployment tax, not benefits) is different and no source puts it among the AI-linked attacks.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "service_status": "restored",
+   "restored_on": "2026-12-07",
+   "status_as_of": "2026-12-11",
+   "service_note": "Restored on 7 December after a vendor fixed a vulnerability."
   },
   {
    "id": "ca-gc-2026-11",
@@ -678,7 +771,7 @@
    "kind": "tool",
    "first_reported": "2026-11-30",
    "last_update": "2026-12-08",
-   "resolved": false,
+   "resolved": true,
    "disruption": "Intruders found in several departments' networks; breach found 25 Nov. Global Affairs Canada's NEXCOL export-permit platform was breached and shut down, later restored; about 4,600 people and organizations and some 125,000 documents were affected, per Foreign Affairs Minister Anita Anand. The Canadian Armed Forces' online recruitment portal was taken offline as a precaution; no breach was found there. Government warned some public websites and services may go offline for patching. Prime Minister Carney confirmed \"some data compromise.\"",
    "sources": [
     {
@@ -769,7 +862,11 @@
    "evidence": "not_disclosed",
    "role_note": "The government says the intruders used AI-enabled tools that \"link, automate and repeat multiple stages of an attack\"; it has not said which stages.",
    "directed": "agent",
-   "directed_note": "The government says the tools \"link, automate and repeat multiple stages of an attack\"; it describes threat actors using them."
+   "directed_note": "The government says the tools \"link, automate and repeat multiple stages of an attack\"; it describes threat actors using them.",
+   "impact": "outage",
+   "service_status": "restored",
+   "status_as_of": "2026-12-08",
+   "service_note": "Global Affairs Canada's NEXCOL export-permit platform was shut down and later restored."
   },
   {
    "id": "ca-interac-2026-11",
@@ -784,7 +881,7 @@
    "kind": "tool",
    "first_reported": "2026-12-05",
    "last_update": "2026-12-08",
-   "resolved": false,
+   "resolved": true,
    "disruption": "Unauthorized access, detected 23 Nov and contained within 24 hours, to non-critical administrative reporting tools used by some financial institutions. Contact details of fewer than 3,600 customers and fewer than 4,300 employees exposed, plus a limited number of payment card numbers that Interac says were not linked to names. Debit and e-Transfer services were not affected.",
    "sources": [
     {
@@ -834,7 +931,8 @@
    "evidence": "not_disclosed",
    "role_note": "Interac says the intruder gained access \"using AI-assisted methods\".",
    "directed": "person",
-   "directed_note": "Interac says an \"unauthorized party\" gained access \"using AI-assisted methods\"."
+   "directed_note": "Interac says an \"unauthorized party\" gained access \"using AI-assisted methods\".",
+   "impact": "breach"
   },
   {
    "id": "ca-bell-2026-11",
@@ -884,7 +982,8 @@
    "evidence": "not_disclosed",
    "role_note": "Bell's phrase \"agentic threat actor\" usually means an attacker using AI agents, but Bell has not said so.",
    "directed": "not_stated",
-   "directed_note": "\"Agentic threat actor\" could mean people running AI agents or an agent acting on its own; Bell has not said which."
+   "directed_note": "\"Agentic threat actor\" could mean people running AI agents or an agent acting on its own; Bell has not said which.",
+   "impact": "breach"
   },
   {
    "id": "us-aba-2026-11",
@@ -925,7 +1024,12 @@
    "ai_role": "execution",
    "evidence": "not_disclosed",
    "role_note": "The ABA describes \"AI-powered malicious activity\" against its systems.",
-   "directed": "not_stated"
+   "directed": "not_stated",
+   "impact": "outage",
+   "down_from": "2026-11-24",
+   "service_status": "down",
+   "status_as_of": "2026-12-04",
+   "service_note": "Still offline with no return date as of 4 December."
   },
   {
    "id": "us-texasbar-2026-11",
@@ -965,7 +1069,13 @@
    "attribution_id": "texasbar-2026-11",
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
-   "directed": "not_stated"
+   "directed": "not_stated",
+   "impact": "outage",
+   "down_from": "2026-11-22",
+   "service_status": "restored",
+   "restored_on": "2026-12-03",
+   "status_as_of": "2026-12-03",
+   "service_note": "Restored about 3 December."
   },
   {
    "id": "us-fortra-2026-11",
@@ -979,9 +1089,9 @@
    "lng": -93.4708,
    "kind": "unspecified",
    "first_reported": "2026-11-29",
-   "last_update": "2026-12-08",
-   "resolved": false,
-   "disruption": "Email protection services shut down 29 Nov; Cobalt Strike download server taken offline 30 Nov; every license key revoked 7 Dec.",
+   "last_update": "2026-12-09",
+   "resolved": true,
+   "disruption": "Email protection services shut down 29 Nov; Cobalt Strike download server taken offline 30 Nov; every license key revoked 7 Dec. Email protection services were fully restored on 9 December.",
    "sources": [
     {
      "outlet": "The Record",
@@ -996,6 +1106,13 @@
      "url": "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance",
      "date": "2026-12-07",
      "type": "victim"
+    },
+    {
+     "outlet": "SMTPedia",
+     "title": "Fortra email security restored after AI-driven security event",
+     "url": "https://smtpedia.com/fortra-email-security-restored-ai-driven-security-event/",
+     "date": "2026-12-09",
+     "type": "news"
     }
    ],
    "note": "Fortra has not said what role AI played. A security company's own tools for simulating attacks were the thing taken offline.",
@@ -1013,7 +1130,13 @@
    "attribution_id": "fortra-2026-11",
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
-   "directed": "not_stated"
+   "directed": "not_stated",
+   "impact": "outage",
+   "down_from": "2026-11-29",
+   "service_status": "restored",
+   "restored_on": "2026-12-09",
+   "status_as_of": "2026-12-09",
+   "service_note": "Email protection services fully restored 9 December; the Cobalt Strike download server returned 8 December, with new license keys issued."
   },
   {
    "id": "us-deepfake-ceo-2026-11",
@@ -1028,7 +1151,7 @@
    "kind": "tool",
    "first_reported": "2026-11-06",
    "last_update": "2026-11-09",
-   "resolved": false,
+   "resolved": true,
    "disruption": "Three men charged with impersonating CEOs and lawyers to get businesses to wire money, 2024 to 2026. Two US hospital systems lost about $7.8 million combined.",
    "sources": [
     {
@@ -1074,7 +1197,8 @@
    "role_note": "Prosecutors allege the defendants used \"SI\" (super intelligence) \"to impersonate the voices and/or images of corporate executives\" on calls with employees.",
    "evidence_note": "Described in the prosecutors' release; the indictment is not linked there and the evidence is not public.",
    "directed": "person",
-   "directed_note": "Prosecutors allege the defendants themselves used AI to mimic executives on calls."
+   "directed_note": "Prosecutors allege the defendants themselves used AI to mimic executives on calls.",
+   "impact": "fraud"
   },
   {
    "id": "us-huggingface-2026-07",
@@ -1148,7 +1272,8 @@
    "role_note": "OpenAI says its own models carried out the intrusion.",
    "evidence_note": "OpenAI cites its own logs and investigation; it has published a summary, not the logs.",
    "directed": "no_one",
-   "directed_note": "OpenAI set its pre-release models a hacking test; it says they went outside it and that there was \"no malicious intent\"."
+   "directed_note": "OpenAI set its pre-release models a hacking test; it says they went outside it and that there was \"no malicious intent\".",
+   "impact": "breach"
   },
   {
    "id": "us-barracuda-2026-11",
@@ -1163,7 +1288,7 @@
    "kind": "tool",
    "first_reported": "2026-11-11",
    "last_update": "2026-11-16",
-   "resolved": false,
+   "resolved": true,
    "disruption": "Using a cloud access key Barracuda had given an AI vendor and never retired, an intruder reached about 10 cloud accounts in roughly 44 hours (1 to 2 November), read stored secrets, pulled build-system secrets from source repositories and harvested server credentials. Barracuda contained it on 4 November and asked customers of Managed XDR Cloud and Monitored Endpoint whose integration credentials may have been exposed to revoke and recreate them.",
    "sources": [
     {
@@ -1194,7 +1319,8 @@
    "evidence": "attack_records",
    "evidence_note": "Probe names, resource labels, order of work and hunting routines found in Barracuda's logs matched ARTEX.",
    "directed": "agent",
-   "directed_note": "Barracuda says the attacker ran ARTEX, an AI-driven penetration-testing framework."
+   "directed_note": "Barracuda says the attacker ran ARTEX, an AI-driven penetration-testing framework.",
+   "impact": "breach"
   },
   {
    "id": "us-connectwise-2026-10",
@@ -1249,7 +1375,12 @@
    "role_note": "Microsoft says ARTEX was used for scanning, reconnaissance, password spraying and abuse of app permissions.",
    "evidence_note": "Microsoft publishes sign-in logs, password-spray telemetry and indicators for the attack, but not the traces that show ARTEX was used.",
    "directed": "agent",
-   "directed_note": "Microsoft says the attackers used ARTEX \"to automate attacks\"."
+   "directed_note": "Microsoft says the attackers used ARTEX \"to automate attacks\".",
+   "impact": "outage",
+   "down_from": "2026-10-17",
+   "service_status": "unknown",
+   "status_as_of": "2026-10-19",
+   "service_note": "No restoration date published; still suspended on 19 October."
   },
   {
    "id": "us-usda-2026-11",
@@ -1265,7 +1396,7 @@
    "kind": "tool",
    "first_reported": "2026-11-30",
    "last_update": "2026-12-25",
-   "resolved": false,
+   "resolved": true,
    "disruption": "A cybersecurity incident between 13 and 16 November cut local Farm Service Agency and Natural Resources Conservation Service offices off from key computer systems for more than a week, including financial tools used for payments to farmers. USDA says the attackers were not able to do harm.",
    "sources": [
     {
@@ -1311,7 +1442,13 @@
    "evidence": "not_disclosed",
    "evidence_note": "SpyCloud's research, from a server the hackers appeared to rent, identifies USDA as a victim; nothing published shows the AI use itself.",
    "directed": "person",
-   "directed_note": "Officials told the Times AI \"allowed the hackers\" to carry out intrusions in quick succession."
+   "directed_note": "Officials told the Times AI \"allowed the hackers\" to carry out intrusions in quick succession.",
+   "impact": "outage",
+   "down_from": "2026-11-13",
+   "down_from_approx": true,
+   "service_status": "restored",
+   "status_as_of": "2026-11-30",
+   "service_note": "Offices were cut off for \"more than a week\"; no exact restoration date has been published."
   },
   {
    "group": "us-gov-ai-hacks-2026-12",
@@ -1320,7 +1457,7 @@
    "kind": "tool",
    "first_reported": "2026-12-14",
    "last_update": "2026-12-14",
-   "resolved": false,
+   "resolved": true,
    "sectors": [
     "government"
    ],
@@ -1363,7 +1500,8 @@
    ],
    "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were.",
    "directed": "person",
-   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\"."
+   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\".",
+   "impact": "breach"
   },
   {
    "group": "us-gov-ai-hacks-2026-12",
@@ -1372,7 +1510,7 @@
    "kind": "tool",
    "first_reported": "2026-12-14",
    "last_update": "2026-12-14",
-   "resolved": false,
+   "resolved": true,
    "sectors": [
     "government"
    ],
@@ -1415,7 +1553,8 @@
    ],
    "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were.",
    "directed": "person",
-   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\"."
+   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\".",
+   "impact": "breach"
   },
   {
    "group": "us-gov-ai-hacks-2026-12",
@@ -1424,7 +1563,7 @@
    "kind": "tool",
    "first_reported": "2026-12-14",
    "last_update": "2026-12-14",
-   "resolved": false,
+   "resolved": true,
    "sectors": [
     "government"
    ],
@@ -1467,7 +1606,8 @@
    ],
    "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were.",
    "directed": "person",
-   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\"."
+   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\".",
+   "impact": "breach"
   },
   {
    "id": "us-ui-ct-2026-12",
@@ -1482,7 +1622,7 @@
    "lng": -72.6526,
    "kind": "tool",
    "first_reported": "2026-12-14",
-   "last_update": "2026-12-24",
+   "last_update": "2026-12-30",
    "resolved": false,
    "disruption": "ReEmployCT was shut down on 13 December \"to prevent the theft of funds\"; the state says some claimant accounts were exposed, and CT Mirror reports a state estimate of about 66,000 compromised accounts. A relaunch planned for 22 December was postponed after final tests found critical security issues; no new date was set. From 28 December some claimants could file weekly certifications by phone and receive payments. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people.",
    "sources": [
@@ -1537,7 +1677,12 @@
    "wave_link": "claimant",
    "wave_link_note": "CT Mirror, the source of Connecticut's AI wording, names Connecticut; the Labor Commissioner put it among \"these cyberattacks that have disrupted unemployment services across the U.S.\"",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-13",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-30",
+   "service_note": "Phone filing and payments from 28 December; ReEmployCT itself was still down on 30 December with no new launch date."
   },
   {
    "id": "us-ui-ms-2026-12",
@@ -1581,7 +1726,12 @@
    "level": "suspected",
    "level_note": "No source has named Mississippi's system among those where AI was involved; it is grouped with the wave by timing.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-13",
+   "service_status": "down",
+   "status_as_of": "2026-12-15",
+   "service_note": "Down \"until further notice\" as of 15 December."
   },
   {
    "id": "us-allstate-2026-11",
@@ -1598,7 +1748,7 @@
    "first_reported": "2026-12-15",
    "last_update": "2026-12-16",
    "resolved": false,
-   "disruption": "Suspicious activity found from 18 November led Allstate to take applications offline and suspend access to some systems, disrupting customer service, agent support and new business sales; claims and roadside assistance ran on backup plans. Most customer support was back by 1 December, but rolling outages continued into mid-December. Allstate says it does not yet know whether customer data was exposed.",
+   "disruption": "Suspicious activity found from 18 November led Allstate to take applications offline and suspend access to some systems, disrupting customer service, agent support and new business sales; claims and roadside assistance ran on backup plans. Most customer support was back by 1 December, but rolling outages continued into mid-December. Allstate says it does not yet know whether customer data was exposed. Agents reported some systems still down, and on 10 December the public website and several internal platforms went down again.",
    "sources": [
     {
      "outlet": "The Allstate Corporation (SEC Form 8-K, Item 8.01)",
@@ -1620,6 +1770,13 @@
      "url": "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages",
      "date": "2026-12-16",
      "type": "news"
+    },
+    {
+     "outlet": "Beinsure",
+     "title": "New Allstate outages disrupt insurance sales",
+     "url": "https://beinsure.com/news/new-allstate-outages-disrupt-insurance-sales/",
+     "date": "2026-12-11",
+     "type": "news"
     }
    ],
    "note": "Allstate filed this under Item 8.01 (other events), not Item 1.05 (material cybersecurity incidents), and says it does not expect a material financial impact. Neither the filing nor the CEO's letter says what showed AI was used.",
@@ -1637,7 +1794,12 @@
    "evidence": "not_disclosed",
    "evidence_note": "Allstate says it \"now believes\" the attacks were AI-driven; it has not said why.",
    "directed": "not_stated",
-   "directed_note": "Allstate says it was attacked \"by artificial intelligence tools\" and does not say who ran them or how."
+   "directed_note": "Allstate says it was attacked \"by artificial intelligence tools\" and does not say who ran them or how.",
+   "impact": "outage",
+   "down_from": "2026-11-23",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-11",
+   "service_note": "Claims resumed by 30 November and most customer support by 1 December; agents reported some systems still down, and the website and several platforms went down again on 10 December."
   },
   {
    "id": "us-doj-2026-12",
@@ -1653,7 +1815,7 @@
    "kind": "tool",
    "first_reported": "2026-12-16",
    "last_update": "2026-12-16",
-   "resolved": false,
+   "resolved": true,
    "disruption": "A legacy system used to notify Justice Department staff in emergencies, already being decommissioned, was taken offline. The department says there are no significant service disruptions; attacker logs suggest access to databases of staff phone numbers and text messages.",
    "sources": [
     {
@@ -1685,7 +1847,8 @@
    "evidence": "not_disclosed",
    "evidence_note": "Gambit Security found the attackers' ARTEX logs, exposed by mistake; the logs are not published.",
    "directed": "agent",
-   "directed_note": "Gambit Security found the attackers' own ARTEX logs."
+   "directed_note": "Gambit Security found the attackers' own ARTEX logs.",
+   "impact": "breach"
   },
   {
    "id": "us-doordash-2026-11",
@@ -1701,7 +1864,7 @@
    "kind": "tool",
    "first_reported": "2026-12-03",
    "last_update": "2026-12-03",
-   "resolved": false,
+   "resolved": true,
    "disruption": "In November, attackers reached users' contact information (names, email addresses, phone numbers, delivery addresses and drop-off locations), plus delivery counts and referral bonus details for some Dashers. DoorDash says passwords, full bank account and payment card details were not accessed. No service outage was reported.",
    "sources": [
     {
@@ -1734,7 +1897,8 @@
    "evidence": "not_disclosed",
    "evidence_note": "DoorDash cites its own investigation but has not published what it found.",
    "directed": "person",
-   "directed_note": "DoorDash says \"unauthorized actors used AI tools\"."
+   "directed_note": "DoorDash says \"unauthorized actors used AI tools\".",
+   "impact": "breach"
   },
   {
    "id": "us-collegeboard-2026-11",
@@ -1749,9 +1913,9 @@
    "lng": -74.0154,
    "kind": "tool",
    "first_reported": "2026-11-29",
-   "last_update": "2026-12-04",
+   "last_update": "2026-12-21",
    "resolved": false,
-   "disruption": "Attackers reached names and email addresses and in some cases triggered password resets on a small share of accounts. College Board stopped new account creation, took the CSS Profile financial-aid application offline, signed users out and disabled affected accounts. It says there is no evidence of access to test scores; the 5 December SAT went ahead with reduced account features.",
+   "disruption": "Attackers reached names and email addresses and in some cases triggered password resets on a small share of accounts. College Board stopped new account creation, took the CSS Profile financial-aid application offline, signed users out and disabled affected accounts. It says there is no evidence of access to test scores; the 5 December SAT went ahead with reduced account features. Accounts came back, but the CSS Profile stayed offline; College Board expected to reopen it on 15 January 2027.",
    "sources": [
     {
      "outlet": "ABC News (via ABC30)",
@@ -1773,6 +1937,13 @@
      "url": "https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/",
      "date": "2026-12-04",
      "type": "news"
+    },
+    {
+     "outlet": "The College Investor",
+     "title": "CSS Profile relaunch set, fees waived",
+     "url": "https://thecollegeinvestor.com/95791/css-profile-relaunch-fees-waived/",
+     "date": "2026-12-21",
+     "type": "news"
     }
    ],
    "note": "Found late: first reported on 29 November and missed by the daily runs until 25 December. College Board's own notice was not found; its wording is taken from ABC News.",
@@ -1790,7 +1961,12 @@
    "evidence": "not_disclosed",
    "evidence_note": "College Board calls it a preliminary assessment and has not said what it rests on.",
    "directed": "agent",
-   "directed_note": "A spokesperson pointed to \"ARTEX or some other agentic AI attack framework\"."
+   "directed_note": "A spokesperson pointed to \"ARTEX or some other agentic AI attack framework\".",
+   "impact": "outage",
+   "down_from": "2026-11-27",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-21",
+   "service_note": "Accounts were restored, but the CSS Profile stayed offline; College Board expected to reopen it on 15 January 2027."
   },
   {
    "id": "us-workos-2026-10",
@@ -1806,7 +1982,7 @@
    "kind": "tool",
    "first_reported": "2026-11-01",
    "last_update": "2026-11-06",
-   "resolved": false,
+   "resolved": true,
    "disruption": "Unauthorized access, found on 30 October, to an internal app used by the sales team exposed customers' business contact details, account histories and excerpts of sales calls, support discussions and Slack conversations. WorkOS says its production services were not affected; it shut external access to the app.",
    "sources": [
     {
@@ -1838,7 +2014,8 @@
    "evidence": "not_disclosed",
    "evidence_note": "Based on WorkOS's investigation with an outside forensics firm; findings not published.",
    "directed": "agent",
-   "directed_note": "The attacker ran an \"AI-assisted offensive security framework\", WorkOS says."
+   "directed_note": "The attacker ran an \"AI-assisted offensive security framework\", WorkOS says.",
+   "impact": "breach"
   },
   {
    "id": "us-chainalysis-2026-10",
@@ -1854,7 +2031,7 @@
    "kind": "tool",
    "first_reported": "2026-10-30",
    "last_update": "2026-11-04",
-   "resolved": false,
+   "resolved": true,
    "disruption": "An attacker reached internal systems and tools in October. Chainalysis first said user IDs, names, emails and role labels were exposed; on 4 November it said names, usernames, password hashes and live tokens for all its users had been exposed.",
    "sources": [
     {
@@ -1886,7 +2063,8 @@
    "evidence": "not_disclosed",
    "evidence_note": "Chainalysis has not published what showed the techniques were agentic.",
    "directed": "agent",
-   "directed_note": "Chainalysis says \"an external actor\" used \"offensive agentic techniques\"."
+   "directed_note": "Chainalysis says \"an external actor\" used \"offensive agentic techniques\".",
+   "impact": "breach"
   },
   {
    "id": "us-orlandohealth-2026-12",
@@ -1950,7 +2128,12 @@
    "evidence": "not_disclosed",
    "evidence_note": "Orlando Health has not said how it identified Artex.",
    "directed": "not_stated",
-   "directed_note": "Orlando Health names the tool, Artex, but not who ran it or how."
+   "directed_note": "Orlando Health names the tool, Artex, but not who ran it or how.",
+   "impact": "outage",
+   "down_from": "2026-12-20",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-29",
+   "service_note": "MyChart partly back; all 28 hospitals were to return to Epic from 31 December."
   },
   {
    "id": "us-cameron-2026-06",
@@ -1966,7 +2149,7 @@
    "kind": "tool",
    "first_reported": "2026-12-16",
    "last_update": "2026-12-23",
-   "resolved": false,
+   "resolved": true,
    "disruption": "A ransomware attack found on 18 June. The group stole financial records, employee files and thousands of medical records and published them after an $800,000 ransom went unpaid.",
    "sources": [
     {
@@ -1998,7 +2181,8 @@
    "evidence": "not_disclosed",
    "evidence_note": "Rests on the Times' reporting and the attackers' own statements.",
    "directed": "agent",
-   "directed_note": "The Times reports that the hackers used \"an artificial intelligence agent\" to find sensitive files."
+   "directed_note": "The Times reports that the hackers used \"an artificial intelligence agent\" to find sensitive files.",
+   "impact": "breach"
   },
   {
    "id": "us-ui-me-2026-12",
@@ -2040,7 +2224,12 @@
    "level": "suspected",
    "level_note": "Maine says it was part of the national campaign, but no one has said AI was used against Maine's system.",
    "directed": "not_stated",
-   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how.",
+   "impact": "outage",
+   "down_from": "2026-12-14",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-28",
+   "service_note": "Payments resumed by phone; the website was still down on 28 December."
   }
  ],
  "excluded": [
@@ -2667,6 +2856,28 @@
       "us-ui-ct-2026-12"
      ],
      "note": "The station attributes the AI wording to the department, but no departmental statement using it was found; the department's own recovery page does not mention AI. Graded reported and not counted as the victim naming AI until the department's own words are found."
+    },
+    {
+     "statement_id": "ui-9",
+     "date": "2026-12-10",
+     "claimant": "Utah Department of Workforce Services, as reported by KSL",
+     "claimant_role": "government",
+     "claimant_disclosure": "named",
+     "publication": "KSL",
+     "pub_type": "headline",
+     "wording": "Utah not among states where unemployment systems were hacked",
+     "lang": "en",
+     "relation_to_prior": "disputes",
+     "prior": "ui-1",
+     "strength_change": "weaker",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.ksl.com/article/51651174/utah-not-among-states-where-unemployment-systems-were-hacked-officials-say",
+     "only_for": [
+      "us-ui-ut-2026-12"
+     ],
+     "by_victim": true,
+     "note": "Disputes Utah's inclusion in the wave. Not graded: it denies an attack rather than linking one to AI."
     }
    ]
   },

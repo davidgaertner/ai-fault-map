@@ -9,7 +9,7 @@
   var STATES = {AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
   var SECTORS = {health:'Hospitals and health',government:'Cities and governments',schools:'Schools',banks:'Banks and payments',telecom:'Telecom',retail:'Retail',other:'Other'};
   var KIND_LABEL = {tool:'AI as the tool',actor:'AI as the actor',target:'AI as the target',unspecified:'AI named, role not explained'};
-  var STATE_LABEL = {'new':'New','ongoing':'Ongoing','resolved':'Resolved','quiet':'No public update in 90 days'};
+  var STATE_LABEL = {'new':'New','ongoing':'Service not fully back','resolved':'Restored, or no outage','quiet':'No public update in 90 days'};
   var REACH_LABEL = {local:'Local',regional:'Province or state',national:'Nationwide'};
   var ROLE_LABEL = {government:'Government statement',affected_org:'Affected organization',ai_developer:'AI developer',security_vendor:'Security source',investigator:'Investigator',news_outlet:'News outlet',wire:'Wire service',court:'Court filing',unknown:'Unattributed'};
   var DISC_LABEL = {named:'on the record',role_described:'unnamed source',unattributed:'no source given'};
@@ -54,6 +54,26 @@
   }
   var WLINK_LABEL={claimant:'Named by the source of the AI claim',same_report:'Named in the same reporting',timing:'Timing only'};
   function waveLine(e){ return e.group&&e.wave_link ? '<dt>'+term('Tied to the AI claim','wave_link')+'</dt><dd><b>'+esc(WLINK_LABEL[e.wave_link])+'.</b>'+(e.wave_link_note?' '+esc(e.wave_link_note):'')+'</dd>' : ''; }
+  function days(a,b){ return Math.round((day(b)-day(a))/DAY); }
+  var IMPACT_LINE={breach:'Data breach. No service outage reported.',fraud:'Fraud. No service outage reported.',unclear:'Disruption not confirmed.'};
+  function serviceLine(e){
+    if(!e.impact) return '';
+    var t;
+    if(e.impact!=='outage') t='<b>'+IMPACT_LINE[e.impact]+'</b>';
+    else {
+      var df=e.down_from, ao=e.status_as_of, ap=e.down_from_approx, st=e.service_status;
+      if(st==='restored'){
+        t='<b>Restored'+(e.restored_on?' '+fmt(e.restored_on):'')+'.</b>';
+        if(df&&e.restored_on) t+=' Offline '+(ap?'about ':'')+days(df,e.restored_on)+' day'+(days(df,e.restored_on)===1?'':'s')+(ap?'':' (from '+fmt(df)+')')+'.';
+        else if(!e.restored_on) t+=' The restoration date has not been published.';
+      } else {
+        t='<b>'+({partly_restored:'Partly restored',down:'Still down',unknown:'Not known whether service is back'}[st]||'Not known whether service is back')+'.</b>';
+        if(df&&ao) t+=' Offline '+(ap?'roughly ':'at least ')+days(df,ao)+' days by '+fmt(ao)+(ap?'':' (from '+fmt(df)+')')+'.';
+        if(ao && today()-day(ao)>7*DAY) t+=' No public update since '+fmt(ao)+'.';
+      }
+    }
+    return '<p class="svc"><span class="sh2">Service:</span> '+t+(e.service_note?' '+esc(e.service_note):'')+'</p>';
+  }
   function howHTML(e,past,isWave){
     if(!e.ai_role&&!e.evidence) return '';
     return '<dl class="how">'+(past?'<p class="pastnote">As known today.</p>':'')+victimLine(e)+(isWave?'':waveLine(e))+
@@ -76,7 +96,9 @@
   function stateOf(e){
     var n=now(), lastU=day(e.last_update||e.first_reported);
     if(n-day(e.first_reported)<=7*DAY) return 'new';
-    if(e.resolved && n>=lastU) return 'resolved';
+    if(e.impact && e.impact!=='outage') return 'resolved';
+    if(e.impact==='outage'){ if(e.service_status==='restored' && n>=day(e.restored_on||e.status_as_of||e.last_update)) return 'resolved'; }
+    else if(e.resolved && n>=lastU) return 'resolved';
     if(n-Math.min(lastU,n)>90*DAY) return 'quiet';
     return 'ongoing';
   }
@@ -119,7 +141,7 @@
   var keyCtl=L.control({position:'bottomright'});
   keyCtl.onAdd=function(){var d=L.DomUtil.create('details','mapkey');d.open=!window.matchMedia('(max-width:820px)').matches;
     d.innerHTML='<summary>Key</summary><div class="kg"><span>'+mk('tool c-confirmed','ongoing')+'Confirmed</span><span>'+mk('tool c-reported','ongoing')+'Reported</span><span>'+mk('tool c-suspected','ongoing')+'Suspected</span></div><div class="kg"><span>'+mk('tool','ongoing')+'AI as the tool</span><span>'+mk('actor','ongoing')+'AI as the actor</span><span>'+mk('target','ongoing')+'AI as the target</span><span>'+mk('unspecified','ongoing')+'AI named, role not explained</span></div>'+
-      '<div class="kg"><span>'+mk('tool','new')+'New (7 days)</span><span>'+mk('tool','ongoing')+'Ongoing</span><span>'+mk('tool','resolved')+'Resolved</span><span>'+mk('tool','quiet')+'No public update in 90 days</span></div>';
+      '<div class="kg"><span>'+mk('tool','new')+'New (7 days)</span><span>'+mk('tool','ongoing')+'Service not fully back</span><span>'+mk('tool','resolved')+'Restored, or no outage</span><span>'+mk('tool','quiet')+'No public update in 90 days</span></div>';
     L.DomEvent.disableClickPropagation(d); return d;};
   keyCtl.addTo(map);
   cluster.on('clustermouseover',function(ev){
@@ -255,7 +277,7 @@
              : '<p class="st">What happened to the claim: <b>'+esc(STATUS_LABEL[a.status]||a.status||'')+'</b>. '+esc(statusNote(a))+'</p></div>';
     h+=howHTML(e,past);
     h+='<h3>Who said what, in order</h3>'+trailHTML(e,false);
-    h+='<h3>What was disrupted</h3>'+(past?'<p class="pastnote">As described today, including details made public after '+fmtD(ref)+'.</p>':'')+'<p'+(past?' class="greyed"':'')+'><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>';
+    h+='<h3>What was disrupted</h3>'+(past?'<p class="pastnote">As described today, including details made public after '+fmtD(ref)+'.</p>':'')+'<p'+(past?' class="greyed"':'')+'><b>'+esc(e.victim)+'.</b> '+esc(e.disruption)+'</p>'+serviceLine(e);
     if(e.note) h+='<div class="note"><b>Our note.</b> '+esc(e.note)+'</div>';
     if(e.unchecked&&e.unchecked.length) h+='<p class="flag">Unchecked: '+e.unchecked.map(esc).join(' ')+'</p>';
     if(ck&&ck.summary&&!past) h+='<p class="checks">Automatic checks, '+fmt(ck.checked)+': '+esc(ck.summary)+'</p>';

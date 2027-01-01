@@ -33,6 +33,8 @@ RELATIONS = {"first","quotes","paraphrases","translates","republishes","adds_ind
 PTYPES = {"statement","article_body","headline","report","status_page","court_filing"}
 STRENGTH = {"stronger","same","weaker","n/a"}
 AI_ROLES = {"prepare","content","execution","not_stated"}
+IMPACT = {"outage","breach","fraud","unclear"}
+SERVICE = {"down","partly_restored","restored","unknown"}
 DIRECTED = {"person","agent","no_one","not_stated"}
 EVIDENCE = {"provider_records","attack_records","victim_matched","inferred","not_disclosed"}
 STATUS = {"open","corroborated","disputed","narrowed","withdrawn"}
@@ -134,6 +136,14 @@ def check_fields(e):
         if e.get("wave_link") not in {"claimant","same_report","timing"}: r.append("wave entry needs wave_link: claimant, same_report or timing")
         if e.get("wave_link") == "timing" and e.get("level") != "suspected": r.append("a wave entry tied by timing only must carry level: suspected")
     if e.get("ai_role") not in AI_ROLES: r.append("ai_role must be prepare, content, execution or not_stated")
+    if e.get("impact") not in IMPACT: r.append("impact must be outage, breach, fraud or unclear")
+    if e.get("impact") == "outage":
+        if e.get("service_status") not in SERVICE: r.append("outage needs service_status: down, partly_restored, restored or unknown")
+        if not e.get("status_as_of"): r.append("outage needs status_as_of (date of the latest source on service status)")
+        for k in ("down_from", "restored_on", "status_as_of"):
+            if e.get(k) and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", e[k]): r.append(f"{k} must be YYYY-MM-DD")
+        if e.get("restored_on") and e.get("service_status") != "restored": r.append("restored_on set but service_status is not restored")
+        if e.get("down_from") and e.get("restored_on") and e["restored_on"] < e["down_from"]: r.append("restored_on is before down_from")
     if e.get("directed") not in DIRECTED: r.append("directed must be person, agent, no_one or not_stated")
     if e.get("evidence") not in EVIDENCE: r.append("evidence must be provider_records, attack_records, victim_matched, inferred or not_disclosed")
     if any(s not in SECTORS for s in e.get("sectors", [])): r.append("unknown sector")

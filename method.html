@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How this record is kept · AI Fault Map</title>
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body class="doc">
 <header class="top">
@@ -36,6 +36,7 @@
   <li><b>Who was directing it?</b>: people using AI as an aid, people who set an AI agent going to carry out steps on its own, no one, or not stated.</li>
   <li><b>Evidence shown</b>: the AI provider's own records, attack logs or recovered tools, the victim's records matched to AI output, inference from speed or style, or not disclosed.</li>
 </ul>
+<p><b>Outages, breaches and how long services were down.</b> Each entry says what kind of harm it was: an outage (a service was taken offline or disrupted), a data breach with no outage reported, fraud, or a disruption that has not been confirmed. For outages the entry gives the date the service went down, whether it is back, partly back or still down, and the date of the latest report on that. Days offline are counted only up to that latest report, never to today, so a stale report does not make an outage look longer than anyone has shown. When the latest report is more than a week old, the entry says "no public update since". Open outages are rechecked every week.</p>
 <p><b>Why the map does not call any AI "rogue".</b> News reports and official assessments describe some attacks as "rogue" AI. The word puts the intent in the machine. Most of the sources on this map instead describe people using AI tools, or people starting AI agents that then carry out parts of an attack by themselves. The map records only what the sources say about who was directing the attack. Even its one case where no person directed the harm, OpenAI's models breaching Hugging Face, began with people giving those models a test. Many entries read "not stated", because most organizations that link an attack to AI do not say whether a person or an agent was steering it.</p>
 <p>Threat reports from AI companies (such as Google, OpenAI and Anthropic) are used as evidence only when they name a specific attack on the map. They are marked "the AI provider's own records", with a caveat: a provider can see what happened on its own platform, not inside the victim's systems.</p>
 <p>These describe what has been made public, not what investigators may privately know. Most entries read "not stated" and "not disclosed", because most organizations that link an attack to AI have not said what the AI did or how they know. Neither field changes the level.</p>
@@ -51,6 +52,7 @@
 <dl class="terms">
 <dt>Confirmed, reported, suspected</dt><dd>How firmly AI has been linked to the attack: by an official or the victim, by a credible outlet citing investigators or security firms, or only floated.</dd>
 <dt>AI's role</dt><dd>What the AI did in the attack, as far as the sources say: helped prepare it, made what was sent, or ran during the attack. "Not stated" when no source says.</dd>
+<dt>Service</dt><dd>For an outage: whether the service is back, partly back or still down, and for how many days it was offline, counted only up to the latest public report. Breaches and fraud with no outage reported say so.</dd>
 <dt>Who was directing it?</dt><dd>Who was steering the attack, as far as the sources say: people using AI as an aid, people who set an AI agent going to carry out steps on its own, no one (the AI caused harm that no person directed), or not stated. The map does not use "rogue" as its own label.</dd>
 <dt>Tied to the AI claim</dt><dd>For an attack that is part of a wave: whether the person who made the AI claim named it, whether it was named in the same reporting, or whether it is linked only because it happened at the same time. Timing-only entries are marked suspected.</dd>
 <dt>Victim named AI?</dt><dd>Whether the organization that was attacked has itself said AI was involved, or whether the link comes only from others, such as a security firm, a news outlet or an unnamed source. Worked out from the statements on record; it follows the timeline.</dd>
@@ -84,8 +86,8 @@
 <h2>Time</h2>
 <ul>
   <li><b>New</b> (pulsing): first reported in the last 7 days.</li>
-  <li><b>Ongoing</b> (solid): the service is still disrupted, or the story is still developing.</li>
-  <li><b>Resolved</b> (hollow): an outcome was reported, such as a service restored.</li>
+  <li><b>Service not fully back</b> (solid): an outage where the service is still down, partly back, or not known to be back.</li>
+  <li><b>Restored, or no outage</b> (hollow): the service was reported fully back, or the attack was a data breach or fraud with no outage reported.</li>
   <li><b>No public update in 90 days</b> (dashed): a gap in the public record, not an outcome.</li>
 </ul>
 <p>The timeline slider replays what was public by each date: which entries had been reported, and which statements had been made. It does not reconstruct what was happening on the ground.</p>

@@ -224,3 +224,6 @@ a.term{color:inherit;text-decoration:underline dotted;text-underline-offset:2px;
 .how dt{font-weight:600;color:#3f4650}
 .how dd{margin:0}
 .how .pastnote{grid-column:1/-1;margin:0}
+
+.svc{margin-top:.4em}
+.svc .sh2{font-weight:600}
