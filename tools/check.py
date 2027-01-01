@@ -226,6 +226,8 @@ def main():
         if prev and prev.get("hash") == h and prev.get("status") == "pass":
             e["archives"] = prev.get("archives", e.get("archives", {}))
             out.append(e); continue
+        if prev and not e.get("archives"):
+            e["archives"] = dict(prev.get("archives") or {})  # reuse archive copies already made; new URLs still get archived
         reasons, warnings, summary = check_entry(e)
         checks[e["id"]] = {"hash": h, "status": "fail" if reasons else "pass", "reasons": reasons,
                            "warnings": warnings, "summary": summary, "archives": e.get("archives", {}), "checked": TODAY}
