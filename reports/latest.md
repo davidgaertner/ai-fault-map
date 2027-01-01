@@ -47,7 +47,7 @@ None are held now. During the week:
 No new speaker or scope flags. Orlando Health's updates page and WFSB's 22 December story could not be archived, so each shows "no archived copy yet". Last week's flags still stand: Interac, the deepfake CEO case and Barracuda have quotes matched only in archived copies, and the USDA quote names neither the officials nor USDA.
 
 ## National totals
-No new figures added. The Cyber Centre's threat assessment gives the Canadian Anti-Fraud Centre's 2025 totals (40,679 reports, 27,693 victims, $704 million lost). CAFC is on the watch list of candidates but is not yet a tracked series, so these figures have not been added.
+Added on 1 January (Dave approved): the Canadian Anti-Fraud Centre's yearly fraud reports. For 2025 the CAFC's own page gives "over 112,000 fraud reports involving more than $704 million in reported losses". The map labels the figure as all reported fraud in Canada, most of it outside what the map tracks, and notes that the total doesn't say how much involved AI. An earlier version of this report gave 40,679 reports, taken from the Cyber Centre's threat assessment. That figure does not match the CAFC's page and was not used.
 
 ## Tally
 - Affected places: 35 (Canada 3, US 32).
