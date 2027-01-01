@@ -80,7 +80,34 @@ def wayback_latest(url):
         pass
     return None
 
+T0 = time.time()
+ARCHIVE_BUDGET = 35 * 60   # after this, new archive saves wait for the next run (archiving never gates publishing)
+CHECK_BUDGET = 70 * 60     # after this, remaining changed entries wait for the next run, unchecked and unpublished
+
+def elapsed(): return time.time() - T0
+
+def archive_urls(arch, urls, warnings):
+    """Archive what we can within the time budget. Returns (unavailable, pending)."""
+    unavailable, pending = [], []
+    for u in urls:
+        if u in arch: continue
+        if elapsed() > ARCHIVE_BUDGET:
+            pending.append(u); warnings.append(f"not archived yet (time budget); retried next run: {u}"); continue
+        a = wayback_latest(u) or wayback_save(u)
+        if a: arch[u] = a
+        else:
+            unavailable.append(u); warnings.append(f"source unavailable for archiving: {u}")
+        time.sleep(3)
+    return unavailable, pending
+
+_SAVED = {}
 def wayback_save(url):
+    """One save attempt (with retries) per URL per run. Wave entries share sources, so without this an
+    unarchivable shared URL cost several minutes for every entry in the wave."""
+    if url not in _SAVED: _SAVED[url] = _wayback_save(url)
+    return _SAVED[url]
+
+def _wayback_save(url):
     for attempt in range(3):
         a = _save_once(url)
         if a: return a
@@ -202,17 +229,11 @@ def check_entry(e):
         if v and v not in text and not e.get("group"): warnings.append(f"{where}: possible scope mismatch ('{e.get('short') or e.get('victim')}' not named on the page)")
     arch = dict(e.get("archives") or {})
     urls = [s["url"] for s in e.get("sources", [])] + [c[1] for c in cl if c[1]]
-    urls = list(dict.fromkeys(urls)); unavailable = []
-    for u in urls:
-        if u in arch: continue
-        a = wayback_latest(u) or wayback_save(u)
-        if a: arch[u] = a
-        else:
-            unavailable.append(u); warnings.append(f"source unavailable for archiving: {u}")
-        time.sleep(3)
+    urls = list(dict.fromkeys(urls))
+    unavailable, pending = archive_urls(arch, urls, warnings)
     e["archives"] = arch
-    summary = f"quotes matched {matched} of {len(cl)} · sources archived {sum(1 for u in urls if u in arch)} of {len(urls)}" + (f" · {len(unavailable)} source unavailable" if unavailable else "")
-    return reasons, warnings, summary
+    summary = f"quotes matched {matched} of {len(cl)} · sources archived {sum(1 for u in urls if u in arch)} of {len(urls)}" + (f" · {len(unavailable)} source unavailable" if unavailable else "") + (f" · {len(pending)} awaiting archiving" if pending else "")
+    return reasons, warnings, summary, pending
 
 def digest(e):
     x = {k: v for k, v in e.items() if k != "archives"}
@@ -231,18 +252,29 @@ def main():
     live_by = {e["id"]: e for e in live.get("incidents", [])}
     held_prev = load("data/held.json", {"held": []})["held"]
 
-    out, held = [], []
+    out, held, deferred = [], [], []
     for e in staging.get("incidents", []):
         h = digest(e)
         prev = checks.get(e["id"])
         if prev and prev.get("hash") == h and prev.get("status") == "pass":
             e["archives"] = prev.get("archives", e.get("archives", {}))
+            if prev.get("archive_pending") and elapsed() < ARCHIVE_BUDGET:
+                w = []
+                _, pend = archive_urls(e["archives"], prev["archive_pending"], w)
+                prev["archives"] = e["archives"]; prev["archive_pending"] = pend
+                if not pend: prev.pop("archive_pending", None)
             out.append(e); continue
+        if elapsed() > CHECK_BUDGET:
+            # out of time: leave this change for the next run; nothing unchecked is published
+            if e["id"] in live_by: out.append(live_by[e["id"]])
+            print(f"DEFERRED {e['id']}: not checked this run (time budget); " + ("last published version kept" if e["id"] in live_by else "not yet published"))
+            deferred.append(e["id"]); continue
         if prev and not e.get("archives"):
             e["archives"] = dict(prev.get("archives") or {})  # reuse archive copies already made; new URLs still get archived
-        reasons, warnings, summary = check_entry(e)
+        reasons, warnings, summary, pending = check_entry(e)
         checks[e["id"]] = {"hash": h, "status": "fail" if reasons else "pass", "reasons": reasons,
                            "warnings": warnings, "summary": summary, "archives": e.get("archives", {}), "checked": TODAY}
+        if pending: checks[e["id"]]["archive_pending"] = pending
         if not reasons:
             out.append(e); continue
         was_live = e["id"] in live_by
@@ -258,6 +290,7 @@ def main():
     ids = {e["id"] for e in staging.get("incidents", [])}
     for k in list(checks):
         if k not in ids: checks.pop(k)
+    if deferred: print(f"{len(deferred)} changed entries deferred to the next run: {', '.join(deferred)}")
     # keep earlier holds that are still unresolved, replacing any for re-checked ids
     held_ids = {x["id"] for x in held}
     held += [x for x in held_prev if x["id"] in ids and x["id"] not in held_ids and checks.get(x["id"], {}).get("status") == "fail"]
