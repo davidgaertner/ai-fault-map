@@ -2963,7 +2963,7 @@
      "claimant_disclosure": "named",
      "publication": "KSL",
      "pub_type": "headline",
-     "wording": "Utah not among states where unemployment systems were hacked",
+     "wording": "Utah's unemployment system not among 17 states hacked, workforce officials say",
      "lang": "en",
      "relation_to_prior": "disputes",
      "prior": "ui-1",
@@ -3335,7 +3335,7 @@
      "strength_change": "n/a",
      "basis_disclosed": "none disclosed",
      "hedged": false,
-     "url": "https://www.castanet.net/news/BC/639827/Kelowna-based-telecommunications-company-hit-by-AI-driven-cyberattack",
+     "url": "https://www.castanetkamloops.net/edition/news-story-639827-3-.htm",
      "level": "confirmed",
      "by_victim": true,
      "note": "Graded confirmed: Castanet reports that Tops itself describes the attack this way."
@@ -3361,7 +3361,7 @@
      "strength_change": "n/a",
      "basis_disclosed": "none disclosed",
      "hedged": false,
-     "url": "https://castanet.net/news/West-Kelowna/641084/City-of-West-Kelowna-reports-cyber-security-breach",
+     "url": "https://www.castanetkamloops.net/edition/news-story-641084-101-.htm",
      "level": "reported",
      "note": "An outlet's own statement with no source given. The entry is capped at suspected."
     }
