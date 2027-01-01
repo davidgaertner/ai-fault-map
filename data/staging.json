@@ -2230,6 +2230,104 @@
    "service_status": "partly_restored",
    "status_as_of": "2026-12-28",
    "service_note": "Payments resumed by phone; the website was still down on 28 December."
+  },
+  {
+   "id": "ca-tops-2026-11",
+   "title": "Kelowna phone company takes systems offline after AI-driven attack",
+   "victim": "Tops Telecommunications",
+   "short": "Tops",
+   "sector": "Telecom: business phone and IT services",
+   "country": "CA",
+   "region": "BC",
+   "place": "Kelowna, BC",
+   "lat": 49.888,
+   "lng": -119.496,
+   "kind": "tool",
+   "first_reported": "2026-12-03",
+   "last_update": "2026-12-03",
+   "resolved": false,
+   "disruption": "On 29 and 30 November attackers exploited a previously undisclosed flaw in a vendor's phone system software; Tops took affected systems offline, and rebuilt systems were targeted again on 1 December. Tops says it found no evidence that sensitive internal data was taken and was restoring systems in stages.",
+   "sources": [
+    {
+     "outlet": "Castanet",
+     "title": "Kelowna based telecommunications company hit by AI-driven cyberattack",
+     "url": "https://www.castanet.net/news/BC/639827/Kelowna-based-telecommunications-company-hit-by-AI-driven-cyberattack",
+     "date": "2026-12-03",
+     "type": "news"
+    }
+   ],
+   "note": "Tops' account comes through Castanet; no statement on Tops' own site was found. Its vice-president, Brad Fair, described the ARTEX framework in general (\"Its AI agents plan an attack, run the tools and share findings with each other\") but did not say ARTEX was used against Tops.",
+   "unchecked": [
+    "Whether the words \"AI-driven cyberattack\" are Tops' own or Castanet's summary of what Tops said.",
+    "How many customers were affected."
+   ],
+   "sectors": [
+    "telecom"
+   ],
+   "reach": "regional",
+   "attribution_id": "tops-2026-11",
+   "ai_role": "not_stated",
+   "directed": "not_stated",
+   "directed_note": "Tops calls the attack \"AI-driven\" without saying whether people or an agent were steering it.",
+   "evidence": "not_disclosed",
+   "impact": "outage",
+   "down_from": "2026-11-29",
+   "service_status": "partly_restored",
+   "status_as_of": "2026-12-03",
+   "service_note": "Systems were being brought back in stages on 3 December."
+  },
+  {
+   "id": "ca-westkelowna-2026-12",
+   "title": "West Kelowna takes online services offline after breach",
+   "victim": "City of West Kelowna",
+   "short": "West Kelowna",
+   "sector": "Government: municipal",
+   "country": "CA",
+   "region": "BC",
+   "place": "West Kelowna, BC",
+   "lat": 49.8625,
+   "lng": -119.5833,
+   "kind": "tool",
+   "first_reported": "2026-12-14",
+   "last_update": "2026-12-24",
+   "resolved": false,
+   "disruption": "After a breach found in mid-December the city shut down affected servers and took its mapping tool, development application tracking and online property tax and utility accounts offline, warning of \"potential for future data exfiltration\". Water, utilities, fire and police were not affected; the bulk water station had to be staffed by hand. The city said online services would stay offline until January.",
+   "sources": [
+    {
+     "outlet": "Castanet",
+     "title": "City of West Kelowna reports cyber security breach",
+     "url": "https://castanet.net/news/West-Kelowna/641084/City-of-West-Kelowna-reports-cyber-security-breach",
+     "date": "2026-12-14",
+     "type": "news"
+    },
+    {
+     "outlet": "Castanet",
+     "title": "Some West Kelowna systems remain offline due to cyberattack",
+     "url": "https://castanet.net/news/West-Kelowna/642182/Some-West-Kelowna-systems-remain-offline-due-to-cyberattack",
+     "date": "2026-12-24",
+     "type": "news"
+    }
+   ],
+   "note": "The AI link is a single unattributed line in Castanet's first report. The city's notice does not mention AI, and Castanet's follow-up on 24 December did not repeat the claim.",
+   "unchecked": [
+    "The basis for Castanet's statement that AI tools gained access."
+   ],
+   "sectors": [
+    "government"
+   ],
+   "reach": "local",
+   "attribution_id": "westkelowna-2026-12",
+   "level": "suspected",
+   "level_note": "Castanet's first story says AI tools gained access but gives no source; the city has not mentioned AI, and the follow-up story did not repeat it.",
+   "ai_role": "not_stated",
+   "directed": "not_stated",
+   "evidence": "not_disclosed",
+   "impact": "outage",
+   "down_from": "2026-12-14",
+   "down_from_approx": true,
+   "service_status": "down",
+   "status_as_of": "2026-12-24",
+   "service_note": "Online services were to stay offline until January."
   }
  ],
  "excluded": [
@@ -3215,6 +3313,57 @@
      "url": "https://magica.com/news/ai-assisted-hackers-cameron-regional-hospital-patient-records",
      "level": "reported",
      "note": "Graded reported: a credible outlet; part of its basis is the attackers' own claim. Becker's blocks automated checks, so the quote is checked against Magica's summary."
+    }
+   ]
+  },
+  "tops-2026-11": {
+   "status": "open",
+   "status_note": "The company's own account, given to a local outlet; no basis given.",
+   "statements": [
+    {
+     "statement_id": "tops-1",
+     "date": "2026-12-03",
+     "claimant": "Tops Telecommunications, as reported by Castanet",
+     "claimant_role": "affected_org",
+     "claimant_disclosure": "named",
+     "publication": "Castanet",
+     "pub_type": "headline",
+     "wording": "AI-driven cyberattack",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://www.castanet.net/news/BC/639827/Kelowna-based-telecommunications-company-hit-by-AI-driven-cyberattack",
+     "level": "confirmed",
+     "by_victim": true,
+     "note": "Graded confirmed: Castanet reports that Tops itself describes the attack this way."
+    }
+   ]
+  },
+  "westkelowna-2026-12": {
+   "status": "open",
+   "status_note": "One outlet's unattributed line; the city has not named AI.",
+   "statements": [
+    {
+     "statement_id": "wk-1",
+     "date": "2026-12-14",
+     "claimant": "Castanet",
+     "claimant_role": "news_outlet",
+     "claimant_disclosure": "unattributed",
+     "publication": "Castanet",
+     "pub_type": "article_body",
+     "wording": "a cybersecurity breach saw AI tools gain access",
+     "lang": "en",
+     "relation_to_prior": "first",
+     "prior": null,
+     "strength_change": "n/a",
+     "basis_disclosed": "none disclosed",
+     "hedged": false,
+     "url": "https://castanet.net/news/West-Kelowna/641084/City-of-West-Kelowna-reports-cyber-security-breach",
+     "level": "reported",
+     "note": "An outlet's own statement with no source given. The entry is capped at suspected."
     }
    ]
   }
