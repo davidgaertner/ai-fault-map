@@ -9,10 +9,59 @@
    "definition": "The Cyber Centre's glossary defines a cyber incident as \"any unauthorized attempt, whether successful or not, to gain access to, modify, destroy\" (or delete, or make unavailable) a computer network or system resource. The count covers incidents it detected and notified (2,282 in 2025-26) and incidents reported to it (934). It is not broken down by AI and is not published incident by incident.",
    "ai_specific": false,
    "cadence": "Yearly, in CSE's annual report (usually June), for the year April to March",
-   "watch": ["https://www.cse-cst.gc.ca/en/accountability/transparency/reports", "https://www.cyber.gc.ca/en/news-events"],
+   "watch": [
+    "https://www.cse-cst.gc.ca/en/accountability/transparency/reports",
+    "https://www.cyber.gc.ca/en/news-events"
+   ],
    "history": [
-    {"period": "2025-26", "period_label": "1 Apr 2025 to 31 Mar 2026", "value": 3216, "figure": "3,216", "detail": "1,528 Government of Canada, 1,688 other Canadian entities", "source": "CSE Annual Report 2025-2026, Highlights", "url": "https://www.cse-cst.gc.ca/en/accountability/transparency/reports/communications-security-establishment-canada-annual-report-2025-2026", "published": "2026-06", "added": "2026-12-11"},
-    {"period": "2024-25", "period_label": "1 Apr 2024 to 31 Mar 2025", "value": 2561, "figure": "2,561", "detail": "1,155 Government of Canada, 1,406 Canadian critical infrastructure (the 2025-26 report counts \"Canadian entities\", a possibly wider group)", "source": "CSE Annual Report 2024-2025", "url": "https://www.cse-cst.gc.ca/en/accountability/transparency/reports/communications-security-establishment-canada-annual-report-2024-2025", "published": "2025-06", "added": "2026-12-12"}
+    {
+     "period": "2025-26",
+     "period_label": "1 Apr 2025 to 31 Mar 2026",
+     "value": 3216,
+     "figure": "3,216",
+     "detail": "1,528 Government of Canada, 1,688 other Canadian entities",
+     "source": "CSE Annual Report 2025-2026, Highlights",
+     "url": "https://www.cse-cst.gc.ca/en/accountability/transparency/reports/communications-security-establishment-canada-annual-report-2025-2026",
+     "published": "2026-06",
+     "added": "2026-12-11"
+    },
+    {
+     "period": "2024-25",
+     "period_label": "1 Apr 2024 to 31 Mar 2025",
+     "value": 2561,
+     "figure": "2,561",
+     "detail": "1,155 Government of Canada, 1,406 Canadian critical infrastructure (the 2025-26 report counts \"Canadian entities\", a possibly wider group)",
+     "source": "CSE Annual Report 2024-2025",
+     "url": "https://www.cse-cst.gc.ca/en/accountability/transparency/reports/communications-security-establishment-canada-annual-report-2024-2025",
+     "published": "2025-06",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "ca-cafc-fraud-reports",
+   "country": "CA",
+   "publisher": "Canadian Anti-Fraud Centre",
+   "measure": "fraud reports received",
+   "label": "All reported fraud in Canada, most of it outside what this map tracks. The total doesn't say how much involved AI.",
+   "definition": "Reports of fraud of all kinds made to the Canadian Anti-Fraud Centre by individuals and businesses, most of them fraud against individuals, which this map leaves out. The CAFC says \"only 5% to 10% of frauds are reported.\" It publishes no count of frauds involving AI.",
+   "ai_specific": false,
+   "cadence": "Yearly, usually in February or March, for the calendar year",
+   "watch": [
+    "https://antifraudcentre-centreantifraude.ca/"
+   ],
+   "history": [
+    {
+     "period": "2025",
+     "period_label": "calendar 2025",
+     "value": 112000,
+     "figure": "over 112,000",
+     "detail": "more than $704 million in reported losses",
+     "source": "CAFC, Top 10 frauds in 2025",
+     "url": "https://antifraudcentre-centreantifraude.ca/features-vedette/2026/02/top-fraud-2025-fraudes-plus-courantes-eng.htm",
+     "published": "2026-02",
+     "added": "2027-01-01"
+    }
    ]
   },
   {
@@ -23,10 +72,32 @@
    "definition": "Complaints filed with IC3 by individuals (sometimes on behalf of a business) about internet-enabled crime of all kinds, mostly fraud. Published as yearly totals by crime type, state and age group, not complaint by complaint.",
    "ai_specific": false,
    "cadence": "Yearly, in the Internet Crime Report (usually April), for the calendar year",
-   "watch": ["https://www.ic3.gov/AnnualReport"],
+   "watch": [
+    "https://www.ic3.gov/AnnualReport"
+   ],
    "history": [
-    {"period": "2025", "period_label": "calendar 2025", "value": 1008597, "figure": "1,008,597", "detail": "$20.877 billion in reported losses", "source": "IC3 2025 Internet Crime Report, p. 6", "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf", "published": "2026-04", "added": "2026-12-11"},
-    {"period": "2024", "period_label": "calendar 2024", "value": 859532, "figure": "859,532", "detail": "$16.6 billion in reported losses", "source": "IC3 2024 Internet Crime Report, p. 4", "url": "https://ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf", "published": "2025-04", "added": "2026-12-12"}
+    {
+     "period": "2025",
+     "period_label": "calendar 2025",
+     "value": 1008597,
+     "figure": "1,008,597",
+     "detail": "$20.877 billion in reported losses",
+     "source": "IC3 2025 Internet Crime Report, p. 6",
+     "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+     "published": "2026-04",
+     "added": "2026-12-11"
+    },
+    {
+     "period": "2024",
+     "period_label": "calendar 2024",
+     "value": 859532,
+     "figure": "859,532",
+     "detail": "$16.6 billion in reported losses",
+     "source": "IC3 2024 Internet Crime Report, p. 4",
+     "url": "https://ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf",
+     "published": "2025-04",
+     "added": "2026-12-12"
+    }
    ]
   },
   {
@@ -37,16 +108,39 @@
    "definition": "IC3's definition: \"Information reported contains a reference to artificial intelligence (AI)\" (2025 report, p. 61). Analysts apply the tag when a complaint mentions AI; it does not establish that AI was used. Largest groups: investment fraud (4,356), extortion (1,764), personal data breach (1,204), phishing/spoofing (803). The report gives no split between individuals and businesses, and says many victims \"do not realize the extent AI may be involved\" (p. 40). First published for 2025.",
    "ai_specific": true,
    "cadence": "Yearly, in the Internet Crime Report",
-   "watch": ["https://www.ic3.gov/AnnualReport"],
+   "watch": [
+    "https://www.ic3.gov/AnnualReport"
+   ],
    "history": [
-    {"period": "2025", "period_label": "calendar 2025", "value": 22364, "figure": "22,364", "detail": "more than $893 million in reported losses", "source": "IC3 2025 Internet Crime Report, pp. 7, 39", "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf", "published": "2026-04", "added": "2026-12-11"}
+    {
+     "period": "2025",
+     "period_label": "calendar 2025",
+     "value": 22364,
+     "figure": "22,364",
+     "detail": "more than $893 million in reported losses",
+     "source": "IC3 2025 Internet Crime Report, pp. 7, 39",
+     "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+     "published": "2026-04",
+     "added": "2026-12-11"
+    }
    ]
   }
  ],
  "watch_candidates": [
-  {"name": "Canadian Anti-Fraud Centre yearly fraud reports", "url": "https://antifraudcentre-centreantifraude.ca/", "why": "Canadian fraud reports and losses; add if it publishes an AI-specific count."},
-  {"name": "CISA incident and advisory reporting", "url": "https://www.cisa.gov/", "why": "US federal cyber reporting; add if it publishes yearly incident totals or AI-specific counts."},
-  {"name": "Office of the Privacy Commissioner of Canada breach reports", "url": "https://www.priv.gc.ca/", "why": "Federal breach report counts; add if published with an AI-specific figure."},
-  {"name": "Commission d'accès à l'information du Québec", "url": "https://www.cai.gouv.qc.ca/", "why": "Quebec privacy incident reports; add if counts are published."}
+  {
+   "name": "CISA incident and advisory reporting",
+   "url": "https://www.cisa.gov/",
+   "why": "US federal cyber reporting; add if it publishes yearly incident totals or AI-specific counts."
+  },
+  {
+   "name": "Office of the Privacy Commissioner of Canada breach reports",
+   "url": "https://www.priv.gc.ca/",
+   "why": "Federal breach report counts; add if published with an AI-specific figure."
+  },
+  {
+   "name": "Commission d'accès à l'information du Québec",
+   "url": "https://www.cai.gouv.qc.ca/",
+   "why": "Quebec privacy incident reports; add if counts are published."
+  }
  ]
 }

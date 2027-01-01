@@ -335,7 +335,7 @@
     box.innerHTML='<p class="sh">For scale: published national totals</p>'+ser.map(function(x){
       var h=x.history, cur=h[0], prev=h[1];
       var trend=prev?' <span class="per">(was '+esc(prev.figure)+' in '+esc(prev.period)+')</span>':'';
-      return '<p><b>'+esc(cur.figure)+'</b> '+esc(x.measure)+(x.ai_specific?'':'')+trend+'<br><span class="per">'+esc(cur.period_label)+' · <a href="'+esc(cur.url)+'" target="_blank" rel="noopener">'+esc(x.publisher)+'</a></span></p>';
+      return '<p><b>'+esc(cur.figure)+'</b> '+esc(x.measure)+(x.ai_specific?'':'')+trend+(x.label?'<br><span class="per">'+esc(x.label)+'</span>':'')+'<br><span class="per">'+esc(cur.period_label)+' · <a href="'+esc(cur.url)+'" target="_blank" rel="noopener">'+esc(x.publisher)+'</a></span></p>';
     }).join('')+'<p class="cav">These totals cover different periods, definitions and kinds of events from the attacks on this map, so no AI share is worked out from them. <a href="#" id="scale-more">What each one counts</a></p>';
     var m=document.getElementById('scale-more'); if(m) m.onclick=function(ev){ev.preventDefault(); var d=document.getElementById('baseline').closest('details'); d.open=true; d.scrollIntoView({block:'start'});};
   }
