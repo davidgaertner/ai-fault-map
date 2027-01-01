@@ -68,18 +68,25 @@
 <description>Jackson, MS. The department took its network down on 13 December after identifying a "coordinated cyberattack"; no data breach had been found and no reopening date was set as of 15 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
+<title>Maine unemployment website offline; payments by phone</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#us-ui-me-2026-12</link>
+<guid isPermaLink="false">us-ui-me-2026-12</guid>
+<pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+<description>Augusta, ME. The department took ReEmployME offline on 14 December after a surge in suspicious activity. Claims could be filed only by phone; on 24 December staff manually reviewed claims and paid about 32% of those filed by phone from 14 to 23 December. Payments resumed by 28 December, but the website stayed down until the department is confident it is secure. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+</item>
+<item>
 <title>Kansas unemployment system knocked offline</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ks-2026-12</link>
 <guid isPermaLink="false">us-ui-ks-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Topeka, KS. Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. As of 11 December Kansas said it could not process new claims until its IT issues were fixed. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Topeka, KS. Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. As of 11 December Kansas said it could not process new claims until its IT issues were fixed. The system went offline on 8 December. Payments resumed on 21 December and phone filing for new claims on 28 December; the website stayed down with no timeline. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Maryland unemployment system knocked offline</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-md-2026-12</link>
 <guid isPermaLink="false">us-ui-md-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Baltimore, MD. BEACON unemployment system offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal, taken offline on 9 December, was still down on 14 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Baltimore, MD. BEACON unemployment system offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. On 11 December Governor Wes Moore declared a state of emergency over the attacks, mobilizing Maryland National Guard cyber members; the portal, taken offline on 9 December, was still down on 14 December. BEACON has been offline since 8 December. From 18 December approved claimants could certify weekly by an online form, phone or in person; new claims could not be filed. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Missouri unemployment system knocked offline</title>
@@ -93,7 +100,7 @@
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-nj-2026-12</link>
 <guid isPermaLink="false">us-ui-nj-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Trenton, NJ. Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Service was reported restored by 15 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Trenton, NJ. Unemployment portal offline; breach exposed information on 112 people (no bank account data, per the state). Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Service was reported restored by 15 December. The state took its benefits systems offline on the evening of 2 December and restored the unemployment platform in stages, fully on 17 December. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Pennsylvania unemployment system knocked offline</title>
@@ -110,11 +117,11 @@
 <description>Pierre, SD. Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
-<title>Utah unemployment system knocked offline</title>
+<title>Utah listed among hit unemployment systems; state says it was not hacked</title>
 <link>https://davidgaertner.github.io/ai-fault-map/#us-ui-ut-2026-12</link>
 <guid isPermaLink="false">us-ui-ut-2026-12</guid>
 <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<description>Salt Lake City, UT. Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
+<description>Salt Lake City, UT. CNN listed Utah among the unemployment sites affected by the wave, and Utah cited a "system issue" delaying payments. Utah's Department of Workforce Services told KSL on 10 December that "The nationwide outages will not stop Utah payments"; KSL reports Utah's system was not among those hacked. No source has shown that Utah's system was taken offline. First AI claim: Private-sector cybersecurity source briefed on some cases — "There was AI tool involvement in some, if not all, of the cyberattacks."</description>
 </item>
 <item>
 <title>Wisconsin unemployment system knocked offline</title>
@@ -150,6 +157,13 @@
 <guid isPermaLink="false">us-doordash-2026-11</guid>
 <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
 <description>San Francisco, CA (headquarters). In November, attackers reached users' contact information (names, email addresses, phone numbers, delivery addresses and drop-off locations), plus delivery counts and referral bonus details for some Dashers. DoorDash says passwords, full bank account and payment card details were not accessed. No service outage was reported. First AI claim: DoorDash — "In November, we discovered that unauthorized actors used AI tools to gain access to information about our users."</description>
+</item>
+<item>
+<title>Kelowna phone company takes systems offline after AI-driven attack</title>
+<link>https://davidgaertner.github.io/ai-fault-map/#ca-tops-2026-11</link>
+<guid isPermaLink="false">ca-tops-2026-11</guid>
+<pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+<description>Kelowna, BC. On 29 and 30 November attackers exploited a previously undisclosed flaw in a vendor's phone system software; Tops took affected systems offline, and rebuilt systems were targeted again on 1 December. Tops says it found no evidence that sensitive internal data was taken and was restoring systems in stages. First AI claim: Tops Telecommunications, as reported by Castanet — "AI-driven cyberattack"</description>
 </item>
 <item>
 <title>Federal government networks breached; services may go offline</title>
