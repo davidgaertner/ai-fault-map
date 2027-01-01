@@ -463,7 +463,7 @@
   {
    "id": "us-ui-ut-2026-12",
    "group": "us-unemployment-2026-12",
-   "title": "Utah unemployment system knocked offline",
+   "title": "Utah listed among hit unemployment systems; state says it was not hacked",
    "victim": "Utah unemployment insurance agency",
    "sector": "Government: social services",
    "country": "US",
@@ -475,7 +475,7 @@
    "first_reported": "2026-12-10",
    "last_update": "2026-12-11",
    "resolved": false,
-   "disruption": "Unemployment benefits portal taken offline. Across the wave, attackers changed claimants' email and banking details and filed claims in the names of dead people. Utah's Department of Workforce Services told KSL on 10 December that \"The nationwide outages will not stop Utah payments\"; KSL reports Utah's system was not among those hacked.",
+   "disruption": "CNN listed Utah among the unemployment sites affected by the wave, and Utah cited a \"system issue\" delaying payments. Utah's Department of Workforce Services told KSL on 10 December that \"The nationwide outages will not stop Utah payments\"; KSL reports Utah's system was not among those hacked. No source has shown that Utah's system was taken offline.",
    "sources": [
     {
      "outlet": "CNN (via KOAA)",
