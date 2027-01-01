@@ -87,3 +87,9 @@ Look for new or updated incidents since the last `updated` date in `data/events.
   - National totals: any new figure added to data/baseline.json this week (or "No new national totals").
   - Tally: affected places, distinct AI attributions, public statements; who first made each claim; Canada vs US.
 - Post the same report in the project thread.
+
+## Attacks with no public statement about AI (data/silent.json)
+- A separate, off-by-default grey layer on the map: Canadian attacks since 12 May 2026 where no one has publicly linked AI. Dave approved it on 1 Jan 2027. It comes from a one-time sweep, and the daily run does not add to it unless Dave asks.
+- Never count these anywhere, and keep them out of staging.json, events.json, the CSV and the feed.
+- Leave out attacks known only from a ransomware gang's leak-site claim, and never name those organizations in the repo.
+- Each daily run, if a new statement links a silent.json attack to AI, remove it from silent.json and add it to staging.json as a normal entry, under the usual rules.

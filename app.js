@@ -141,7 +141,7 @@
   var keyCtl=L.control({position:'bottomright'});
   keyCtl.onAdd=function(){var d=L.DomUtil.create('details','mapkey');d.open=!window.matchMedia('(max-width:820px)').matches;
     d.innerHTML='<summary>Key</summary><div class="kg"><span>'+mk('tool c-confirmed','ongoing')+'Confirmed</span><span>'+mk('tool c-reported','ongoing')+'Reported</span><span>'+mk('tool c-suspected','ongoing')+'Suspected</span></div><div class="kg"><span>'+mk('tool','ongoing')+'AI as the tool</span><span>'+mk('actor','ongoing')+'AI as the actor</span><span>'+mk('target','ongoing')+'AI as the target</span><span>'+mk('unspecified','ongoing')+'AI named, role not explained</span></div>'+
-      '<div class="kg"><span>'+mk('tool','new')+'New (7 days)</span><span>'+mk('tool','ongoing')+'Service not fully back</span><span>'+mk('tool','resolved')+'Restored, or no outage</span><span>'+mk('tool','quiet')+'No public update in 90 days</span></div>';
+      '<div class="kg"><span>'+mk('tool','new')+'New (7 days)</span><span>'+mk('tool','ongoing')+'Service not fully back</span><span>'+mk('tool','resolved')+'Restored, or no outage</span><span>'+mk('tool','quiet')+'No public update in 90 days</span></div><div class="kg"><span><span class="fm mini silent"><i></i></span>No public statement about AI (grey layer, optional)</span></div>';
     L.DomEvent.disableClickPropagation(d); return d;};
   keyCtl.addTo(map);
   cluster.on('clustermouseover',function(ev){
@@ -173,6 +173,42 @@
         .setLatLng(NAT_CENTER[cc]).setContent((cc==='CA'?'Canada':'United States')+'<br><b>'+n+' nationwide '+(n===1?'entry':'entries')+'</b>').addTo(map);
     });
   }
+  // Attacks with no public statement about AI: a separate, off-by-default layer (Canada only). Never counted.
+  var SILENT=null, silentOn=false, silentLayer=L.layerGroup().addTo(map);
+  var HARM_LABEL={outage:'Service disrupted',breach:'Data breach, no outage reported'};
+  function silentCard(x){
+    return '<div class="silentcard"><b>'+esc(x.org)+'</b><br><span class="per">'+esc(x.place)+' · made public '+(x.date_approx?'around ':'')+fmtD(day(x.date))+' · '+HARM_LABEL[x.harm]+'</span>'+
+      '<p>'+esc(x.what)+'</p><p><b>No public statement about AI.</b> '+esc(x.ai)+'</p>'+
+      '<p class="per">Source: '+x.sources.map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>';}).join('; ')+'. Checked '+fmtD(day(SILENT.checked))+'. Not counted anywhere on this map. If anyone links this attack to AI, it moves into the main record.</p></div>';
+  }
+  function renderSilent(){
+    silentLayer.clearLayers();
+    var note=document.getElementById('silentnote');
+    if(!silentOn||!SILENT){ note.hidden=true; return; }
+    var upto=ref==null?today():ref;
+    var xs=SILENT.entries.filter(function(x){return day(x.date)<=upto;});
+    var nat=xs.filter(function(x){return x.reach==='national';});
+    if(view!=='US') xs.forEach(function(x){
+      if(x.reach==='national') return;
+      var m=L.marker([x.lat,x.lng],{icon:L.divIcon({className:'',iconSize:[14,14],iconAnchor:[7,7],html:'<div class="fm silent"><i></i></div>'}),title:x.org+' (no public statement about AI)',keyboard:true,zIndexOffset:-500});
+      m.bindTooltip('<b>'+esc(x.org)+'</b><br>No public statement about AI',{className:'ft',direction:'top',offset:[0,-6]});
+      m.bindPopup(silentCard(x),{maxWidth:300});
+      silentLayer.addLayer(m);
+    });
+    var h='<b>Grey markers: Canadian attacks with no public statement about AI.</b> '+(view==='US'?'This layer covers Canada only, so none appear in the US view. That does not mean the US has none. ':'Canada only: the US has not been swept, so it shows none. ')+
+      'They come from a one-time search on '+fmtD(day(SILENT.checked))+' and are not counted anywhere on this map. Coverage was thin for Québec municipalities, the territories, Atlantic Canada, Indigenous organizations and smaller businesses, so a blank area does not mean no attacks.';
+    if(view!=='US' && nat.length) h+=' <span class="natsilent">Nationwide, not pinned: '+nat.map(function(x){return '<button type="button" class="linkbtn" data-sid="'+esc(x.id)+'">'+esc(x.org.split(' (')[0])+'</button>';}).join(', ')+'.</span>';
+    note.innerHTML=h; note.hidden=false;
+    note.querySelectorAll('[data-sid]').forEach(function(b){b.onclick=function(){
+      var x=SILENT.entries.filter(function(y){return y.id===b.getAttribute('data-sid');})[0];
+      L.popup({maxWidth:300}).setLatLng(map.getCenter()).setContent(silentCard(x)).openOn(map);
+    };});
+  }
+  var silentBox=document.getElementById('silent');
+  if(silentBox){ silentBox.checked=false; silentBox.addEventListener('change',function(){silentOn=silentBox.checked; if(silentOn&&!SILENT){
+    fetch('data/silent.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){SILENT=d;renderSilent();}).catch(function(){});
+  } else renderSilent();}); }
+
   function icon(e){ return L.divIcon({className:'',iconSize:[18,18],iconAnchor:[9,9],html:'<div class="fm '+e.kind+' s-'+e._state+' c-'+(e._level||'none')+'"><i></i></div>'}); }
 
   function shown(){
@@ -218,6 +254,7 @@
     t.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){open(byId(b.getAttribute('data-id')));};});
     renderList(list);
     counts(list);
+    renderSilent();
   }
 
   function renderList(list){

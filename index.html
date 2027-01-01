@@ -8,7 +8,7 @@
 <link rel="alternate" type="application/rss+xml" title="AI Fault Map: new entries" href="feed.xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="style.css?v=21">
+<link rel="stylesheet" href="style.css?v=22">
 </head>
 <body>
 <a class="skip" href="#list">Skip to the attacks</a>
@@ -18,7 +18,8 @@
     <p class="sub">A map of AI-linked attacks on public services and businesses in Canada and the United States. Each entry shows who said AI was involved, in their own words, and how that claim held up.</p>
   </div>
   <nav><a href="method.html">How this record is kept</a>
-    <label class="sel">Sector <select id="sector"></select></label> <label class="sel">AI link <select id="levelf"></select></label></nav>
+    <label class="sel">Sector <select id="sector"></select></label> <label class="sel">AI link <select id="levelf"></select></label>
+    <label class="sel chk"><input type="checkbox" id="silent"> Show Canadian attacks with no public statement about AI</label></nav>
   <div class="switch" role="group" aria-label="Country">
     <button type="button" data-view="CA" class="on" aria-pressed="true">Canada</button>
     <button type="button" data-view="US" aria-pressed="false">United States</button>
@@ -69,6 +70,7 @@
           <li><span class="k state ongoing"></span><span><b>Service not fully back</b>: still down, partly back, or not known to be back.</span></li>
           <li><span class="k state resolved"></span><span><b>Restored, or no outage</b>: service reported back, or a breach or fraud with no outage.</span></li>
           <li><span class="k state quiet"></span><span><b>No public update in 90 days</b>: a gap in the record, not an outcome.</span></li>
+          <li><span class="k silentk"></span><span><b>Small grey circle</b> (off unless you tick the box at the top): a Canadian attack with no public statement about AI. These are not counted anywhere.</span></li>
         </ul>
         <p class="method">Colour shows how firmly AI has been linked to the attack; shape shows what kind of AI involvement; fill shows whether a service is still down. Every entry also quotes who made the link, in their own words.</p>
       </details>
@@ -78,7 +80,7 @@
       <p class="method" id="excluded-wrap"></p>
 
       <h3>Open data</h3>
-      <p class="dl"><a href="data/ai-fault-map.csv" download>Spreadsheet (CSV)</a> <a href="data/events.json" download>Data for developers (JSON)</a> <a href="feed.xml">RSS, for feed readers</a></p>
+      <p class="dl"><a href="data/ai-fault-map.csv" download>Spreadsheet (CSV)</a> <a href="data/events.json" download>Data for developers (JSON)</a> <a href="feed.xml">RSS, for feed readers</a> <a href="data/silent.json" download>Attacks with no public statement about AI (JSON)</a></p>
       <p class="method">The full record, with sources, statements and archive links. Free to reuse with credit to AI Fault Map. The CSV opens in Excel or Google Sheets. The JSON file is the full record as the site reads it. The RSS feed lets a feed reader such as Feedly tell you when an entry is added.</p>
     </section>
   </aside>
@@ -87,6 +89,7 @@
     <div id="map" aria-label="Map of affected places"></div>
     <div id="tray" class="tray" hidden></div>
     <p id="mapnote" class="mapnote" role="status" hidden></p>
+    <p id="silentnote" class="mapnote silentnote" role="status" hidden></p>
     <div class="timeline">
       <button id="play" type="button">Play</button>
       <input id="slider" type="range" min="0" step="1" aria-label="Show what was public by this date">
@@ -97,6 +100,6 @@
 
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=35"></script>
+<script src="app.js?v=36"></script>
 </body>
 </html>
