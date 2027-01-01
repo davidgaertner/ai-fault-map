@@ -32,6 +32,7 @@
     court_filing:'The words come from a court filing.',
     basis:'What the speaker said about how they know AI was involved. "Not said" means they gave no evidence.',
     ai_role:'What the AI did in the attack, as far as the sources say: helped prepare it, made what was sent (phishing, fake voices or video), or ran during the attack. "Not stated" when no source says.',
+    directed:'Who was steering the attack, as far as the sources say: people using AI as an aid, people who set an AI agent going to carry out steps on its own, no one (the AI caused harm no person directed), or not stated.',
     evidence:'What kind of evidence has been shown for the AI link: the AI provider\'s own records, logs or tools recovered from the attack, the victim\'s records matched to AI output, or inference from speed or style. "Not disclosed" when none has been shown.',
     wave_link:'How this attack is tied to the wave\'s AI claim: named by the person who made the claim, named in the same reporting, or linked only because it happened at the same time. Timing-only entries are marked suspected.',
     victim:'Whether the organization that was attacked has itself said AI was involved. For a government body, its own statements count.',
@@ -41,6 +42,7 @@
   var REL_LABEL = {first:'First public claim',quotes:'Quotes',paraphrases:'Paraphrases',translates:'Translates',republishes:'Republishes',adds_independent_evidence:'Adds independent evidence',revises:'Revises',disputes:'Disputes',withdraws:'Withdraws',unclear:'Relation unclear'};
   var PTYPE_LABEL = {statement:'statement',article_body:'article body',headline:'headline',report:'report',status_page:'status page',court_filing:'court filing'};
   var AIROLE_LABEL = {prepare:'Used to prepare the attack',content:'Used to make what was sent',execution:'Used while the attack ran',not_stated:'Not stated'};
+  var DIR_LABEL = {person:'People, using AI as an aid',agent:'People set an AI agent going',no_one:'No one directed the harm',not_stated:'Not stated'};
   var EVID_LABEL = {provider_records:'The AI provider\'s own records',attack_records:'Attack logs or recovered tools',victim_matched:'Victim\'s records matched to AI output',inferred:'Inferred from speed or style',not_disclosed:'Not disclosed'};
   function byVictim(e,s){ return s.by_victim!=null ? !!s.by_victim : (s.claimant_role==='affected_org' || (s.claimant_role==='government' && (e.sectors||[]).indexOf('government')>=0)); }
   function victimLine(e){
@@ -56,6 +58,7 @@
     if(!e.ai_role&&!e.evidence) return '';
     return '<dl class="how">'+(past?'<p class="pastnote">As known today.</p>':'')+victimLine(e)+(isWave?'':waveLine(e))+
       '<dt>'+term('AI\'s role','ai_role')+'</dt><dd><b>'+esc(AIROLE_LABEL[e.ai_role]||'Not stated')+'.</b>'+(e.role_note?' '+esc(e.role_note):'')+'</dd>'+
+      (e.directed?'<dt>'+term('Who was directing it?','directed')+'</dt><dd><b>'+esc(DIR_LABEL[e.directed]||'Not stated')+'.</b>'+(e.directed_note?' '+esc(e.directed_note):'')+'</dd>':'')+
       '<dt>'+term('Evidence shown','evidence')+'</dt><dd><b>'+esc(EVID_LABEL[e.evidence]||'Not disclosed')+'.</b>'+(e.evidence_note?' '+esc(e.evidence_note):'')+(e.evidence==='provider_records'?' <span class="cav">An AI provider can see what happened on its own platform, not inside the victim\'s systems.</span>':'')+'</dd></dl>';
   }
   var STATUS_LABEL = {open:'No independent evidence published',corroborated:'Independently corroborated',disputed:'Disputed',narrowed:'Narrowed',withdrawn:'Withdrawn'};

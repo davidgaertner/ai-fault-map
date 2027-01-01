@@ -65,7 +65,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN among the unemployment sites that went offline in apparent cyberattacks; no state statement on AI."
+   "wave_link_note": "Listed by CNN among the unemployment sites that went offline in apparent cyberattacks; no state statement on AI.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-md-2026-12",
@@ -144,7 +146,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "claimant",
-   "wave_link_note": "Maryland's own governor named AI for Maryland's system when declaring a state of emergency."
+   "wave_link_note": "Maryland's own governor named AI for Maryland's system when declaring a state of emergency.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-mo-2026-12",
@@ -209,7 +213,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN; Missouri's CIO said the state is \"experiencing the same attacks that are being experienced by other states\" (StateScoop)."
+   "wave_link_note": "Listed by CNN; Missouri's CIO said the state is \"experiencing the same attacks that are being experienced by other states\" (StateScoop).",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-nj-2026-12",
@@ -274,7 +280,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN; New Jersey confirmed unusual activity on its single sign-on servers, without naming AI."
+   "wave_link_note": "Listed by CNN; New Jersey confirmed unusual activity on its single sign-on servers, without naming AI.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-pa-2026-12",
@@ -332,7 +340,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN among the sites that went offline; no state statement on the cause."
+   "wave_link_note": "Listed by CNN among the sites that went offline; no state statement on the cause.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-sd-2026-12",
@@ -390,7 +400,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN; its site was briefly inaccessible. No state statement on the cause."
+   "wave_link_note": "Listed by CNN; its site was briefly inaccessible. No state statement on the cause.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-ut-2026-12",
@@ -448,7 +460,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN; Utah cited a \"system issue\" delaying payments."
+   "wave_link_note": "Listed by CNN; Utah cited a \"system issue\" delaying payments.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-wi-2026-12",
@@ -513,7 +527,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN; Wisconsin took its portal offline as a precaution after attacks elsewhere. No attack on its own system has been confirmed."
+   "wave_link_note": "Listed by CNN; Wisconsin took its portal offline as a precaution after attacks elsewhere. No attack on its own system has been confirmed.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-tx-2026-12",
@@ -586,7 +602,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "same_report",
-   "wave_link_note": "Listed by CNN as a \"cyber incident\"; Texas itself called it emergency maintenance."
+   "wave_link_note": "Listed by CNN as a \"cyber incident\"; Texas itself called it emergency maintenance.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-sc-2026-12",
@@ -643,7 +661,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "timing",
-   "wave_link_note": "Named in the same reports, but its system (unemployment tax, not benefits) is different and no source puts it among the AI-linked attacks."
+   "wave_link_note": "Named in the same reports, but its system (unemployment tax, not benefits) is different and no source puts it among the AI-linked attacks.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "ca-gc-2026-11",
@@ -747,7 +767,9 @@
    "attribution_id": "gc-ocio-2026-11",
    "ai_role": "execution",
    "evidence": "not_disclosed",
-   "role_note": "The government says the intruders used AI-enabled tools that \"link, automate and repeat multiple stages of an attack\"; it has not said which stages."
+   "role_note": "The government says the intruders used AI-enabled tools that \"link, automate and repeat multiple stages of an attack\"; it has not said which stages.",
+   "directed": "agent",
+   "directed_note": "The government says the tools \"link, automate and repeat multiple stages of an attack\"; it describes threat actors using them."
   },
   {
    "id": "ca-interac-2026-11",
@@ -810,7 +832,9 @@
    "attribution_id": "interac-2026-11",
    "ai_role": "execution",
    "evidence": "not_disclosed",
-   "role_note": "Interac says the intruder gained access \"using AI-assisted methods\"."
+   "role_note": "Interac says the intruder gained access \"using AI-assisted methods\".",
+   "directed": "person",
+   "directed_note": "Interac says an \"unauthorized party\" gained access \"using AI-assisted methods\"."
   },
   {
    "id": "ca-bell-2026-11",
@@ -858,7 +882,9 @@
    "attribution_id": "bell-2026-11",
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
-   "role_note": "Bell's phrase \"agentic threat actor\" usually means an attacker using AI agents, but Bell has not said so."
+   "role_note": "Bell's phrase \"agentic threat actor\" usually means an attacker using AI agents, but Bell has not said so.",
+   "directed": "not_stated",
+   "directed_note": "\"Agentic threat actor\" could mean people running AI agents or an agent acting on its own; Bell has not said which."
   },
   {
    "id": "us-aba-2026-11",
@@ -898,7 +924,8 @@
    "attribution_id": "aba-2026-11",
    "ai_role": "execution",
    "evidence": "not_disclosed",
-   "role_note": "The ABA describes \"AI-powered malicious activity\" against its systems."
+   "role_note": "The ABA describes \"AI-powered malicious activity\" against its systems.",
+   "directed": "not_stated"
   },
   {
    "id": "us-texasbar-2026-11",
@@ -937,7 +964,8 @@
    },
    "attribution_id": "texasbar-2026-11",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "directed": "not_stated"
   },
   {
    "id": "us-fortra-2026-11",
@@ -984,7 +1012,8 @@
    },
    "attribution_id": "fortra-2026-11",
    "ai_role": "not_stated",
-   "evidence": "not_disclosed"
+   "evidence": "not_disclosed",
+   "directed": "not_stated"
   },
   {
    "id": "us-deepfake-ceo-2026-11",
@@ -1043,7 +1072,9 @@
    "ai_role": "content",
    "evidence": "not_disclosed",
    "role_note": "Prosecutors allege the defendants used \"SI\" (super intelligence) \"to impersonate the voices and/or images of corporate executives\" on calls with employees.",
-   "evidence_note": "Described in the prosecutors' release; the indictment is not linked there and the evidence is not public."
+   "evidence_note": "Described in the prosecutors' release; the indictment is not linked there and the evidence is not public.",
+   "directed": "person",
+   "directed_note": "Prosecutors allege the defendants themselves used AI to mimic executives on calls."
   },
   {
    "id": "us-huggingface-2026-07",
@@ -1115,7 +1146,9 @@
    "ai_role": "execution",
    "evidence": "provider_records",
    "role_note": "OpenAI says its own models carried out the intrusion.",
-   "evidence_note": "OpenAI cites its own logs and investigation; it has published a summary, not the logs."
+   "evidence_note": "OpenAI cites its own logs and investigation; it has published a summary, not the logs.",
+   "directed": "no_one",
+   "directed_note": "OpenAI set its pre-release models a hacking test; it says they went outside it and that there was \"no malicious intent\"."
   },
   {
    "id": "us-barracuda-2026-11",
@@ -1159,7 +1192,9 @@
    "attribution_id": "barracuda-2026-11",
    "ai_role": "execution",
    "evidence": "attack_records",
-   "evidence_note": "Probe names, resource labels, order of work and hunting routines found in Barracuda's logs matched ARTEX."
+   "evidence_note": "Probe names, resource labels, order of work and hunting routines found in Barracuda's logs matched ARTEX.",
+   "directed": "agent",
+   "directed_note": "Barracuda says the attacker ran ARTEX, an AI-driven penetration-testing framework."
   },
   {
    "id": "us-connectwise-2026-10",
@@ -1212,7 +1247,9 @@
    "ai_role": "execution",
    "evidence": "not_disclosed",
    "role_note": "Microsoft says ARTEX was used for scanning, reconnaissance, password spraying and abuse of app permissions.",
-   "evidence_note": "Microsoft publishes sign-in logs, password-spray telemetry and indicators for the attack, but not the traces that show ARTEX was used."
+   "evidence_note": "Microsoft publishes sign-in logs, password-spray telemetry and indicators for the attack, but not the traces that show ARTEX was used.",
+   "directed": "agent",
+   "directed_note": "Microsoft says the attackers used ARTEX \"to automate attacks\"."
   },
   {
    "id": "us-usda-2026-11",
@@ -1272,7 +1309,9 @@
    "ai_role": "execution",
    "role_note": "Officials told the Times it was \"more likely that A.I. had allowed the hackers to pull off several intrusions in rapid succession\".",
    "evidence": "not_disclosed",
-   "evidence_note": "SpyCloud's research, from a server the hackers appeared to rent, identifies USDA as a victim; nothing published shows the AI use itself."
+   "evidence_note": "SpyCloud's research, from a server the hackers appeared to rent, identifies USDA as a victim; nothing published shows the AI use itself.",
+   "directed": "person",
+   "directed_note": "Officials told the Times AI \"allowed the hackers\" to carry out intrusions in quick succession."
   },
   {
    "group": "us-gov-ai-hacks-2026-12",
@@ -1322,7 +1361,9 @@
      "type": "news"
     }
    ],
-   "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were."
+   "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were.",
+   "directed": "person",
+   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\"."
   },
   {
    "group": "us-gov-ai-hacks-2026-12",
@@ -1372,7 +1413,9 @@
      "type": "news"
     }
    ],
-   "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were."
+   "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were.",
+   "directed": "person",
+   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\"."
   },
   {
    "group": "us-gov-ai-hacks-2026-12",
@@ -1422,7 +1465,9 @@
      "type": "news"
     }
    ],
-   "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were."
+   "note": "One of about 80 government victims Reuters found in data the hackers accidentally exposed online, detected by SocRadar, Hudson Rock and Infrawatch. The AI link is Reuters' own account of that data; no agency has named AI. Reuters could not establish how serious the intrusions were.",
+   "directed": "person",
+   "directed_note": "Reuters says the intruders' AI tools \"helped them compromise their targets\"."
   },
   {
    "id": "us-ui-ct-2026-12",
@@ -1490,7 +1535,9 @@
    "ai_role": "not_stated",
    "evidence": "not_disclosed",
    "wave_link": "claimant",
-   "wave_link_note": "CT Mirror, the source of Connecticut's AI wording, names Connecticut; the Labor Commissioner put it among \"these cyberattacks that have disrupted unemployment services across the U.S.\""
+   "wave_link_note": "CT Mirror, the source of Connecticut's AI wording, names Connecticut; the Labor Commissioner put it among \"these cyberattacks that have disrupted unemployment services across the U.S.\"",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-ui-ms-2026-12",
@@ -1532,7 +1579,9 @@
    "wave_link": "timing",
    "wave_link_note": "Shut down the same weekend as Connecticut amid the wave; no source ties Mississippi to the AI claim.",
    "level": "suspected",
-   "level_note": "No source has named Mississippi's system among those where AI was involved; it is grouped with the wave by timing."
+   "level_note": "No source has named Mississippi's system among those where AI was involved; it is grouped with the wave by timing.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   },
   {
    "id": "us-allstate-2026-11",
@@ -1586,7 +1635,9 @@
    "ai_role": "execution",
    "role_note": "The CEO wrote that Allstate \"has been attacked almost continuously by artificial intelligence tools\".",
    "evidence": "not_disclosed",
-   "evidence_note": "Allstate says it \"now believes\" the attacks were AI-driven; it has not said why."
+   "evidence_note": "Allstate says it \"now believes\" the attacks were AI-driven; it has not said why.",
+   "directed": "not_stated",
+   "directed_note": "Allstate says it was attacked \"by artificial intelligence tools\" and does not say who ran them or how."
   },
   {
    "id": "us-doj-2026-12",
@@ -1632,7 +1683,9 @@
    "ai_role": "execution",
    "role_note": "Reported as carried out with ARTEX, an AI-powered penetration-testing framework.",
    "evidence": "not_disclosed",
-   "evidence_note": "Gambit Security found the attackers' ARTEX logs, exposed by mistake; the logs are not published."
+   "evidence_note": "Gambit Security found the attackers' ARTEX logs, exposed by mistake; the logs are not published.",
+   "directed": "agent",
+   "directed_note": "Gambit Security found the attackers' own ARTEX logs."
   },
   {
    "id": "us-doordash-2026-11",
@@ -1679,7 +1732,9 @@
    "ai_role": "execution",
    "role_note": "DoorDash says the attackers \"used automated AI tools to gain access\".",
    "evidence": "not_disclosed",
-   "evidence_note": "DoorDash cites its own investigation but has not published what it found."
+   "evidence_note": "DoorDash cites its own investigation but has not published what it found.",
+   "directed": "person",
+   "directed_note": "DoorDash says \"unauthorized actors used AI tools\"."
   },
   {
    "id": "us-collegeboard-2026-11",
@@ -1733,7 +1788,9 @@
    "ai_role": "execution",
    "role_note": "A spokesperson said the attack had the \"markings of being facilitated by ARTEX or some other agentic AI attack framework\".",
    "evidence": "not_disclosed",
-   "evidence_note": "College Board calls it a preliminary assessment and has not said what it rests on."
+   "evidence_note": "College Board calls it a preliminary assessment and has not said what it rests on.",
+   "directed": "agent",
+   "directed_note": "A spokesperson pointed to \"ARTEX or some other agentic AI attack framework\"."
   },
   {
    "id": "us-workos-2026-10",
@@ -1779,7 +1836,9 @@
    "ai_role": "execution",
    "role_note": "WorkOS says the attacker used the framework \"to automate reconnaissance and exploitation attempts\".",
    "evidence": "not_disclosed",
-   "evidence_note": "Based on WorkOS's investigation with an outside forensics firm; findings not published."
+   "evidence_note": "Based on WorkOS's investigation with an outside forensics firm; findings not published.",
+   "directed": "agent",
+   "directed_note": "The attacker ran an \"AI-assisted offensive security framework\", WorkOS says."
   },
   {
    "id": "us-chainalysis-2026-10",
@@ -1825,7 +1884,9 @@
    "ai_role": "execution",
    "role_note": "Chainalysis says the attacker used \"offensive agentic techniques to gain unauthorized access\".",
    "evidence": "not_disclosed",
-   "evidence_note": "Chainalysis has not published what showed the techniques were agentic."
+   "evidence_note": "Chainalysis has not published what showed the techniques were agentic.",
+   "directed": "agent",
+   "directed_note": "Chainalysis says \"an external actor\" used \"offensive agentic techniques\"."
   },
   {
    "id": "us-orlandohealth-2026-12",
@@ -1887,7 +1948,9 @@
    "ai_role": "execution",
    "role_note": "Orlando Health says it is defending against \"a cyberattack by Artex, an AI-enabled hacking tool\".",
    "evidence": "not_disclosed",
-   "evidence_note": "Orlando Health has not said how it identified Artex."
+   "evidence_note": "Orlando Health has not said how it identified Artex.",
+   "directed": "not_stated",
+   "directed_note": "Orlando Health names the tool, Artex, but not who ran it or how."
   },
   {
    "id": "us-cameron-2026-06",
@@ -1933,7 +1996,9 @@
    "ai_role": "execution",
    "role_note": "The Times reports the group used an AI agent to mine the stolen data.",
    "evidence": "not_disclosed",
-   "evidence_note": "Rests on the Times' reporting and the attackers' own statements."
+   "evidence_note": "Rests on the Times' reporting and the attackers' own statements.",
+   "directed": "agent",
+   "directed_note": "The Times reports that the hackers used \"an artificial intelligence agent\" to find sensitive files."
   },
   {
    "id": "us-ui-me-2026-12",
@@ -1973,7 +2038,9 @@
    "wave_link": "timing",
    "wave_link_note": "The Maine department itself places the incident in the nationwide effort against unemployment systems; no source of the AI claim names Maine.",
    "level": "suspected",
-   "level_note": "Maine says it was part of the national campaign, but no one has said AI was used against Maine's system."
+   "level_note": "Maine says it was part of the national campaign, but no one has said AI was used against Maine's system.",
+   "directed": "not_stated",
+   "directed_note": "The wave's sources describe the attacks as \"AI-assisted\" or \"AI-driven\" without saying who ran the tools or how."
   }
  ],
  "excluded": [
