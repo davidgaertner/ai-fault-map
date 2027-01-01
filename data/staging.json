@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "start": "2026-05-12",
  "incidents": [
   {
@@ -1840,9 +1840,9 @@
    "lng": -81.3786,
    "kind": "tool",
    "first_reported": "2026-12-21",
-   "last_update": "2026-12-28",
+   "last_update": "2026-12-29",
    "resolved": false,
-   "disruption": "From the evening of 20 December Orlando Health took IT systems offline. Staff moved to pen and paper and watermarked paper prescriptions; scheduling, bill payment and refill requests were unavailable; imaging patients needed paper orders. Emergency rooms stayed open. By 26 December MyChart was partly back and the attack was believed contained; the Epic health record was to return after the investigation. On 28 December five hospitals finished census reconciliation, the first step toward bringing Epic back in a limited capacity; no date was given for its return.",
+   "disruption": "From the evening of 20 December Orlando Health took IT systems offline. Staff moved to pen and paper and watermarked paper prescriptions; scheduling, bill payment and refill requests were unavailable; imaging patients needed paper orders. Emergency rooms stayed open. By 26 December MyChart was partly back and the attack was believed contained; the Epic health record was to return after the investigation. On 28 December five hospitals finished census reconciliation, the first step toward bringing Epic back in a limited capacity; no date was given for its return. On 29 December it planned to bring its whole 28-hospital system back onto Epic from the morning of 31 December, a schedule it called \"aggressive\".",
    "sources": [
     {
      "outlet": "Orlando Health",
@@ -1864,12 +1864,20 @@
      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-completes-1st-step-in-epic-restoration-at-5-hospitals/",
      "date": "2026-12-28",
      "type": "news"
+    },
+    {
+     "outlet": "Becker's Hospital Review",
+     "title": "Orlando Health nears systemwide Epic go-live after cyberattack",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-nears-systemwide-epic-go-live-after-cyberattack/",
+     "date": "2026-12-29",
+     "type": "news"
     }
    ],
    "note": "Orlando Health names the tool itself. Its updates page changes over time; the quote is checked against BleepingComputer's copy.",
    "unchecked": [
     "The date Orlando Health first named Artex.",
-    "First reported date is approximate (the outage began the evening of 20 December)."
+    "First reported date is approximate (the outage began the evening of 20 December).",
+    "Whether Epic went live systemwide on 31 December as planned."
    ],
    "sectors": [
     "health"
