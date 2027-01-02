@@ -1,19 +1,10 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "held": [
-  {
-   "id": "us-barracuda-2026-11",
-   "title": "Barracuda breached through a forgotten vendor key",
-   "date": "2027-01-01",
-   "action": "change held; last published version kept",
-   "reasons": [
-    "statement bar-1: quote not matched at https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion (HTTP 200)"
-   ]
-  },
   {
    "id": "ca-westkelowna-2026-12",
    "title": "West Kelowna takes online services offline after breach",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "action": "new entry held",
    "reasons": [
     "statement wk-1: quote not matched at https://www.castanetkamloops.net/edition/news-story-641084-101-.htm (HTTP 403)"
